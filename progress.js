@@ -28,6 +28,9 @@ const SYNC = {
   lastResult: null,    // {at, reason, ...receipt}
   enabled: true,
   everRead: false,     // the page reads once at launch whatever the timestamp says
+  foreign: null,       // a save from a different trainer, waiting for an answer
+  deciding: false,     // that question is open; nothing is read until it is answered
+  dismissedOtId: null, // whose save not to ask about again until the next launch
 };
 
 function progressState() {
@@ -257,6 +260,152 @@ function applyProgressFromSave(sav, meta) {
   return changes;
 }
 
+/* ── whose save this is ───────────────────────────────────────────── */
+/* A new game rolls a new Trainer ID and Secret ID, and nothing else in a save
+   says it is another playthrough. Without this check a new game's save was read
+   into whichever run was open, and its Pokémon were merged with the old run's.
+   So a run records whose save it follows, and a save from anyone else is held
+   unread until the player says what it is. */
+
+const ownerText = (o) => `${o.name || 'unknown trainer'} · ID ${o.trainerId} · SID ${o.secretId}`;
+
+/** The trainer a parsed save belongs to, keyed by the otId their Pokémon carry. */
+function saveOwnerOf(res) {
+  const t = res && !res.error ? res.trainer : null;
+  if (!t || (!t.trainerId && !t.secretId)) return null;
+  return {
+    otId: t.secretId * 65536 + t.trainerId,
+    trainerId: t.trainerId,
+    secretId: t.secretId,
+    name: t.name || null,
+  };
+}
+
+/**
+ * The trainer a run follows. A run from before `saveOwner` existed still knows:
+ * every Pokémon it read from a save has the otId in its key, and the commonest
+ * one is the player's (an in-game trade carries someone else's).
+ */
+function runOwnerOf(run) {
+  if (!run) return null;
+  if (run.saveOwner) return run.saveOwner;
+  const counts = new Map();
+  for (const rec of Object.values(run.encounters || {})) {
+    const otId = Number(String(rec.saveKey || '').split(':')[1]);
+    if (otId) counts.set(otId, (counts.get(otId) || 0) + 1);
+  }
+  if (!counts.size) return null;
+  const otId = [...counts.entries()].sort((a, b) => b[1] - a[1])[0][0];
+  return {
+    otId,
+    trainerId: otId % 65536,
+    secretId: Math.floor(otId / 65536),
+    name: run.progress?.trainerName || null,
+  };
+}
+
+/**
+ * Should this save be kept out of the open run? True means it was: the save
+ * waits in SYNC.foreign. A run with nothing in it just takes on the new trainer.
+ */
+function holdForeignSave(res, bytes, meta) {
+  SYNC.foreign = null;
+  // A challenge save or run has its own check of this (challengeIngest).
+  if (res.challenge || (typeof isChallengeRun === 'function' && isChallengeRun())) return false;
+  const owner = saveOwnerOf(res);
+  if (!owner) return false;
+  const mtimeMs = meta?.mtimeMs ?? null;
+  // A new run started before its game exists: the file is still the old run's.
+  if (RUN.awaitNewTrainer === owner.otId && !meta?.manual) {
+    SYNC.foreign = { waiting: true, owner, meta, mtimeMs };
+    return true;
+  }
+  const was = runOwnerOf(RUN);
+  if (was && was.otId !== owner.otId && runHasProgress(RUN)) {
+    SYNC.foreign = { owner, was, bytes, meta, mtimeMs };
+    return true;
+  }
+  RUN.saveOwner = owner;
+  delete RUN.awaitNewTrainer;
+  if (!RUN.savePath && meta?.path && !meta.manual) RUN.savePath = meta.path;
+  return false;
+}
+
+/** The new run is meant to follow the file as it is, old trainer and all. */
+function readWaitingSaveAnyway() {
+  delete RUN.awaitNewTrainer;
+  SYNC.foreign = null;
+  progressState().saveMtimeMs = null;
+  syncTick().catch(() => {});
+}
+
+/**
+ * Put a held save to the player, unless they have already said "not now".
+ * `force` is the player asking: the pill, the Save page, a save read by hand.
+ */
+async function promptForeignSave(force) {
+  const f = SYNC.foreign;
+  if (!f || f.waiting || SYNC.deciding || document.getElementById('dialog')) return;
+  if (!force && SYNC.dismissedOtId === f.owner.otId) return;
+  SYNC.deciding = true;
+  let settled = false;
+  try {
+    settled = await resolveForeignSave(f);
+  } catch (e) {
+    SYNC.lastError = String((e && e.message) || e);
+  } finally {
+    SYNC.deciding = false;
+  }
+  SYNC.dismissedOtId = settled ? null : f.owner.otId;
+  if (!settled) { renderSync(); return; }
+  // Answered, so the save can finally go into whichever run now follows it.
+  SYNC.foreign = null;
+  if (f.meta?.manual) ingestSave(f.bytes, f.meta);
+  else {
+    progressState().saveMtimeMs = null;
+    await syncTick();
+  }
+}
+
+/** Looking at another run is not starting one: leave the save's question be. */
+function muteForeignPrompt() {
+  SYNC.dismissedOtId = saveOwnerOf(savResult)?.otId ?? null;
+}
+
+/* ── each run's own save file ─────────────────────────────────────── */
+/* The server watches one file, and which file that is belongs to the open run:
+   opening a run, by launch or by switching, points the watcher at its save, so
+   several playthroughs can sit in different files without tripping over each
+   other. */
+
+const samePath = (a, b) => !!a && !!b
+  && String(a).replace(/\\/g, '/').toLowerCase() === String(b).replace(/\\/g, '/').toLowerCase();
+
+/** The .sav a run follows. A run from before `savePath` has the one it last read. */
+function runSavePath(run) {
+  if (!run) return null;
+  if (run.savePath) return run.savePath;
+  const P = run.progress || {};
+  return (!P.saveManual && P.savePath) || null;
+}
+
+/** Point the watcher at the open run's file, if it is looking somewhere else. */
+async function followRunSave() {
+  const st = await fetchSyncStatus();
+  SYNC.status = st;
+  const want = runSavePath(RUN);
+  if (st.web || !want || samePath(want, st.path)) return;
+  const r = await fetch('api/config', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ sav_path: want }),
+  });
+  const j = await r.json();
+  if (j.sav) {
+    SYNC.status = j.sav;
+    RUN.savePath = j.sav.path || want;
+  }
+}
+
 /* ── the watcher ──────────────────────────────────────────────────── */
 
 async function fetchSyncStatus() {
@@ -298,7 +447,7 @@ async function syncNow(reason) {
 
 /** One poll: has the file changed since the run last read it? */
 async function syncTick() {
-  if (!SYNC.enabled || SYNC.busy || !runLoaded) return;
+  if (!SYNC.enabled || SYNC.busy || SYNC.deciding || !runLoaded) return;
   let st;
   try { st = await fetchSyncStatus(); } catch (e) {
     SYNC.lastError = String((e && e.message) || e);
@@ -307,7 +456,10 @@ async function syncTick() {
   }
   SYNC.status = st;
   const P = progressState();
-  const changed = st.exists && st.mtimeMs != null && st.mtimeMs !== P.saveMtimeMs;
+  // A held save never touches P.saveMtimeMs, so it is remembered separately or
+  // every poll would read it again.
+  const changed = st.exists && st.mtimeMs != null && st.mtimeMs !== P.saveMtimeMs
+    && st.mtimeMs !== SYNC.foreign?.mtimeMs;
   // The first look after the page opens always reads: a launch costs one
   // 128 KB parse, and it means a run recorded by an older build catches up
   // with anything this one derives differently.
@@ -317,6 +469,8 @@ async function syncTick() {
     SYNC.everRead = true;
     await syncNow(first ? 'launch' : 'changed');
   } else renderSync();
+  // On every tick, not only after a read: another dialog may have been in the way.
+  promptForeignSave();
 }
 
 function startSyncLoop() {
@@ -327,7 +481,7 @@ function startSyncLoop() {
   });
   // Kept, so that whatever needs the launch read to have landed can wait for
   // it (the calculator picking "the next boss" does - see calcui.js).
-  SYNC.firstRead = syncTick().catch(() => {});
+  SYNC.firstRead = followRunSave().catch(() => {}).then(() => syncTick()).catch(() => {});
 }
 
 /** Resolves when the launch read of the save has finished, or after `ms`. */
@@ -370,6 +524,15 @@ function renderSync() {
   } else if (SYNC.busy) {
     text = 'save: reading…';
     title = 'Reading the save file';
+  } else if (SYNC.foreign?.waiting) {
+    text = 'save: waiting for a new game';
+    title = `The save is still ${ownerText(SYNC.foreign.owner)}, the trainer of the run before this one. `
+      + `"${RUN.name}" starts following it when a new game is saved there.`;
+  } else if (SYNC.foreign) {
+    pill.classList.add('warn');
+    text = 'save: different trainer';
+    title = `The save belongs to ${ownerText(SYNC.foreign.owner)}, and "${RUN.name}" follows `
+      + `${ownerText(SYNC.foreign.was)}, so it is not being read in. Click to decide.`;
   } else if (P.syncedAt) {
     text = `save ${ago(P.syncedAt)}`;
     if (SYNC.lastError) { pill.classList.add('warn'); text += ' · error'; }
@@ -393,7 +556,12 @@ function renderSync() {
 function initProgress() {
   migrateLegacyDefeated();
   const pill = $('#sync');
-  if (pill) pill.addEventListener('click', () => showTab('sav'));
+  if (pill) {
+    pill.addEventListener('click', () => {
+      if (SYNC.foreign && !SYNC.foreign.waiting) promptForeignSave(true);
+      else showTab('sav');
+    });
+  }
   try { SYNC.enabled = localStorage.getItem(SYNC_KEY) !== 'off'; } catch { /* default on */ }
   renderSync();
   // Every few seconds, forever. Nothing is read unless the timestamp moves.

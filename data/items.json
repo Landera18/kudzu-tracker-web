@@ -20352,7 +20352,7 @@
   "id": 494,
   "displayName": "Eviolite",
   "pluralName": null,
-  "description": "Raises the Def and\nSp. Def of Pokémon\nthat can evolve.",
+  "description": "Stops evolution and\nups Def and Sp. Def\nif it can evolve.",
   "price": 50000,
   "pocket": "POCKET_HELD_ITEMS",
   "pocketId": 2,
@@ -21592,7 +21592,7 @@
   "typeId": 4,
   "holdEffect": "HOLD_EFFECT_CONFUSE_SPICY",
   "holdEffectId": 10,
-  "holdEffectParam": 3,
+  "holdEffectParam": 2,
   "flingPower": 10,
   "secondaryId": 0,
   "importance": 0,
@@ -21633,7 +21633,7 @@
   "typeId": 4,
   "holdEffect": "HOLD_EFFECT_CONFUSE_DRY",
   "holdEffectId": 11,
-  "holdEffectParam": 3,
+  "holdEffectParam": 2,
   "flingPower": 10,
   "secondaryId": 0,
   "importance": 0,
@@ -21674,7 +21674,7 @@
   "typeId": 4,
   "holdEffect": "HOLD_EFFECT_CONFUSE_SWEET",
   "holdEffectId": 12,
-  "holdEffectParam": 3,
+  "holdEffectParam": 2,
   "flingPower": 10,
   "secondaryId": 0,
   "importance": 0,
@@ -21715,7 +21715,7 @@
   "typeId": 4,
   "holdEffect": "HOLD_EFFECT_CONFUSE_BITTER",
   "holdEffectId": 13,
-  "holdEffectParam": 3,
+  "holdEffectParam": 2,
   "flingPower": 10,
   "secondaryId": 0,
   "importance": 0,
@@ -21756,7 +21756,7 @@
   "typeId": 4,
   "holdEffect": "HOLD_EFFECT_CONFUSE_SOUR",
   "holdEffectId": 14,
-  "holdEffectParam": 3,
+  "holdEffectParam": 2,
   "flingPower": 10,
   "secondaryId": 0,
   "importance": 0,
@@ -27544,11 +27544,11 @@
   "sourceLine": 13253
  },
  {
-  "constant": "ITEM_TM79",
+  "constant": "ITEM_TM_TAILWIND",
   "id": 660,
   "displayName": "TM79",
   "pluralName": null,
-  "description": "?????",
+  "description": "Whips up a tailwind\nthat doubles Speed\nfor the user's side.",
   "price": 3000,
   "pocket": "POCKET_TM_HM",
   "pocketId": 4,
@@ -27580,21 +27580,21 @@
   },
   "machine": {
    "kind": "TM",
-   "label": null,
-   "index": 0,
-   "move": null
+   "label": "TM79",
+   "index": 79,
+   "move": "MOVE_TAILWIND"
   },
-  "teachesMove": null,
+  "teachesMove": "MOVE_TAILWIND",
   "megaTargets": [],
   "megaTarget": null,
   "sourceLine": 13267
  },
  {
-  "constant": "ITEM_TM80",
+  "constant": "ITEM_TM_FLIP_TURN",
   "id": 661,
   "displayName": "TM80",
   "pluralName": null,
-  "description": "?????",
+  "description": "Strikes, then swims\nback to switch with\na party Pokémon.",
   "price": 3000,
   "pocket": "POCKET_TM_HM",
   "pocketId": 4,
@@ -27626,14 +27626,14 @@
   },
   "machine": {
    "kind": "TM",
-   "label": null,
-   "index": 0,
-   "move": null
+   "label": "TM80",
+   "index": 80,
+   "move": "MOVE_FLIP_TURN"
   },
-  "teachesMove": null,
+  "teachesMove": "MOVE_FLIP_TURN",
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13278
+  "sourceLine": 13281
  },
  {
   "constant": "ITEM_TM81",
@@ -27679,7 +27679,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13289
+  "sourceLine": 13295
  },
  {
   "constant": "ITEM_TM82",
@@ -27725,7 +27725,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13300
+  "sourceLine": 13306
  },
  {
   "constant": "ITEM_TM83",
@@ -27771,7 +27771,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13311
+  "sourceLine": 13317
  },
  {
   "constant": "ITEM_TM84",
@@ -27817,7 +27817,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13322
+  "sourceLine": 13328
  },
  {
   "constant": "ITEM_TM85",
@@ -27863,7 +27863,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13333
+  "sourceLine": 13339
  },
  {
   "constant": "ITEM_TM86",
@@ -27909,7 +27909,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13344
+  "sourceLine": 13350
  },
  {
   "constant": "ITEM_TM87",
@@ -27955,7 +27955,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13355
+  "sourceLine": 13361
  },
  {
   "constant": "ITEM_TM88",
@@ -28001,7 +28001,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13366
+  "sourceLine": 13372
  },
  {
   "constant": "ITEM_TM89",
@@ -28047,7 +28047,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13377
+  "sourceLine": 13383
  },
  {
   "constant": "ITEM_TM90",
@@ -28093,7 +28093,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13388
+  "sourceLine": 13394
  },
  {
   "constant": "ITEM_TM91",
@@ -28139,7 +28139,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13399
+  "sourceLine": 13405
  },
  {
   "constant": "ITEM_TM92",
@@ -28185,7 +28185,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13410
+  "sourceLine": 13416
  },
  {
   "constant": "ITEM_TM93",
@@ -28231,7 +28231,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13421
+  "sourceLine": 13427
  },
  {
   "constant": "ITEM_TM94",
@@ -28277,7 +28277,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13432
+  "sourceLine": 13438
  },
  {
   "constant": "ITEM_TM95",
@@ -28323,7 +28323,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13443
+  "sourceLine": 13449
  },
  {
   "constant": "ITEM_TM96",
@@ -28369,7 +28369,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13454
+  "sourceLine": 13460
  },
  {
   "constant": "ITEM_TM97",
@@ -28415,7 +28415,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13465
+  "sourceLine": 13471
  },
  {
   "constant": "ITEM_TM98",
@@ -28461,7 +28461,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13476
+  "sourceLine": 13482
  },
  {
   "constant": "ITEM_TM99",
@@ -28507,7 +28507,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13487
+  "sourceLine": 13493
  },
  {
   "constant": "ITEM_TM100",
@@ -28553,7 +28553,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13498
+  "sourceLine": 13504
  },
  {
   "constant": "ITEM_HM_CUT",
@@ -28593,13 +28593,13 @@
   "machine": {
    "kind": "HM",
    "label": "HM01",
-   "index": 79,
+   "index": 81,
    "move": "MOVE_CUT"
   },
   "teachesMove": "MOVE_CUT",
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13509
+  "sourceLine": 13515
  },
  {
   "constant": "ITEM_HM_FLY",
@@ -28639,13 +28639,13 @@
   "machine": {
    "kind": "HM",
    "label": "HM02",
-   "index": 80,
+   "index": 82,
    "move": "MOVE_FLY"
   },
   "teachesMove": "MOVE_FLY",
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13523
+  "sourceLine": 13529
  },
  {
   "constant": "ITEM_HM_SURF",
@@ -28685,13 +28685,13 @@
   "machine": {
    "kind": "HM",
    "label": "HM03",
-   "index": 81,
+   "index": 83,
    "move": "MOVE_SURF"
   },
   "teachesMove": "MOVE_SURF",
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13537
+  "sourceLine": 13543
  },
  {
   "constant": "ITEM_HM_STRENGTH",
@@ -28731,13 +28731,13 @@
   "machine": {
    "kind": "HM",
    "label": "HM04",
-   "index": 82,
+   "index": 84,
    "move": "MOVE_STRENGTH"
   },
   "teachesMove": "MOVE_STRENGTH",
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13551
+  "sourceLine": 13557
  },
  {
   "constant": "ITEM_HM_FLASH",
@@ -28777,13 +28777,13 @@
   "machine": {
    "kind": "HM",
    "label": "HM05",
-   "index": 83,
+   "index": 85,
    "move": "MOVE_FLASH"
   },
   "teachesMove": "MOVE_FLASH",
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13565
+  "sourceLine": 13571
  },
  {
   "constant": "ITEM_HM_ROCK_SMASH",
@@ -28823,13 +28823,13 @@
   "machine": {
    "kind": "HM",
    "label": "HM06",
-   "index": 84,
+   "index": 86,
    "move": "MOVE_ROCK_SMASH"
   },
   "teachesMove": "MOVE_ROCK_SMASH",
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13579
+  "sourceLine": 13585
  },
  {
   "constant": "ITEM_HM_WATERFALL",
@@ -28869,13 +28869,13 @@
   "machine": {
    "kind": "HM",
    "label": "HM07",
-   "index": 85,
+   "index": 87,
    "move": "MOVE_WATERFALL"
   },
   "teachesMove": "MOVE_WATERFALL",
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13593
+  "sourceLine": 13599
  },
  {
   "constant": "ITEM_HM_DIVE",
@@ -28915,13 +28915,13 @@
   "machine": {
    "kind": "HM",
    "label": "HM08",
-   "index": 86,
+   "index": 88,
    "move": "MOVE_DIVE"
   },
   "teachesMove": "MOVE_DIVE",
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13607
+  "sourceLine": 13613
  },
  {
   "constant": "ITEM_OVAL_CHARM",
@@ -28962,7 +28962,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13624
+  "sourceLine": 13630
  },
  {
   "constant": "ITEM_SHINY_CHARM",
@@ -29003,7 +29003,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13640
+  "sourceLine": 13646
  },
  {
   "constant": "ITEM_CATCHING_CHARM",
@@ -29044,7 +29044,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13656
+  "sourceLine": 13662
  },
  {
   "constant": "ITEM_EXP_CHARM",
@@ -29085,7 +29085,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13672
+  "sourceLine": 13678
  },
  {
   "constant": "ITEM_ROTOM_CATALOG",
@@ -29126,7 +29126,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13690
+  "sourceLine": 13696
  },
  {
   "constant": "ITEM_GRACIDEA",
@@ -29167,7 +29167,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13706
+  "sourceLine": 13712
  },
  {
   "constant": "ITEM_REVEAL_GLASS",
@@ -29208,7 +29208,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13722
+  "sourceLine": 13728
  },
  {
   "constant": "ITEM_DNA_SPLICERS",
@@ -29249,7 +29249,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13739
+  "sourceLine": 13745
  },
  {
   "constant": "ITEM_ZYGARDE_CUBE",
@@ -29290,7 +29290,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13756
+  "sourceLine": 13762
  },
  {
   "constant": "ITEM_PRISON_BOTTLE",
@@ -29331,7 +29331,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13772
+  "sourceLine": 13778
  },
  {
   "constant": "ITEM_N_SOLARIZER",
@@ -29372,7 +29372,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13788
+  "sourceLine": 13794
  },
  {
   "constant": "ITEM_N_LUNARIZER",
@@ -29413,7 +29413,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13804
+  "sourceLine": 13810
  },
  {
   "constant": "ITEM_REINS_OF_UNITY",
@@ -29454,7 +29454,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13820
+  "sourceLine": 13826
  },
  {
   "constant": "ITEM_MEGA_RING",
@@ -29495,7 +29495,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13839
+  "sourceLine": 13845
  },
  {
   "constant": "ITEM_Z_POWER_RING",
@@ -29536,7 +29536,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13855
+  "sourceLine": 13861
  },
  {
   "constant": "ITEM_DYNAMAX_BAND",
@@ -29577,7 +29577,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13871
+  "sourceLine": 13877
  },
  {
   "constant": "ITEM_BICYCLE",
@@ -29618,7 +29618,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13889
+  "sourceLine": 13895
  },
  {
   "constant": "ITEM_MACH_BIKE",
@@ -29659,7 +29659,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13906
+  "sourceLine": 13912
  },
  {
   "constant": "ITEM_ACRO_BIKE",
@@ -29700,7 +29700,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13923
+  "sourceLine": 13929
  },
  {
   "constant": "ITEM_OLD_ROD",
@@ -29741,7 +29741,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13940
+  "sourceLine": 13946
  },
  {
   "constant": "ITEM_GOOD_ROD",
@@ -29782,7 +29782,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13957
+  "sourceLine": 13963
  },
  {
   "constant": "ITEM_SUPER_ROD",
@@ -29823,7 +29823,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13974
+  "sourceLine": 13980
  },
  {
   "constant": "ITEM_DOWSING_MACHINE",
@@ -29864,7 +29864,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 13991
+  "sourceLine": 13997
  },
  {
   "constant": "ITEM_TOWN_MAP",
@@ -29905,7 +29905,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14007
+  "sourceLine": 14013
  },
  {
   "constant": "ITEM_VS_SEEKER",
@@ -29946,7 +29946,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14023
+  "sourceLine": 14029
  },
  {
   "constant": "ITEM_TM_CASE",
@@ -29987,7 +29987,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14043
+  "sourceLine": 14049
  },
  {
   "constant": "ITEM_BERRY_POUCH",
@@ -30028,7 +30028,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14059
+  "sourceLine": 14065
  },
  {
   "constant": "ITEM_POKEMON_BOX_LINK",
@@ -30069,7 +30069,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14076
+  "sourceLine": 14082
  },
  {
   "constant": "ITEM_COIN_CASE",
@@ -30110,7 +30110,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14092
+  "sourceLine": 14098
  },
  {
   "constant": "ITEM_POWDER_JAR",
@@ -30151,7 +30151,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14107
+  "sourceLine": 14113
  },
  {
   "constant": "ITEM_WAILMER_PAIL",
@@ -30192,7 +30192,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14123
+  "sourceLine": 14129
  },
  {
   "constant": "ITEM_POKE_RADAR",
@@ -30233,7 +30233,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14139
+  "sourceLine": 14145
  },
  {
   "constant": "ITEM_POKEBLOCK_CASE",
@@ -30274,7 +30274,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14155
+  "sourceLine": 14161
  },
  {
   "constant": "ITEM_SOOT_SACK",
@@ -30315,7 +30315,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14171
+  "sourceLine": 14177
  },
  {
   "constant": "ITEM_POKE_FLUTE",
@@ -30356,21 +30356,21 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14187
+  "sourceLine": 14193
  },
  {
-  "constant": "ITEM_FAME_CHECKER",
+  "constant": "ITEM_TRAINER_SCOUTER",
   "id": 725,
-  "displayName": "Fame Checker",
+  "displayName": "Trainer Scouter",
   "pluralName": null,
-  "description": "Stores information\non famous people\nfor instant recall.",
+  "description": "Shows Trainers'\nPokémon and works\nout damage on them.",
   "price": 0,
   "pocket": "POCKET_KEY_ITEMS",
   "pocketId": 6,
   "sortType": "ITEM_TYPE_UNCATEGORIZED",
   "sortTypeId": 0,
-  "type": "ITEM_USE_BAG_MENU",
-  "typeId": 4,
+  "type": "ITEM_USE_FIELD",
+  "typeId": 2,
   "holdEffect": "HOLD_EFFECT_NONE",
   "holdEffectId": 0,
   "holdEffectParam": 0,
@@ -30381,7 +30381,7 @@
   "registrability": null,
   "battleUsage": null,
   "battleUsageId": 0,
-  "fieldUseFunc": "ItemUseOutOfBattle_CannotUse",
+  "fieldUseFunc": "ItemUseOutOfBattle_TrainerScouter",
   "effect": null,
   "sprite": {
    "symbol": "gItemIcon_FameChecker",
@@ -30397,7 +30397,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14204
+  "sourceLine": 14210
  },
  {
   "constant": "ITEM_TEACHY_TV",
@@ -30438,7 +30438,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14236
+  "sourceLine": 14242
  },
  {
   "constant": "ITEM_SS_TICKET",
@@ -30479,7 +30479,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14254
+  "sourceLine": 14260
  },
  {
   "constant": "ITEM_EON_TICKET",
@@ -30520,7 +30520,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14270
+  "sourceLine": 14276
  },
  {
   "constant": "ITEM_MYSTIC_TICKET",
@@ -30561,7 +30561,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14287
+  "sourceLine": 14293
  },
  {
   "constant": "ITEM_AURORA_TICKET",
@@ -30602,7 +30602,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14303
+  "sourceLine": 14309
  },
  {
   "constant": "ITEM_OLD_SEA_MAP",
@@ -30643,7 +30643,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14319
+  "sourceLine": 14325
  },
  {
   "constant": "ITEM_LETTER",
@@ -30684,7 +30684,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14335
+  "sourceLine": 14341
  },
  {
   "constant": "ITEM_DEVON_PARTS",
@@ -30725,7 +30725,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14351
+  "sourceLine": 14357
  },
  {
   "constant": "ITEM_GO_GOGGLES",
@@ -30766,7 +30766,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14368
+  "sourceLine": 14374
  },
  {
   "constant": "ITEM_DEVON_SCOPE",
@@ -30807,7 +30807,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14385
+  "sourceLine": 14391
  },
  {
   "constant": "ITEM_BASEMENT_KEY",
@@ -30848,7 +30848,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14401
+  "sourceLine": 14407
  },
  {
   "constant": "ITEM_SCANNER",
@@ -30889,7 +30889,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14417
+  "sourceLine": 14423
  },
  {
   "constant": "ITEM_STORAGE_KEY",
@@ -30930,7 +30930,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14433
+  "sourceLine": 14439
  },
  {
   "constant": "ITEM_KEY_TO_ROOM_1",
@@ -30971,7 +30971,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14449
+  "sourceLine": 14455
  },
  {
   "constant": "ITEM_KEY_TO_ROOM_2",
@@ -31012,7 +31012,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14463
+  "sourceLine": 14469
  },
  {
   "constant": "ITEM_KEY_TO_ROOM_4",
@@ -31053,7 +31053,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14477
+  "sourceLine": 14483
  },
  {
   "constant": "ITEM_KEY_TO_ROOM_6",
@@ -31094,7 +31094,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14491
+  "sourceLine": 14497
  },
  {
   "constant": "ITEM_METEORITE",
@@ -31135,7 +31135,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14505
+  "sourceLine": 14511
  },
  {
   "constant": "ITEM_MAGMA_EMBLEM",
@@ -31176,7 +31176,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14520
+  "sourceLine": 14526
  },
  {
   "constant": "ITEM_CONTEST_PASS",
@@ -31217,7 +31217,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14536
+  "sourceLine": 14542
  },
  {
   "constant": "ITEM_PARCEL",
@@ -31258,7 +31258,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14553
+  "sourceLine": 14559
  },
  {
   "constant": "ITEM_SECRET_KEY",
@@ -31299,7 +31299,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14569
+  "sourceLine": 14575
  },
  {
   "constant": "ITEM_BIKE_VOUCHER",
@@ -31340,7 +31340,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14585
+  "sourceLine": 14591
  },
  {
   "constant": "ITEM_GOLD_TEETH",
@@ -31381,7 +31381,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14601
+  "sourceLine": 14607
  },
  {
   "constant": "ITEM_CARD_KEY",
@@ -31422,7 +31422,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14618
+  "sourceLine": 14624
  },
  {
   "constant": "ITEM_LIFT_KEY",
@@ -31463,7 +31463,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14634
+  "sourceLine": 14640
  },
  {
   "constant": "ITEM_SILPH_SCOPE",
@@ -31504,7 +31504,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14650
+  "sourceLine": 14656
  },
  {
   "constant": "ITEM_TRI_PASS",
@@ -31545,7 +31545,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14666
+  "sourceLine": 14672
  },
  {
   "constant": "ITEM_RAINBOW_PASS",
@@ -31586,7 +31586,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14683
+  "sourceLine": 14689
  },
  {
   "constant": "ITEM_TEA",
@@ -31627,7 +31627,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14700
+  "sourceLine": 14706
  },
  {
   "constant": "ITEM_RUBY",
@@ -31668,7 +31668,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14717
+  "sourceLine": 14723
  },
  {
   "constant": "ITEM_SAPPHIRE",
@@ -31709,7 +31709,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14734
+  "sourceLine": 14740
  },
  {
   "constant": "ITEM_ABILITY_SHIELD",
@@ -31750,7 +31750,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14750
+  "sourceLine": 14756
  },
  {
   "constant": "ITEM_CLEAR_AMULET",
@@ -31791,7 +31791,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14769
+  "sourceLine": 14775
  },
  {
   "constant": "ITEM_PUNCHING_GLOVE",
@@ -31832,7 +31832,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14787
+  "sourceLine": 14793
  },
  {
   "constant": "ITEM_COVERT_CLOAK",
@@ -31873,7 +31873,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14805
+  "sourceLine": 14811
  },
  {
   "constant": "ITEM_LOADED_DICE",
@@ -31914,7 +31914,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14823
+  "sourceLine": 14829
  },
  {
   "constant": "ITEM_AUSPICIOUS_ARMOR",
@@ -31955,7 +31955,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14842
+  "sourceLine": 14848
  },
  {
   "constant": "ITEM_BOOSTER_ENERGY",
@@ -31996,7 +31996,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14860
+  "sourceLine": 14866
  },
  {
   "constant": "ITEM_BIG_BAMBOO_SHOOT",
@@ -32037,7 +32037,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14879
+  "sourceLine": 14885
  },
  {
   "constant": "ITEM_GIMMIGHOUL_COIN",
@@ -32078,7 +32078,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14896
+  "sourceLine": 14902
  },
  {
   "constant": "ITEM_LEADERS_CREST",
@@ -32119,7 +32119,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14912
+  "sourceLine": 14918
  },
  {
   "constant": "ITEM_MALICIOUS_ARMOR",
@@ -32160,7 +32160,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14928
+  "sourceLine": 14934
  },
  {
   "constant": "ITEM_MIRROR_HERB",
@@ -32201,7 +32201,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14946
+  "sourceLine": 14952
  },
  {
   "constant": "ITEM_SCROLL_OF_DARKNESS",
@@ -32242,7 +32242,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14964
+  "sourceLine": 14970
  },
  {
   "constant": "ITEM_SCROLL_OF_WATERS",
@@ -32283,7 +32283,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14983
+  "sourceLine": 14989
  },
  {
   "constant": "ITEM_TERA_ORB",
@@ -32324,7 +32324,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15002
+  "sourceLine": 15008
  },
  {
   "constant": "ITEM_TINY_BAMBOO_SHOOT",
@@ -32365,7 +32365,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15018
+  "sourceLine": 15024
  },
  {
   "constant": "ITEM_BUG_TERA_SHARD",
@@ -32406,7 +32406,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15035
+  "sourceLine": 15041
  },
  {
   "constant": "ITEM_DARK_TERA_SHARD",
@@ -32447,7 +32447,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15048
+  "sourceLine": 15054
  },
  {
   "constant": "ITEM_DRAGON_TERA_SHARD",
@@ -32488,7 +32488,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15061
+  "sourceLine": 15067
  },
  {
   "constant": "ITEM_ELECTRIC_TERA_SHARD",
@@ -32529,7 +32529,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15074
+  "sourceLine": 15080
  },
  {
   "constant": "ITEM_FAIRY_TERA_SHARD",
@@ -32570,7 +32570,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15087
+  "sourceLine": 15093
  },
  {
   "constant": "ITEM_FIGHTING_TERA_SHARD",
@@ -32611,7 +32611,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15100
+  "sourceLine": 15106
  },
  {
   "constant": "ITEM_FIRE_TERA_SHARD",
@@ -32652,7 +32652,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15113
+  "sourceLine": 15119
  },
  {
   "constant": "ITEM_FLYING_TERA_SHARD",
@@ -32693,7 +32693,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15126
+  "sourceLine": 15132
  },
  {
   "constant": "ITEM_GHOST_TERA_SHARD",
@@ -32734,7 +32734,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15139
+  "sourceLine": 15145
  },
  {
   "constant": "ITEM_GRASS_TERA_SHARD",
@@ -32775,7 +32775,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15152
+  "sourceLine": 15158
  },
  {
   "constant": "ITEM_GROUND_TERA_SHARD",
@@ -32816,7 +32816,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15165
+  "sourceLine": 15171
  },
  {
   "constant": "ITEM_ICE_TERA_SHARD",
@@ -32857,7 +32857,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15178
+  "sourceLine": 15184
  },
  {
   "constant": "ITEM_NORMAL_TERA_SHARD",
@@ -32898,7 +32898,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15191
+  "sourceLine": 15197
  },
  {
   "constant": "ITEM_POISON_TERA_SHARD",
@@ -32939,7 +32939,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15204
+  "sourceLine": 15210
  },
  {
   "constant": "ITEM_PSYCHIC_TERA_SHARD",
@@ -32980,7 +32980,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15217
+  "sourceLine": 15223
  },
  {
   "constant": "ITEM_ROCK_TERA_SHARD",
@@ -33021,7 +33021,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15230
+  "sourceLine": 15236
  },
  {
   "constant": "ITEM_STEEL_TERA_SHARD",
@@ -33062,7 +33062,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15243
+  "sourceLine": 15249
  },
  {
   "constant": "ITEM_WATER_TERA_SHARD",
@@ -33103,7 +33103,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15256
+  "sourceLine": 15262
  },
  {
   "constant": "ITEM_ADAMANT_CRYSTAL",
@@ -33144,7 +33144,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15269
+  "sourceLine": 15275
  },
  {
   "constant": "ITEM_GRISEOUS_CORE",
@@ -33185,7 +33185,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15288
+  "sourceLine": 15294
  },
  {
   "constant": "ITEM_LUSTROUS_GLOBE",
@@ -33226,7 +33226,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15307
+  "sourceLine": 15313
  },
  {
   "constant": "ITEM_BLACK_AUGURITE",
@@ -33267,7 +33267,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15326
+  "sourceLine": 15332
  },
  {
   "constant": "ITEM_LINKING_CORD",
@@ -33308,7 +33308,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15344
+  "sourceLine": 15350
  },
  {
   "constant": "ITEM_PEAT_BLOCK",
@@ -33349,7 +33349,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15362
+  "sourceLine": 15368
  },
  {
   "constant": "ITEM_BERSERK_GENE",
@@ -33390,7 +33390,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15380
+  "sourceLine": 15386
  },
  {
   "constant": "ITEM_FAIRY_FEATHER",
@@ -33431,7 +33431,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15398
+  "sourceLine": 15404
  },
  {
   "constant": "ITEM_SYRUPY_APPLE",
@@ -33472,7 +33472,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15418
+  "sourceLine": 15424
  },
  {
   "constant": "ITEM_UNREMARKABLE_TEACUP",
@@ -33513,7 +33513,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15436
+  "sourceLine": 15442
  },
  {
   "constant": "ITEM_MASTERPIECE_TEACUP",
@@ -33554,7 +33554,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15454
+  "sourceLine": 15460
  },
  {
   "constant": "ITEM_CORNERSTONE_MASK",
@@ -33595,7 +33595,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15472
+  "sourceLine": 15478
  },
  {
   "constant": "ITEM_WELLSPRING_MASK",
@@ -33636,7 +33636,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15490
+  "sourceLine": 15496
  },
  {
   "constant": "ITEM_HEARTHFLAME_MASK",
@@ -33677,7 +33677,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15508
+  "sourceLine": 15514
  },
  {
   "constant": "ITEM_HEALTH_MOCHI",
@@ -33718,7 +33718,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15526
+  "sourceLine": 15532
  },
  {
   "constant": "ITEM_MUSCLE_MOCHI",
@@ -33759,7 +33759,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15542
+  "sourceLine": 15548
  },
  {
   "constant": "ITEM_RESIST_MOCHI",
@@ -33800,7 +33800,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15558
+  "sourceLine": 15564
  },
  {
   "constant": "ITEM_GENIUS_MOCHI",
@@ -33841,7 +33841,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15574
+  "sourceLine": 15580
  },
  {
   "constant": "ITEM_CLEVER_MOCHI",
@@ -33882,7 +33882,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15590
+  "sourceLine": 15596
  },
  {
   "constant": "ITEM_SWIFT_MOCHI",
@@ -33923,7 +33923,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15606
+  "sourceLine": 15612
  },
  {
   "constant": "ITEM_FRESH_START_MOCHI",
@@ -33964,7 +33964,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15622
+  "sourceLine": 15628
  },
  {
   "constant": "ITEM_GLIMMERING_CHARM",
@@ -34005,7 +34005,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15641
+  "sourceLine": 15647
  },
  {
   "constant": "ITEM_METAL_ALLOY",
@@ -34046,7 +34046,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15657
+  "sourceLine": 15663
  },
  {
   "constant": "ITEM_STELLAR_TERA_SHARD",
@@ -34087,7 +34087,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15674
+  "sourceLine": 15680
  },
  {
   "constant": "ITEM_JUBILIFE_MUFFIN",
@@ -34128,7 +34128,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15687
+  "sourceLine": 15693
  },
  {
   "constant": "ITEM_REMEDY",
@@ -34169,7 +34169,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15703
+  "sourceLine": 15709
  },
  {
   "constant": "ITEM_FINE_REMEDY",
@@ -34210,7 +34210,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15723
+  "sourceLine": 15729
  },
  {
   "constant": "ITEM_SUPERB_REMEDY",
@@ -34251,7 +34251,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15747
+  "sourceLine": 15753
  },
  {
   "constant": "ITEM_AUX_EVASION",
@@ -34292,7 +34292,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15771
+  "sourceLine": 15777
  },
  {
   "constant": "ITEM_AUX_GUARD",
@@ -34333,7 +34333,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15794
+  "sourceLine": 15800
  },
  {
   "constant": "ITEM_AUX_POWER",
@@ -34374,7 +34374,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15817
+  "sourceLine": 15823
  },
  {
   "constant": "ITEM_AUX_POWERGUARD",
@@ -34415,7 +34415,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15840
+  "sourceLine": 15846
  },
  {
   "constant": "ITEM_CHOICE_DUMPLING",
@@ -34456,7 +34456,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15864
+  "sourceLine": 15870
  },
  {
   "constant": "ITEM_SWAP_SNACK",
@@ -34497,7 +34497,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15877
+  "sourceLine": 15883
  },
  {
   "constant": "ITEM_TWICE_SPICED_RADISH",
@@ -34538,7 +34538,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15890
+  "sourceLine": 15896
  },
  {
   "constant": "ITEM_POKESHI_DOLL",
@@ -34579,7 +34579,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15904
+  "sourceLine": 15910
  },
  {
   "constant": "ITEM_STRANGE_BALL",
@@ -36600,7 +36600,7 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 15920
+  "sourceLine": 15926
  },
  {
   "constant": "ITEM_WEIRD_FOSSIL",
@@ -36682,6 +36682,6 @@
   "teachesMove": null,
   "megaTargets": [],
   "megaTarget": null,
-  "sourceLine": 14220
+  "sourceLine": 14226
  }
 ]

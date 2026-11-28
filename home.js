@@ -18,6 +18,16 @@ function renderHome() {
   const main = $('#home-main');
   if (!main || !D.progression) return;
   main.textContent = '';
+  // An Elite Four Challenge has its own overview (challenge.js).
+  if (typeof renderChallengeHome === 'function' && RUN.kind === 'challenge') {
+    renderChallengeHome(main);
+    return;
+  }
+  // A challenge save seen while this nuzlocke run is open: offer the right run.
+  if (typeof challengePendingCard === 'function') {
+    const card = challengePendingCard();
+    if (card) main.append(card);
+  }
   const P = RUN.progress || {};
   const all = roster();
   const alive = all.filter((m) => m.placement !== 'graveyard');
@@ -186,7 +196,8 @@ function renderHome() {
   const foot = el('div', 'hint');
   foot.style.marginTop = '16px';
   const st = $('#status-text') ? $('#status-text').textContent : '';
-  foot.textContent = `Data: ${st}. ${P.savePath ? `Save: ${P.savePath}` : 'No save set.'}`;
+  const savePath = runSavePath(RUN);
+  foot.textContent = `Data: ${st}. ${savePath ? `Save: ${savePath}` : 'No save set.'}`;
   main.append(foot);
 }
 

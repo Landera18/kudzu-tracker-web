@@ -13,6 +13,8 @@
     var H = root.KudzuAIEngineCore;
     var SC = H.SC, CFG = H.CFG, has = H.has, eff = H.eff, power = H.power, isStatus = H.isStatus, flag = H.flag, fx = H.fx,
         hold = H.hold, movesOf = H.movesOf, hasType = H.hasType, stage = H.stage, dmgOf = H.dmgOf;
+    // IsCritBlockingAbility in battle_util.c: Kudzu adds Leaf Guard and Magma Armor.
+    var CRIT_BLOCKERS = ["Battle Armor", "Shell Armor", "Leaf Guard", "Magma Armor"];
 
     // ------------------------------------------------------------------
     // AI_CheckBadMove (singles subset)
@@ -66,8 +68,8 @@
         if (ai.vol.throatChop && H.isSound(m)) return "ZERO";
         if (ai.vol.healBlock && H.isHealing(m)) return "ZERO";
 
+        // Null scores Explosion purely by the AI's HP (moveEffectScore); no random "consider" -5 here
         if (H.isExplosion(m)) {
-            if (!ctx.roll.explosion) adj(SC.AWFUL, "explosion: HP roll failed");
             if (effv === 0) adj(SC.WORST, "explosion: immune");
             else if ((pl.ability === "Damp" || ai.ability === "Damp") && !H.ignoresAbility(ai, m)) adj(SC.WORST, "explosion vs Damp");
         }
@@ -75,9 +77,6 @@
         switch (e) {
             case "HIT":
                 if (atkPri < 0 && H.aiIsFaster(ctx, m, null, true) && ai.hpPct < 40) adj(SC.BAD, "negative priority at low HP");
-                break;
-            case "FINAL_GAMBIT":
-                if (!ctx.roll.finalGambit) adj(SC.AWFUL, "Final Gambit roll failed");
                 break;
             case "ATTACK_UP": case "ATTACK_UP_2":
                 if (!H.statCanRise(ai, "atk") || !H.hasMoveWithCategory(ai, "Physical")) adj(SC.WORST, "Attack can't rise / no physical moves");
@@ -221,12 +220,15 @@
             case "REFLECT": if (ai.side.isReflect || ai.side.isAuroraVeil) adj(SC.WORST, "screen already up"); break;
             case "AURORA_VEIL": if (ai.side.isAuroraVeil || !H.weatherIs(field, H.ICY)) adj(SC.WORST, "Aurora Veil unusable"); break;
             case "OHKO":
-                if (!H.shouldTryOHKO(ctx, rng, m)) adj(SC.WORST, "OHKO not worth trying");
+                // Null: never the strongest attack, no kill bonus, no coin flip on accuracy; ruled out only where it can't work
+                if (ai.level < pl.level || (pl.ability === "Sturdy" && !H.ignoresAbility(ai, m))
+                 || (hold(pl) === "FOCUS_SASH" && H.atMaxHp(pl)) || hold(pl) === "FOCUS_BAND") adj(SC.DOMINATED, "OHKO can't work");
                 else if (pl.vol.lockOn) adj(8, "OHKO with Lock-On");
                 else {
                     var minHits = 255;
                     movesOf(ai).forEach(function (mm) { if (mm === m || isStatus(mm)) return; var h = H.hitsToKOBattler(ai, pl, mm, true); if (h > 0 && h < minHits) minHits = h; });
-                    if (minHits >= 3) adj(6, "OHKO beats 3HKO+");
+                    if (minHits >= 3) adj(SC.BASE_STATUS, "OHKO beats 3HKO+");
+                    else adj(SC.DEFAULT_STATUS, "OHKO (other attacks do better)");
                 }
                 break;
             case "MIST": if (ai.side.isMist) adj(SC.WORST, "Mist already up"); break;
@@ -309,7 +311,7 @@
                 break;
             case "FUTURE_SIGHT":
                 if (pl.vol.futureSight) adj(-SC.FIRST_TURN_HAZARD_HIGH, "Future Sight already pending");
-                else adj(SC.GOOD, "Future Sight");
+                else adj(SC.BASE_STATUS, "Future Sight (+6, Null)");
                 break;
             case "TELEPORT": adj(SC.WORST, "Teleport"); break;
             case "FIRST_TURN_ONLY":
@@ -414,7 +416,7 @@
             case "LOCK_ON": if (pl.vol.lockOn || ai.ability === "No Guard" || pl.ability === "No Guard") adj(SC.WORST, "Lock-On pointless"); break;
             case "LASER_FOCUS":
                 if (ai.vol.laserFocus) adj(SC.WORST, "already focused");
-                else if (pl.ability === "Shell Armor" || pl.ability === "Battle Armor") adj(SC.WORST + 2, "vs crit immunity");
+                else if (has(CRIT_BLOCKERS, pl.ability)) adj(SC.WORST + 2, "vs crit immunity");
                 break;
             case "DESTINY_BOND": if (ai.vol.destinyBond) adj(SC.WORST, "Destiny Bond active"); break;
             case "HEAL_BELL": if (!ai.status) adj(SC.WORST, "no status to heal"); break;
@@ -518,7 +520,9 @@
             case "INSTRUCT": adj(SC.WORST, "no partner"); break;
             case "QUASH": case "AFTER_YOU": adj(SC.WORST, "no partner"); break;
             case "SUCKER_PUNCH":
-                if ((H.hasMoveWithCategory(pl, "Status") && rng.pct(CFG.SUCKER_PUNCH_CHANCE, "Sucker Punch vs status move")) || H.aiIsSlower(ctx, m, null, true)) adj(SC.WORST, "Sucker Punch may fail");
+                // Null: only a repeat is avoided (66%); a status move on the player no longer matters
+                if (repeatSuckerPunchBlocked(ctx, m)) adj(SC.DOMINATED, "used Sucker Punch last turn (66% roll)");
+                else if (H.aiIsSlower(ctx, m, null, true)) adj(SC.WORST, "Sucker Punch may fail");
                 break;
             case "TAILWIND": if (ai.side.isTailwind) adj(SC.WORST, "Tailwind up"); break;
             case "LUCKY_CHANT": if (ai.side.isLuckyChant) adj(SC.WORST, "Lucky Chant up"); break;
@@ -709,6 +713,44 @@
         if (cw === "RAIN" && H.weatherIs(ctx.field, H.RAIN)) return false;
         return true;
     }
+    // Null (IsRepeatSuckerPunchBlocked): right after Sucker Punch / Thunderclap the AI treats it as
+    // unusable 66% of the time: no highest-damage or kill bonus, and -20
+    function repeatSuckerPunchBlocked(ctx, m) {
+        return eff(m) === "SUCKER_PUNCH" && !!ctx.opts.aiUsedSuckerPunch && !!ctx.roll.suckerPunch;
+    }
+    // Null: Explosion-type moves, Final Gambit and OHKO moves have their own scoring (never highest damage, no kill bonus)
+    function isScoredSacrifice(m) { return H.isExplosion(m) || eff(m) === "FINAL_GAMBIT" || eff(m) === "OHKO"; }
+    // Null: Palafin-Zero pivots out to come back as Hero (+12, not a highest-damage candidate)
+    function isPalafinZeroPivot(ctx, m) {
+        return has(["HIT_ESCAPE", "PARTING_SHOT", "TELEPORT", "WEATHER_AND_SWITCH"], eff(m))
+            && ctx.ai.mon.name === "Palafin" && ctx.ai.ability === "Zero to Hero" && !ctx.opts.aiLastMon;
+    }
+    // IsKnockOffWorthIt: Lagging Tail and Sticky Barb only hurt their holder, so does Iron Ball unless it can Fling it
+    function knockOffWorthIt(ctx) {
+        var pl = ctx.pl, h = hold(pl);
+        if (!pl.item || pl.ability === "Sticky Hold") return false;
+        if (h === "IRON_BALL") return H.hasMoveEffect(pl, "FLING");
+        return h !== "LAGGING_TAIL" && h !== "STICKY_BARB";
+    }
+    // WeakerAttackUtilityScore: Null's +6 for attacks worth more than their damage, only when NOT the strongest attack
+    function weakerAttackUtilityScore(ctx, m) {
+        var ai = ctx.ai, pl = ctx.pl;
+        switch (eff(m)) {
+            case "ABSORB": case "DREAM_EATER":
+                if (pl.ability !== "Liquid Ooze" && !ai.vol.healBlock && ai.hpPct <= 50) {
+                    var h = H.hitsToKOBattler(ai, pl, m, false);
+                    if (h !== 0 && h <= 4) return { score: SC.BASE_STATUS + (hold(ai) === "BIG_ROOT" ? SC.WEAK : 0), why: "drain at half HP or less (+6)" };
+                }
+                return null;
+            case "HIT_ESCAPE":
+                return (!ctx.opts.aiLastMon && H.bestHitsToKO(ctx) > 3) ? { score: SC.BASE_STATUS, why: "pivot: the AI needs 4+ hits (+6)" } : null;
+            case "KNOCK_OFF":
+                return (H.bestHitsToKO(ctx) > 3 && knockOffWorthIt(ctx)) ? { score: SC.BASE_STATUS, why: "Knock Off: the AI needs 4+ hits (+6)" } : null;
+            case "FURY_CUTTER": case "ECHOED_VOICE":
+                return { score: SC.BASE_STATUS, why: "chain move (+6)" };
+        }
+        return null;
+    }
     function restCanSleep(ctx) {
         var ai = ctx.ai, f = ctx.field;
         if (H.terrainAffected(ai, f, "Electric") || H.terrainAffected(ai, f, "Misty")) return false;
@@ -717,13 +759,27 @@
         return true;
     }
 
+    // GetsKillBonus: whether this move gets tryToFaint's kill bonus this turn
+    function getsKillBonus(ctx, m, faster) {
+        if (isStatus(m.np || m) || isScoredSacrifice(m) || repeatSuckerPunchBlocked(ctx, m)) return false;
+        return H.canIndexMoveFaintTarget(ctx, m) && (!H.isSelfSacrifice(m) || H.shouldConsiderSelfSacrifice(ctx, m, faster));
+    }
+    // Kudzu KO guard (AI_HasKillThisTurn): one of the AI's moves gets the kill bonus this turn (not counting moves
+    // that still have to charge)
+    function aiHasKillThisTurn(ctx) {
+        return movesOf(ctx.ai).some(function (mm) {
+            return !isTwoTurnNotSemiInvulnerable(ctx, mm) && getsKillBonus(ctx, mm, H.aiIsFaster(ctx, mm, null, true));
+        });
+    }
+
     // ------------------------------------------------------------------
     // AI_TryToFaint
     function tryToFaint(ctx, rng, m, score, adj) {
         var ai = ctx.ai;
         if (isStatus(m.np || m)) return; // Nature Power counts as the attack it calls
+        if (isScoredSacrifice(m) || repeatSuckerPunchBlocked(ctx, m)) return; // Null: no kill bonus for these
         var faster = H.aiIsFaster(ctx, m, null, true);
-        if (H.canIndexMoveFaintTarget(ctx, m) && (!H.isSelfSacrifice(m) || H.shouldConsiderSelfSacrifice(ctx, m, faster))) {
+        if (getsKillBonus(ctx, m, faster)) {
             adj(faster ? SC.FAST_KILL : SC.SLOW_KILL, faster ? "KOs and moves first" : "KOs but moves second");
             if (has(H.MOXIE_ABILITIES, ai.ability)) adj(SC.WEAK, "Moxie-type KO bonus");
         } else if (H.canTargetFaintAi(ctx) && speedOnlyOrder(ctx) !== 1 && H.movePriority(ai, m, ctx.field) > 0) {
@@ -748,9 +804,15 @@
         if (power(m.np || m) !== 0) {
             if (H.hitsToKOBattler(ctx.ai, ctx.pl, m, true) === 0) { adj(SC.NO_DAMAGE_OR_FAILS, "does no damage"); return "RET"; }
         }
-        moveEffectScore(ctx, rng, m, adj);
-        additionalEffectScore(ctx, rng, m, adj);
-        if (hold(ctx.ai) === "BLUNDER_POLICY") adj(m.accv <= CFG.LOW_ACCURACY_THRESHOLD ? SC.GOOD : SC.AWFUL, "Blunder Policy");
+        var total = 0;
+        var track = function (v, why) { total += v; adj(v, why); };
+        moveEffectScore(ctx, rng, m, track);
+        additionalEffectScore(ctx, rng, m, track);
+        if (hold(ctx.ai) === "BLUNDER_POLICY") track(m.accv <= CFG.LOW_ACCURACY_THRESHOLD ? SC.GOOD : SC.AWFUL, "Blunder Policy");
+        // Kudzu KO guard: when one of its moves KOs this turn the AI takes the KO, so a status move keeps none of its
+        // bonus (penalties stay). Sleep Talk is exempt: an asleep AI can't use the attack.
+        if (total > 0 && isStatus(m.np || m) && eff(m) !== "SLEEP_TALK" && aiHasKillThisTurn(ctx))
+            adj(-total, "KO guard: the AI has a KO this turn");
         return null;
     }
 
@@ -770,6 +832,24 @@
             if (ai.mon.name === "Meloetta") adj(SC.PERFECT, "Relic Song (Aria)");
             else if (ai.mon.name === "Meloetta-Pirouette" && rng.pct(25, "Relic Song roll")) adj(SC.WEAK, "Relic Song (Pirouette)");
         }
+        // Null: Explosion-type moves are scored only by the AI's HP (never highest damage, no kill bonus)
+        if (H.isExplosion(m) && stage(pl, "eva") <= 6) {
+            adj(H.explosionMementoHPScore(ctx, rng), "explosion HP table");
+            if (ctx.opts.aiLastMon) adj(ctx.opts.playerLastMon ? SC.SLIGHT_BAD : SC.WORST, "explosion on the last mon");
+        }
+        // Null: Meteor Beam / Electro Shot +9 when they fire this turn (Power Herb, or rain for Electro Shot), else -20;
+        // Sky Attack / Freeze Shock / Ice Burn only get the -20 when they would have to charge
+        if (m.name === "Meteor Beam" || m.name === "Electro Shot") {
+            if (isTwoTurnNotSemiInvulnerable(ctx, m)) adj(SC.DOMINATED, "would have to charge first");
+            else adj(SC.HIGH_PRIORITY, "fires this turn (+9)");
+            return;
+        }
+        if ((m.name === "Sky Attack" || m.name === "Freeze Shock" || m.name === "Ice Burn") && isTwoTurnNotSemiInvulnerable(ctx, m)) {
+            adj(SC.DOMINATED, "would have to charge first");
+            return;
+        }
+        // Null: a recharge move (Hyper Beam, Giga Impact, ...) that won't KO: -1
+        if (H.hasFx(m, "RECHARGE", true) && !H.canIndexMoveFaintTarget(ctx, m)) adj(SC.SLIGHT_BAD, "recharge move that won't KO");
 
         switch (nv) {
             case "POISON": case "TOXIC": H.increasePoisonScore(ctx, rng, m, adj); break;
@@ -783,7 +863,7 @@
                 // Yawn carries a sleep status argument too, so the ROM scores it twice (nonvolatile switch above, then this).
                 H.increaseSleepScore(ctx, rng, m, function (v, label) { adj(v, label + " (Yawn effect, counted again)"); });
                 break;
-            case "ABSORB": case "DREAM_EATER": if (H.shouldAbsorb(ctx, rng, m)) adj(SC.DECENT, "drain worth it"); break;
+            case "ABSORB": case "DREAM_EATER": break; // Null: +6 in compareDamagingMoves at half HP or less
             case "AQUA_RING": if (hold(ai) === "BIG_ROOT") adj(SC.DECENT, "Aqua Ring + Big Root"); break;
             case "STRENGTH_SAP": {
                 var atkStat = Math.floor(pl.mon.rawStats.atk * H.STAT_STAGE_RATIO[stage(pl, "atk")][0] / H.STAT_STAGE_RATIO[stage(pl, "atk")][1]);
@@ -906,10 +986,10 @@
                     else adj(SC.GOOD_STATUS, "Rest");
                 } else adj(SC.DEFAULT_STATUS, "Rest (not needed yet)");
                 break;
-            case "OHKO": if (ai.vol.lockOn) adj(SC.BEST, "OHKO after Lock-On"); break;
+            case "OHKO": break; // scored in checkBadMove (Null), including the Lock-On +8
             case "MEAN_LOOK": case "OCTOLOCK": if (H.shouldTrap(ctx, false)) adj(6, "trap the foe"); break;
             case "FOCUS_ENERGY": case "LASER_FOCUS":
-                if (pl.ability === "Shell Armor" || pl.ability === "Battle Armor") adj(SC.WORST, "foe can't be crit");
+                if (has(CRIT_BLOCKERS, pl.ability)) adj(SC.WORST, "foe can't be crit");
                 else if (ai.ability === "Super Luck" || ai.ability === "Sniper" || hold(ai) === "SCOPE_LENS" || movesOf(ai).some(function (mm) { return mm.d && mm.d.crit > 0; })) adj(SC.GOOD_STATUS, "crit synergy");
                 else adj(SC.BASE_STATUS, "Focus Energy");
                 break;
@@ -925,14 +1005,38 @@
             case "SHED_TAIL": adj(H.substituteMoveScore(ctx, m), "Substitute value"); break;
             case "MIMIC": break;
             case "LEECH_SEED":
+                if (H.canTargetFaintAi(ctx)) { adj(SC.DOMINATED, "Leech Seed while the player can KO (Null)"); break; }
                 if (hasType(pl, "Grass") || pl.side.isSeeded || H.hasMoveEffect(pl, "RAPID_SPIN") || pl.ability === "Liquid Ooze" || pl.ability === "Magic Guard") break;
                 adj(SC.BASE_STATUS, "Leech Seed");
                 break;
+            case "MEMENTO":
+                // Null: same HP table as Explosion; checkBadMove already rules it out on the AI's last mon
+                if (stage(pl, "eva") <= 6) {
+                    adj(H.explosionMementoHPScore(ctx, rng), "Memento HP table");
+                    if (!H.canLowerStat(ctx, m, "atk") && !H.canLowerStat(ctx, m, "spa")) adj(SC.DOMINATED, "foe's Attack and Sp. Atk can't drop");
+                }
+                break;
+            case "FINAL_GAMBIT": {
+                // Null: never highest damage, no kill bonus; this is its whole score
+                var gambitFaster = H.aiIsFaster(ctx, m, null, true);
+                if (gambitFaster && ai.hp >= pl.hp) adj(SC.GREAT_STATUS, "Final Gambit: faster, HP >= foe's");
+                else if (gambitFaster && H.canTargetFaintAi(ctx)) adj(SC.GOOD_STATUS, "Final Gambit: faster and about to faint");
+                else adj(SC.BASE_STATUS, "Final Gambit");
+                if (ctx.opts.aiLastMon) adj(ctx.opts.playerLastMon ? SC.SLIGHT_BAD : SC.WORST, "Final Gambit on the last mon");
+                break;
+            }
             case "TELEPORT": case "HIT_ESCAPE": case "PARTING_SHOT": case "WEATHER_AND_SWITCH": {
-                if (isStatus(m)) adj(SC.BASE_STATUS, "status pivot");
-                var p = H.shouldPivot(ctx, rng, m);
-                if (p === "DONT") adj(SC.AWFUL, "no reason to pivot");
-                else if (p === "SHOULD") adj(SC.BEST, "good pivot");
+                // Null replaces upstream's ShouldPivot (+4 / -5)
+                if (isPalafinZeroPivot(ctx, m)) { adj(12, "Palafin-Zero pivots to become Hero"); break; }
+                if (isStatus(m)) {
+                    adj(SC.BASE_STATUS, "status pivot");
+                    if (e === "TELEPORT" || e === "WEATHER_AND_SWITCH") {
+                        if (H.aiIsFaster(ctx, m, null, true) && H.canTargetFaintAi(ctx)) adj(SC.DOMINATED, "faster and about to be KO'd");
+                        else if (H.bestHitsToKO(ctx) > 3 && rng.pct(50, "pivot roll")) adj(SC.WEAK, "AI can't make progress");
+                    }
+                }
+                // U-turn / Volt Switch / Flip Turn get their +6 in compareDamagingMoves, when not the strongest attack
+                if ((e === "HIT_ESCAPE" || e === "PARTING_SHOT") && H.hasPhazingMove(pl)) adj(SC.SLIGHT_BAD, "foe can phaze");
                 break;
             }
             case "BATON_PASS":
@@ -1015,7 +1119,11 @@
             case "PERISH_SONG": if (H.isTrapped(ctx)) adj(SC.BASE_STATUS, "Perish Song on a trapped foe"); break;
             case "NIGHTMARE": adj(SC.BASE_STATUS, "Nightmare"); break; // CheckBadMove rules out a target that isn't asleep
             case "WEATHER": if (H.weatherScore(ctx, m) > 0) adj(SC.BASE_STATUS, "weather worth setting"); break;
-            case "FELL_STINGER": if (stage(ai, "atk") < 12 && ai.ability !== "Contrary" && H.canIndexMoveFaintTarget(ctx, m)) adj(SC.BEST, "Fell Stinger KO"); break;
+            case "FELL_STINGER": // Null: +9 faster / +6 slower on top of the kill bonus (Kudzu keeps the +6 Atk / Contrary guards)
+                if (stage(ai, "atk") < 12 && ai.ability !== "Contrary" && H.canIndexMoveFaintTarget(ctx, m)) {
+                    if (H.aiIsFaster(ctx, m, null, true)) adj(9, "Fell Stinger KO, faster"); else adj(6, "Fell Stinger KO, slower");
+                }
+                break;
             case "BELLY_DRUM": {
                 if (stage(ai, "atk") >= 10 || !H.hasMoveWithCategory(ai, "Physical") || ai.ability === "Contrary") { adj(SC.DOMINATED, "Belly Drum pointless"); break; }
                 var hpAfter = ai.hp - Math.floor(ai.maxHp / 2);
@@ -1070,7 +1178,7 @@
                 if (pl.ability === "Contrary") adj(SC.GOOD, "Flatter vs Contrary");
                 H.increaseConfusionScore(ctx, rng, m, adj);
                 break;
-            case "FURY_CUTTER": if (hold(ai) === "METRONOME") adj(SC.GOOD, "Fury Cutter + Metronome"); break;
+            case "FURY_CUTTER": case "ECHOED_VOICE": if (ctx.opts.aiChainedLastTurn) adj(SC.DECENT, "keeps the chain going"); break; // Null; +6 in compareDamagingMoves
             case "ATTRACT":
                 if (H.aiIsSlower(ctx, m, null, true) && H.willFaintFromSecondary(pl, field)) break;
                 if (pl.status || pl.vol.confused || H.isTrapped(ctx)) adj(SC.GOOD_STATUS, "Attract"); else adj(SC.BASE_STATUS, "Attract");
@@ -1097,8 +1205,20 @@
                 if (e === "TRICK") adj(SC.DEFAULT_STATUS, "Trick base");
                 trickScore(ctx, m, adj);
                 break;
-            case "CORROSIVE_GAS": case "KNOCK_OFF":
-                if (pl.item && pl.ability !== "Sticky Hold" && !(e === "KNOCK_OFF" && ai.ability === "Sticky Hold")) {
+            case "KNOCK_OFF": break; // Null: +6 in compareDamagingMoves when the AI needs 4+ hits; no +2 on top of the strongest attack
+            case "PURSUIT": {
+                // Null; +11 when Pursuit itself KOs (picked over the AI's other KOs), and the low-HP scores only apply
+                // when no move KOs this turn
+                if ((ai.ability === "Truant" || ai.ability === "Defeatist") && has(["Mummy", "Wandering Spirit", "Lingering Aroma"], pl.ability)) { adj(12, "Pursuit into a Mummy-type ability"); break; }
+                if (H.canIndexMoveFaintTarget(ctx, m)) adj(11, "Pursuit is the KO move");
+                else if (aiHasKillThisTurn(ctx)) break;
+                else if (pl.hpPct < 20) adj(SC.PERFECT, "Pursuit on a foe under 20%");
+                else if (pl.hpPct < 40 && rng.pct(50, "Pursuit roll")) adj(SC.GREAT_STATUS, "Pursuit on a foe under 40%");
+                if (H.aiIsFaster(ctx, m, null, true)) adj(SC.GOOD, "Pursuit, faster");
+                break;
+            }
+            case "CORROSIVE_GAS":
+                if (pl.item && pl.ability !== "Sticky Hold") {
                     var h = hold(pl);
                     if (h === "IRON_BALL") { if (H.hasMoveEffect(pl, "FLING")) adj(SC.DECENT, "Knock Off Iron Ball"); }
                     else if (h !== "LAGGING_TAIL" && h !== "STICKY_BARB") adj(SC.DECENT, "removes foe's item");
@@ -1112,7 +1232,6 @@
                 else if (!ctx.opts.firstTurn) adj(SC.WEAK, "Imprison");
                 break;
             case "REFRESH": if (H.statusIs(ai, ["psn", "tox", "brn", "par"]) && H.shouldCureOwnStatus(ai)) adj(SC.BASE_STATUS, "Refresh"); break;
-            case "TAKE_HEART": if (ai.status || H.statCanRise(ai, "spa") || H.statCanRise(ai, "spd")) adj(SC.DECENT, "Take Heart"); break;
             case "PSYCHO_SHIFT":
                 if (H.statusIs(ai, ["psn", "tox"])) H.increasePoisonScore(ctx, rng, m, adj);
                 else if (ai.status === "brn") H.increaseBurnScore(ctx, rng, m, adj);
@@ -1139,6 +1258,7 @@
                 if (H.hasMoveWithCategory(pl, "Physical") && !H.hasMoveWithCategory(pl, "Special")) adj(H.defensiveSetupScore(ctx, rng, true, false), "defensive setup");
                 else adj(H.offensiveSetupScore(ctx, rng, true, false), "offensive setup");
                 break;
+            case "TAKE_HEART": // Null: mixed setup scored like Calm Mind (it also cures the user's status)
             case "CALM_MIND":
                 if (H.shouldBlockSetup(ctx, m)) { adj(SC.DOMINATED, "setup blocked (KO'd / Unaware / Haze)"); break; }
                 if (H.hasMoveWithCategory(pl, "Special") && !H.hasMoveWithCategory(pl, "Physical")) adj(H.defensiveSetupScore(ctx, rng, false, true), "defensive setup");
@@ -1357,6 +1477,8 @@
     function additionalEffectScore(ctx, rng, m, adj) {
         var ai = ctx.ai, pl = ctx.pl, field = ctx.field, predicted = ctx.playerLastMove;
         if (H.sheerForceAffected(ai, m)) return;
+        // Null: Meteor Beam / Electro Shot are scored as a whole in moveEffectScore (+9 / -20)
+        if (m.name === "Meteor Beam" || m.name === "Electro Shot") return;
         H.guaranteedEffects(ai, m).forEach(function (f) {
             var name = f[0], self = !!f[2];
             var st = H.parseStatFx(name);
@@ -1387,6 +1509,8 @@
                     break;
                 }
                 case "WRAP":
+                    // Null: no binding move into a target that can't be trapped (AI_CanBattlerEscape: Ghost, Shed Shell, Run Away)
+                    if (hasType(pl, "Ghost") || hold(pl) === "SHED_SHELL" || pl.ability === "Run Away") { adj(SC.DOMINATED, "foe can't be trapped"); break; }
                     if (!H.hasMoveEffect(pl, "RAPID_SPIN") && H.shouldTrap(ctx, true)) { adj(rng.pct(80, "trap roll") ? 6 : 8, "trapping damage"); if (hold(ai) === "BINDING_BAND" || hold(ai) === "GRIP_CLAW") adj(1, "Binding Band/Grip Claw"); }
                     break;
                 case "SALT_CURE": adj(rng.pct(80, "Salt Cure roll") ? 6 : 7, "Salt Cure"); if (hasType(pl, "Water") || hasType(pl, "Steel")) adj(SC.WEAK, "Salt Cure vs Water/Steel"); break;
@@ -1497,7 +1621,8 @@
             var m = moves[i];
             if (!m.present || power(m.np || m) === 0) return false;
             if (H.hitsToKOBattler(ai, pl, m, false) === 0) return false;
-            if (has(["Relic Song", "Rollout", "Ice Ball", "Future Sight", "Doom Desire", "Meteor Beam"], m.name)) return false;
+            if (isScoredSacrifice(m) || repeatSuckerPunchBlocked(ctx, m) || isPalafinZeroPivot(ctx, m)) return false; // Null
+            if (has(["Relic Song", "Rollout", "Ice Ball", "Future Sight", "Doom Desire", "Meteor Beam", "Electro Shot"], m.name)) return false;
             return true;
         }
         var rolled = [0, 0, 0, 0], candidate = [false, false, false, false], recoilKO = [false, false, false, false], best = 0;
@@ -1526,6 +1651,8 @@
             } else if (shouldCompare(j)) {
                 var dropped = guaranteedStatDropFromAttack(ctx, moves[j]);
                 if (dropped) adjFor(j, guaranteedStatDropAttackScore(ctx, rng, moves[j], dropped), "weaker attack with a guaranteed " + dropped + " drop");
+                var util = weakerAttackUtilityScore(ctx, moves[j]);
+                if (util) adjFor(j, util.score, util.why);
             }
         }
     }
@@ -1536,10 +1663,11 @@
         var ai = ctx.ai;
         var scores = [], traces = [[], [], [], []];
         // SetupRandomRollsForAIMoveSelection rolls these every turn; only branch when a move can read them.
-        var hasBoom = movesOf(ai).some(H.isExplosion), hasGambit = H.hasMoveEffect(ai, "FINAL_GAMBIT");
+        // Explosion and Final Gambit no longer read their rolls (Null scores them deterministically / by HP),
+        // so only the repeat Sucker Punch roll branches
+        var repeatSucker = !!ctx.opts.aiUsedSuckerPunch && H.hasMoveEffect(ai, "SUCKER_PUNCH");
         ctx.roll = {
-            explosion: hasBoom ? rng.pct(H.explosionChanceFromHP(ai.hpPct), "explosion HP chance") : false,
-            finalGambit: hasGambit ? rng.pct(CFG.FINAL_GAMBIT_CHANCE, "Final Gambit chance") : false
+            suckerPunch: repeatSucker ? rng.pct(CFG.SUCKER_PUNCH_REPEAT_AVOID_CHANCE, "repeat Sucker Punch roll") : false
         };
         for (var i = 0; i < 4; i++) scores[i] = ai.moves[i].present ? SC.DEFAULT : 0;
         var fns = [["bad", checkBadMove], ["faint", tryToFaint], ["viability", checkViability]];

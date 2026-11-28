@@ -41,21 +41,31 @@ const currentRunName = () => RUN.name || 'run1';
 /* A name that will be the file name, minus anything that cannot be. */
 const cleanRunName = (s) => String(s || '').replace(/[^\w \-]+/g, '').trim().slice(0, 64);
 
-async function startNewRun(name, ending) {
+async function startNewRun(name, ending, opts) {
   // The run being left goes to disk first, and is waited for: the debounced
   // autosave would otherwise fire after RUN points at the new run, and the
   // last edits of the old one - its ending included - would never be written.
   const left = RUN;
   let previous = null;
+  let leftOwner = null;
   if (typeof runHasProgress === 'function' && runHasProgress(left)) {
     if (ending) left.ending = ending;
     clearTimeout(autosaveTimer);
     autosavePending = false;
     await writeRunNow(left);
     previous = { name: left.name, ending: left.ending || null };
+    leftOwner = runOwnerOf(left);
   }
   RUN = newRun();                       // tracker.js's factory
   RUN.name = name;
+  // The run's own save: the one chosen for it, or the file being watched now.
+  RUN.savePath = (opts && opts.savePath) || SYNC.status?.path || null;
+  // That file may still hold the run just left, if the next game has not been
+  // saved yet. Reading it would fill the new run with the old one's Pokémon.
+  if (leftOwner && samePath(runSavePath(left), RUN.savePath)) RUN.awaitNewTrainer = leftOwner.otId;
+  // An Elite Four Challenge run follows a challenge save and nothing else
+  // (challenge.js); set before the save read this function ends with.
+  if (opts && opts.kind) RUN.kind = opts.kind;
   RUN.previous = previous;
   RUN.fingerprint = D.manifestFingerprint || null;
   RUN.hackVersion = D.hackVersion ? D.hackVersion.string : null;
@@ -68,11 +78,17 @@ async function startNewRun(name, ending) {
   renderAll();
   await refreshRuns();
   // A new run's progress comes from the save straight away.
-  if (typeof progressState === 'function') progressState().saveMtimeMs = null;
+  if (typeof progressState === 'function') {
+    await followRunSave().catch(() => {});
+    progressState().saveMtimeMs = null;
+    SYNC.foreign = null;
+  }
   if (typeof syncTick === 'function') syncTick().catch(() => {});
 }
 
-async function loadRunNamed(name) {
+/* `keepSave`: the run is taking over the file being watched, not going back to
+   the one it last followed. */
+async function loadRunNamed(name, opts) {
   const doc = await (await fetch(`api/run/${encodeURIComponent(name)}`)).json();
   if (doc.error) { $('#runs-status').textContent = `could not load ${name}`; return; }
   // Flush the run being left first, so switching never loses its last edits.
@@ -83,8 +99,132 @@ async function loadRunNamed(name) {
   renderAll();
   await refreshRuns();
   $('#runs-status').textContent = `switched to ${name}`;
-  if (typeof progressState === 'function') progressState().saveMtimeMs = null;
+  if (typeof progressState === 'function') {
+    if (opts && opts.keepSave) RUN.savePath = SYNC.status?.path || RUN.savePath;
+    else await followRunSave().catch(() => {});
+    progressState().saveMtimeMs = null;
+    SYNC.foreign = null;
+    muteForeignPrompt();
+  }
   if (typeof syncTick === 'function') syncTick().catch(() => {});
+}
+
+/* ── starting a run from one dialog ───────────────────────────────── */
+
+function newRunNameProblem(name) {
+  if (!name) return 'Give the new run a name.';
+  if (name === currentRunName() || runList.some((r) => r.name === name)) return `A run called ${name} already exists.`;
+  return null;
+}
+
+/** The New run button: name, save file and the old run's ending, all at once. */
+async function promptNewRun() {
+  await fetchRunList();
+  const typed = cleanRunName($('#runs-name').value);
+  const st = SYNC.status;
+  const answer = await askRunEnding(RUN, {
+    starting: {
+      title: runHasProgress(RUN) ? `New run - how did "${currentRunName()}" end?` : 'New run',
+      name: typed && !newRunNameProblem(typed) ? typed : nextRunName(currentRunName()),
+      check: newRunNameProblem,
+      savePath: st && !st.web ? st.path || '' : null,
+      browse: !!(st && st.browseAvailable),
+    },
+  });
+  if (answer === 'cancel') { $('#runs-status').textContent = 'new run cancelled'; return; }
+  await startNewRun(answer.name, answer.ending, { savePath: answer.savePath || null });
+  $('#runs-status').textContent = answer.ending
+    ? `started ${answer.name}; ${RUN.previous ? RUN.previous.name : 'the last run'} recorded as ${endingSummary(answer.ending)}`
+    : `started ${answer.name}`;
+}
+
+/* ── a save from a different trainer ──────────────────────────────── */
+
+/** The next name in the run's own pattern: "run8" -> "run9",
+ *  "run1 version 12" -> "run2 version 12". */
+function nextRunName(name) {
+  const base = String(name || 'run1');
+  const bump = (n) => (/\d/.test(base)
+    ? base.replace(/\d+/, (d) => String(Number(d) + n))
+    : `${base} ${n + 1}`);
+  for (let n = 1; n < 1000; n += 1) {
+    const candidate = cleanRunName(bump(n));
+    if (!runList.some((r) => r.name === candidate)) return candidate;
+  }
+  return '';
+}
+
+/** Going back to a run already on file needs no questions about endings. */
+function askSwitchRun(name, f) {
+  return new Promise((resolve) => {
+    const wrap = el('div');
+    wrap.id = 'dialog';
+    const card = el('div', 'modal-card dialog-card');
+    const head = el('header');
+    head.append(el('strong', null, `This save belongs to "${name}"`));
+    card.append(head);
+    const body = el('div', 'dialog-body');
+    body.append(el('div', 'note', `The save is ${ownerText(f.owner)}. The open run, "${RUN.name}", follows `
+      + `${ownerText(f.was)}, so nothing from the save has been written into it.`));
+    card.append(body);
+    const foot = el('div', 'dialog-foot');
+    const later = el('button', 'btn ghost', 'Not now');
+    const go = el('button', 'btn', `Switch to "${name}"`);
+    foot.append(later, el('div', 'grow'), go);
+    card.append(foot);
+    wrap.append(card);
+    document.body.append(wrap);
+    go.focus();
+
+    const close = (value) => { wrap.remove(); document.removeEventListener('keydown', onKey); resolve(value); };
+    const onKey = (ev) => { if (ev.key === 'Escape') close(false); };
+    document.addEventListener('keydown', onKey);
+    wrap.addEventListener('mousedown', (ev) => { if (ev.target === wrap) close(false); });
+    later.addEventListener('click', () => close(false));
+    go.addEventListener('click', () => close(true));
+  });
+}
+
+/**
+ * A different trainer's save is waiting (progress.js). If a run on file follows
+ * that trainer it is one click to go back to; otherwise this is a new game, and
+ * one dialog ends the old run and starts the new one.
+ * Resolves true when a run now follows the save, false for "not now".
+ */
+async function resolveForeignSave(f) {
+  await fetchRunList();
+  await fetchAllRuns();
+  const match = [...runList]
+    .sort((a, b) => (b.savedAt || '').localeCompare(a.savedAt || ''))
+    .find((r) => r.name !== currentRunName() && runDocs[r.name]?.kind !== 'challenge'
+      && runOwnerOf(runDocs[r.name])?.otId === f.owner.otId);
+  if (match) {
+    if (!await askSwitchRun(match.name, f)) return false;
+    await loadRunNamed(match.name, { keepSave: true });
+    return true;
+  }
+
+  const answer = await askRunEnding(RUN, {
+    starting: {
+      title: `New save found - did "${currentRunName()}" end?`,
+      lead: `The save now belongs to ${ownerText(f.owner)}, and this run follows ${ownerText(f.was)}. `
+        + 'Nothing from the save has been written into this run.',
+      name: nextRunName(currentRunName()),
+      check: newRunNameProblem,
+      keep: true,
+    },
+  });
+  if (answer === 'cancel') return false;
+  if (answer === 'keep') {
+    RUN.saveOwner = f.owner;
+    saveRun();
+    return true;
+  }
+  await startNewRun(answer.name, answer.ending);
+  $('#runs-status').textContent = answer.ending
+    ? `started ${answer.name}; ${RUN.previous ? RUN.previous.name : 'the last run'} recorded as ${endingSummary(answer.ending)}`
+    : `started ${answer.name}`;
+  return true;
 }
 
 async function renameRun(to) {
@@ -161,6 +301,9 @@ function importRun(file) {
       // An imported run keeps its own name unless that would overwrite the
       // run being played.
       if (RUN.name === currentRunName()) RUN.name = cleanRunName(file.name.replace(/\.json$/i, '')) || RUN.name;
+      // A path from wherever this file came from means nothing here.
+      RUN.savePath = null;
+      if (RUN.progress) RUN.progress.savePath = null;
       syncRulesToUI(); saveRun(); renderAll();
       refreshRuns();
       $('#runs-status').textContent = `imported ${file.name} as ${RUN.name}`;
@@ -247,8 +390,10 @@ function renderRuns() {
     main.append(el('div', 'empty', 'No run files yet. The run you are playing is written on its first change.'));
   } else {
     const t = el('table', 'grid');
+    // Which file each run follows. The web edition has no paths to show.
+    const showSave = runList.some((r) => r.savePath);
     t.innerHTML = '<tr><th>Run</th><th>Caught</th><th>Deaths</th><th>How it ended</th><th>Saved</th>'
-      + '<th>Dataset</th><th></th></tr>';
+      + `${showSave ? '<th>Save file</th>' : ''}<th>Dataset</th><th></th></tr>`;
     for (const r of runList) {
       const tr = el('tr');
       const nameCell = el('td');
@@ -290,6 +435,12 @@ function renderRuns() {
       }
       tr.append(endCell);
       tr.append(el('td', 'const', (r.savedAt || '').slice(0, 16).replace('T', ' ')));
+      if (showSave) {
+        const path = r.name === currentRunName() ? runSavePath(RUN) : r.savePath;
+        const saveCell = el('td', 'const', path ? path.split(/[\\/]/).pop() : '—');
+        saveCell.title = path || '';
+        tr.append(saveCell);
+      }
 
       // A run created against different data may not line up with what is
       // loaded now, so say when they differ rather than quietly mixing them.
@@ -332,7 +483,7 @@ function renderRuns() {
       if (runBackupsOpen === r.name) {
         const brow = el('tr');
         const cell = el('td');
-        cell.colSpan = 7;
+        cell.colSpan = showSave ? 8 : 7;
         if (!runBackups.length) cell.append(el('div', 'const', 'no backups yet'));
         else {
           const list = el('div', 'backups');
@@ -470,31 +621,9 @@ async function initRuns() {
     renderRuns();
   }));
 
-  $('#runs-new').addEventListener('click', () => {
-    const name = cleanRunName($('#runs-name').value);
-    if (!name) { $('#runs-status').textContent = 'give the new run a name first'; return; }
-    if (name === currentRunName()) { $('#runs-status').textContent = 'that is the run you are playing; pick another name'; return; }
-    if (runList.some((r) => r.name === name)) { $('#runs-status').textContent = `a run called ${name} exists - switch to it instead`; return; }
-    if ($('#runs-new').textContent === 'New run') {
-      $('#runs-new').textContent = `Start "${name}"?`;
-      return;
-    }
-    $('#runs-new').textContent = 'New run';
-    // The run being left is over (or parked): ask how it ended while it is
-    // still fresh. Nothing to ask of a run with nothing in it.
-    (async () => {
-      let ending = null;
-      if (typeof askRunEnding === 'function' && runHasProgress(RUN)) {
-        ending = await askRunEnding(RUN);
-        if (ending === 'cancel') { $('#runs-status').textContent = 'new run cancelled'; return; }
-      }
-      await startNewRun(name, ending);
-      $('#runs-status').textContent = ending
-        ? `started ${name}; ${RUN.previous ? RUN.previous.name : 'the last run'} recorded as ${endingSummary(ending)}`
-        : `started ${name}`;
-    })();
-  });
-  $('#runs-name').addEventListener('input', () => { $('#runs-new').textContent = 'New run'; });
+  $('#runs-new').addEventListener('click', () => { promptNewRun().catch((e) => {
+    $('#runs-status').textContent = `new run failed: ${(e && e.message) || e}`;
+  }); });
   $('#runs-rename').addEventListener('click', () => {
     const name = cleanRunName($('#runs-name').value);
     if (!name || name === currentRunName()) { $('#runs-status').textContent = 'type a new name for the run you are playing'; return; }

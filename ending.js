@@ -52,7 +52,7 @@ function endingTrainerOptions() {
   rows.sort((a, b) => (a.p.splitIndex ?? 998) - (b.p.splitIndex ?? 998)
     || (a.p.locationIndex ?? 998) - (b.p.locationIndex ?? 998)
     || (a.p.hops ?? 0) - (b.p.hops ?? 0)
-    || (a.t.sourceLine || 0) - (b.t.sourceLine || 0));
+    || trainerSeq(a.t) - trainerSeq(b.t));
   return rows;
 }
 
@@ -65,9 +65,17 @@ function trainerDisplay(t) {
 /**
  * Ask how `run` ended. Resolves to an ending object, to null for "Skip", or to
  * the string 'cancel' when the dialog is dismissed and nothing should happen.
+ *
+ * With `opts.starting` ({title, lead, name, check, savePath, browse, keep}) it
+ * is the one dialog for starting a run: it also names the new run, can choose
+ * its save file, and with `keep` can stay on the old run. A run with nothing in
+ * it is asked only for the name. Resolves to {ending, name, savePath}, 'keep'
+ * or 'cancel'.
  */
 function askRunEnding(run, opts) {
   const forNewRun = !(opts && opts.standalone);
+  const starting = (opts && opts.starting) || null;
+  const askEnding = !starting || runHasProgress(run);
   return new Promise((resolve) => {
     const old = document.getElementById('dialog');
     if (old) old.remove();
@@ -75,20 +83,24 @@ function askRunEnding(run, opts) {
     wrap.id = 'dialog';
     const card = el('div', 'modal-card dialog-card');
     const head = el('header');
-    head.append(el('strong', null, `How did "${run.name || 'run'}" end?`));
+    head.append(el('strong', null, starting ? starting.title : `How did "${run.name || 'run'}" end?`));
     card.append(head);
     const body = el('div', 'dialog-body');
+    if (starting && starting.lead) body.append(el('div', 'note', starting.lead));
 
     const P = run.progress || {};
     const splits = D.progression?.splits || [];
     const curSplit = splits.find((s) => s.id === (run.rules && run.rules.splitId)) || splits[0] || null;
     const alive = Object.values(run.encounters || {}).filter((r) => isAliveRec(r)).length;
     const dead = (run.deaths || []).length;
-    body.append(el('div', 'hint',
-      `${curSplit ? curSplit.label : 'No split'} · ${P.badgeCount ?? 0} badges · ${alive} alive · ${dead} dead.`
-      + (forNewRun ? ' Saved on that run before the new one starts.' : '')));
+    if (askEnding) {
+      body.append(el('div', 'hint',
+        `${curSplit ? curSplit.label : 'No split'} · ${P.badgeCount ?? 0} badges · ${alive} alive · ${dead} dead.`
+        + (forNewRun ? ' Saved on that run before the new one starts.' : '')));
+    }
 
-    const field = (label, node) => {
+    const field = (label, node, always) => {
+      if (!askEnding && !always) return node;
       const f = el('label', 'f');
       f.append(el('span', null, label));
       f.append(node);
@@ -155,32 +167,83 @@ function askRunEnding(run, opts) {
     lesson.value = prev.lesson || '';
     field('Note for next time', lesson);
 
+    let newName = null;
+    let nameProblem = null;
+    let saveBox = null;
+    if (starting) {
+      newName = el('input');
+      newName.type = 'text';
+      newName.autocomplete = 'off';
+      newName.value = starting.name;
+      field('New run name', newName, true);
+      nameProblem = el('div', 'hint');
+      body.append(nameProblem);
+    }
+    if (starting && starting.savePath != null) {
+      saveBox = el('input');
+      saveBox.type = 'text';
+      saveBox.autocomplete = 'off';
+      saveBox.spellcheck = false;
+      saveBox.value = starting.savePath;
+      const pathRow = el('div', 'pathrow');
+      pathRow.append(saveBox);
+      if (starting.browse) {
+        const browse = el('button', 'btn ghost', 'Browse…');
+        browse.type = 'button';
+        browse.addEventListener('click', async () => {
+          const j = await (await fetch('api/sav/browse?pickOnly=1', { method: 'POST' })).json();
+          if (j.picked) saveBox.value = j.picked;
+        });
+        pathRow.append(browse);
+      }
+      field('Its save file', pathRow, true);
+    }
+
     card.append(body);
 
     const foot = el('div', 'dialog-foot');
-    const cancel = el('button', 'btn ghost', 'Cancel');
-    const skip = el('button', 'btn ghost', forNewRun ? 'Skip' : 'Clear');
-    const ok = el('button', 'btn', forNewRun ? 'Save and start the new run' : 'Save');
-    foot.append(cancel, el('div', 'grow'), skip, ok);
+    const cancel = el('button', 'btn ghost', starting && starting.keep ? 'Not now' : 'Cancel');
+    const skip = el('button', 'btn ghost', starting ? 'Skip ending' : forNewRun ? 'Skip' : 'Clear');
+    const ok = el('button', 'btn', starting ? 'Start new run' : forNewRun ? 'Save and start the new run' : 'Save');
+    foot.append(cancel);
+    if (starting) skip.title = 'Start the new run without recording how this one ended.';
+    if (starting && starting.keep) {
+      cancel.title = 'Leave the run as it is. Nothing is read from this save until you decide.';
+      const keep = el('button', 'btn ghost', 'Keep this run');
+      keep.title = 'This save is part of this run: follow it from now on.';
+      keep.addEventListener('click', () => close('keep'));
+      foot.append(keep);
+    }
+    foot.append(el('div', 'grow'));
+    if (askEnding) foot.append(skip);
+    foot.append(ok);
     card.append(foot);
     wrap.append(card);
     document.body.append(wrap);
-    cause.focus();
+    (askEnding ? cause : newName).focus();
 
     const close = (value) => { wrap.remove(); document.removeEventListener('keydown', onKey); resolve(value); };
+    const finish = (ending) => {
+      if (!starting) { close(ending); return; }
+      const name = cleanRunName(newName.value);
+      const problem = starting.check(name);
+      if (problem) { nameProblem.textContent = problem; newName.focus(); return; }
+      close({ ending, name, savePath: saveBox ? saveBox.value.trim() : null });
+    };
     const onKey = (ev) => {
       if (ev.key === 'Escape') close('cancel');
-      if (ev.key === 'Enter' && ev.target.tagName !== 'SELECT') ok.click();
+      if (ev.key === 'Enter' && !['SELECT', 'BUTTON'].includes(ev.target.tagName)) ok.click();
     };
     document.addEventListener('keydown', onKey);
     wrap.addEventListener('mousedown', (ev) => { if (ev.target === wrap) close('cancel'); });
     cancel.addEventListener('click', () => close('cancel'));
-    skip.addEventListener('click', () => close(null));
+    skip.addEventListener('click', () => finish(null));
     ok.addEventListener('click', () => {
+      if (!askEnding) { finish(null); return; }
       const t = trainerSel.value ? D.trainerBy[trainerSel.value] : null;
       const sp = splits.find((s) => s.id === splitSel.value) || null;
       const { cap } = typeof capInfo === 'function' ? capInfo() : { cap: null };
-      close({
+      finish({
         outcome: outcome.value,
         splitId: sp ? sp.id : null,
         splitLabel: sp ? sp.label : null,

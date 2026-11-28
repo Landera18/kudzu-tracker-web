@@ -437,9 +437,23 @@ function calculateSMSSSV(gen, attacker, defender, move, field) {
         result.damage = attacker.curHP();
         return result;
     }
-    if (move.named('Super Fang')) {
+    // Ruination (Gen 9) is Super Fang with another type; without this it went through the normal formula at 1 BP
+    if (move.named('Super Fang', 'Ruination')) {
         result.damage = Math.floor(defender.curHP() / 2);
-        return result; 
+        return result;
+    }
+    // Endeavor brings the target down to the user's HP, and fails when the target has no more HP than the user
+    if (move.named('Endeavor')) {
+        result.damage = Math.max(0, defender.curHP() - attacker.curHP());
+        return result;
+    }
+    // Psywave hits for 50% to 150% of the user's level (Gen 5+), spread over 16 rolls like a normal attack
+    if (move.named('Psywave')) {
+        var psywave = [];
+        for (var pw = 0; pw < 16; pw++)
+            psywave.push(Math.max(1, Math.floor(attacker.level * (50 + Math.floor(pw * 100 / 15)) / 100)));
+        result.damage = psywave;
+        return result;
     }
     if (move.named('Guardian of Alola')) {
         var zLostHP = Math.floor((defender.curHP() * 3) / 4);

@@ -855,7 +855,15 @@ function get_next_in() {
 
 
 
-    ranked_trainer_poks.sort(sort_subindex)
+    if (typeof TITLE !== "undefined" && TITLE === "Kudzu") {
+        // A doubles trainer fighting alone has two leads; a tag battle's trainers have one each
+        let kudzuLeads = trainerMatchups.some(function (t) {
+            return t.pok_data && t.pok_data.battle_type === "Doubles" && !t.pok_data.partner
+        }) ? 2 : 1
+        ranked_trainer_poks.sort(kudzu_bench_order(kudzuLeads))
+    } else {
+        ranked_trainer_poks.sort(sort_subindex)
+    }
 
 
     console.log(ranked_trainer_poks)
@@ -926,6 +934,20 @@ function sort_trpoks(a, b) {
     else {
         return (b[1] < a[1]) ? -1 : 1;
     }
+}
+
+// Kudzu: when two of its Pokémon score the same, the AI sends the one furthest down its party (the boss teams are
+// built for that: the ace sits in slot 2). So the strip lists the lead(s) first and then the bench from slot 6 down to
+// slot 2: read left to right, the first one listed wins a tie, the same rule players know from Pokémon Null and Run &
+// Bun. Mega copies (sub_index 6 and up) stay at the end.
+function kudzu_bench_order(leadCount) {
+    function key(entry) {
+        let sub = parseInt(entry[3])
+        if (sub < leadCount) return sub
+        if (sub >= 6) return 100 + sub
+        return 50 - sub
+    }
+    return function (a, b) { return key(a) - key(b) }
 }
 
 function sort_subindex(a, b) {

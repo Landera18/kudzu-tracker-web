@@ -76,9 +76,8 @@ function itemIndex() {
   const prizeRoom = 'CeladonCity_GameCorner_PrizeRoom_Frlg';
   for (const p of (D.bottlecaps && D.bottlecaps.prizes) || []) {
     add(p.item, Object.assign({
-      id: `prize:${p.item}`, kind: 'prize', flagId: null, flag: null, renewable: true,
+      id: `prize:${p.item}`, kind: 'prize', flagId: null, flag: null, renewable: !p.oneCopy,
       quantity: 1, note: p.note || null, gate: [], choice: false, caps: p.price,
-      capsDiscounted: p.discountedPrice ?? null,
     }, placeOf(prizeRoom)));
   }
   for (const list of Object.values(sources)) {

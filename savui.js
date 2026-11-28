@@ -380,7 +380,10 @@ function applyChange(c) {
     // unfiled with the section named and the candidates kept: a guessed area
     // silently corrupts the dupes clause, so an ambiguous met location narrows
     // the choice rather than making it.
-    const met = metInfo(c.mon.metLocation, c.mon.speciesConstant, c.mon.metLevel);
+    // ...unless it was made in the Sandbox. A clone or a created Pokémon was not
+    // caught anywhere, so it claims no area and asks for none.
+    const made = (RUN.sandboxMade || []).includes(c.mon.key);
+    const met = made ? null : metInfo(c.mon.metLocation, c.mon.speciesConstant, c.mon.metLevel);
     const free = (met ? met.areas : []).filter((a) => !areaRecordId(a));
     const only = met && free.length === 1 ? free[0] : null;
     const id = only ? only.id : `save:${c.mon.key}`;
@@ -388,14 +391,16 @@ function applyChange(c) {
     RUN.encounters[id] = {
       areaId: id,
       area: only ? only.label
-        : met ? `met at ${met.name} — pick an area`
-          : 'from save — unassigned',
+        : made ? 'Made in the Sandbox'
+          : met ? `met at ${met.name} — pick an area`
+            : 'from save — unassigned',
+      sandbox: made || undefined,
       metLocation: c.mon.metLocation,
       metLocationName: met ? met.name : null,
       metKind: met ? met.kind : null,
       metLevel: c.mon.metLevel,
       metAreaSource: only ? 'save' : null,
-      metCandidates: only ? null : (met ? met.areas.map((a) => a.id) : []),
+      metCandidates: only || made ? null : (met ? met.areas.map((a) => a.id) : []),
       status: c.mon.where === 'graveyard' ? 'fainted' : 'caught',
       placement: c.mon.where === 'graveyard' ? 'graveyard' : c.mon.where,
       species: c.mon.speciesConstant,
@@ -503,6 +508,28 @@ function ingestSave(bytes, meta) {
     renderSav();
     return { error: result.error, applied: 0, held: 0, changes: [] };
   }
+  // Another trainer's save is another playthrough: nothing from it goes into
+  // this run until the player has said what it is (progress.js).
+  if (typeof holdForeignSave === 'function' && holdForeignSave(result, bytes, savMeta)) {
+    savDiff = [];
+    savApplied = [];
+    renderSav();
+    return { error: null, applied: 0, held: 0, changes: [], mismatch: 'a different trainer' };
+  }
+  // An Elite Four Challenge save, or a Challenge run, takes its own path: no
+  // encounter areas, no graveyard, the whole box is the roster. A challenge
+  // save is never written into a nuzlocke run, nor the other way round.
+  const ch = typeof challengeIngest === 'function' ? challengeIngest(result, savMeta) : null;
+  if (ch) {
+    savDiff = [];
+    savApplied = ch.applied;
+    if (!ch.mismatch) saveRun();
+    renderAll();
+    if (!ch.mismatch && typeof sendTeamToCalc === 'function') {
+      try { sendTeamToCalc({ quiet: true }); } catch { /* calc not open yet */ }
+    }
+    return { error: null, applied: savApplied.length, held: 0, changes: savApplied, mismatch: ch.mismatch };
+  }
   savDiff = buildSavDiff();
   const roster = autoApplySave();
   const filed = autoFileUnfiled();
@@ -565,7 +592,7 @@ async function applySavPath(value) {
     body: JSON.stringify({ sav_path: value }),
   });
   const j = await r.json();
-  if (typeof SYNC !== 'undefined' && j.sav) SYNC.status = j.sav;
+  if (typeof SYNC !== 'undefined' && j.sav) { SYNC.status = j.sav; RUN.savePath = j.sav.path || null; saveRun(); }
   if (typeof progressState === 'function') progressState().saveMtimeMs = null;   // force a read
   renderSavSettings();
   if (typeof syncTick === 'function') syncTick().catch(() => {});
@@ -582,7 +609,7 @@ async function browseSavPath() {
     return;
   }
   if (j.picked) {
-    if (typeof SYNC !== 'undefined' && j.sav) SYNC.status = j.sav;
+    if (typeof SYNC !== 'undefined' && j.sav) { SYNC.status = j.sav; RUN.savePath = j.sav.path || null; saveRun(); }
     if (typeof progressState === 'function') progressState().saveMtimeMs = null;
     renderSavSettings();
     if (typeof syncTick === 'function') syncTick().catch(() => {});
@@ -655,22 +682,39 @@ function renderSav() {
 
   // What the read already did. Reading is the instruction; this is the
   // receipt, not a queue of work.
-  main.append(el('h3', null, savApplied.length
-    ? `Recorded from this save — ${savApplied.length}`
-    : 'Recorded from this save'));
-  if (savApplied.length) {
-    const list = el('div', 'applied');
-    for (const c of savApplied) {
-      const rowEl = el('div', 'ar');
-      rowEl.append(el('span', 'pill', c.kind));
-      const txt = el('span', null, c.label);
-      if (c.detail) txt.title = c.detail;
-      rowEl.append(txt);
-      list.append(rowEl);
-    }
-    main.append(list);
+  const foreign = typeof SYNC !== 'undefined' ? SYNC.foreign : null;
+  if (foreign?.waiting) {
+    const n = el('div', 'note', `This save is still ${ownerText(foreign.owner)}, the trainer of the run before `
+      + `this one. "${RUN.name}" starts following this file when a new game is saved here. `);
+    const anyway = el('button', 'btn ghost', 'Read it anyway');
+    anyway.addEventListener('click', readWaitingSaveAnyway);
+    n.append(anyway);
+    main.append(n);
+  } else if (foreign) {
+    const n = el('div', 'note', `This save belongs to ${ownerText(foreign.owner)}, and "${RUN.name}" follows `
+      + `${ownerText(foreign.was)}, so nothing from it has been recorded. `);
+    const decide = el('button', 'btn ghost', 'Decide…');
+    decide.addEventListener('click', () => promptForeignSave(true));
+    n.append(decide);
+    main.append(n);
   } else {
-    main.append(el('div', 'const', 'The run already matched the save — nothing to change.'));
+    main.append(el('h3', null, savApplied.length
+      ? `Recorded from this save — ${savApplied.length}`
+      : 'Recorded from this save'));
+    if (savApplied.length) {
+      const list = el('div', 'applied');
+      for (const c of savApplied) {
+        const rowEl = el('div', 'ar');
+        rowEl.append(el('span', 'pill', c.kind));
+        const txt = el('span', null, c.label);
+        if (c.detail) txt.title = c.detail;
+        rowEl.append(txt);
+        list.append(rowEl);
+      }
+      main.append(list);
+    } else {
+      main.append(el('div', 'const', 'The run already matched the save — nothing to change.'));
+    }
   }
 
   if (savDiff.length) {
@@ -776,6 +820,7 @@ function initSav() {
       ingestSave(fr.result, { path: f.name, manual: true, reason: 'manual' });
       $('#sav-status').textContent = savResult.error
         ? 'failed' : `${f.name} — slot ${savResult.slot}`;
+      if (typeof promptForeignSave === 'function') promptForeignSave(true);
     };
     fr.readAsArrayBuffer(f);
     input.value = '';
@@ -792,7 +837,7 @@ function initSav() {
   const readNow = $('#sav-readnow');
   if (readNow) {
     readNow.addEventListener('click', () => {
-      if (typeof syncNow === 'function') syncNow('manual').catch(() => {});
+      if (typeof syncNow === 'function') syncNow('manual').then(() => promptForeignSave(true)).catch(() => {});
     });
   }
   const auto = $('#sav-auto');

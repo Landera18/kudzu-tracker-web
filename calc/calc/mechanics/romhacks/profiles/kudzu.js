@@ -25,7 +25,9 @@ function applyOgerponEmbodyAspect(source) {
 
 var kudzuProfile = (0, helpers_1.makeProfile)({
     id: "kudzu",
-    gens: [9],
+    // The page runs Kudzu on the gen 8 engine (initialize.js: SPECIES/SPECIES_BY_ID stop
+    // at index 8), so a gen-9-only profile never matched and none of these hooks ran.
+    gens: [8, 9],
     titleMatchers: [
         { equals: "Kudzu" },
         { includes: "Kudzu" }
@@ -35,6 +37,16 @@ var kudzuProfile = (0, helpers_1.makeProfile)({
             function (ctx) {
                 applyOgerponEmbodyAspect(ctx.attacker);
                 applyOgerponEmbodyAspect(ctx.defender);
+            }
+        ],
+        criticalHit: [
+            function (ctx, isCritical) {
+                // Leaf Guard and Magma Armor block critical hits like Battle Armor
+                // (IsCritBlockingAbility in pkmn-np battle_util.c). Mold Breaker has
+                // already blanked the defender's ability by this point.
+                if (isCritical && ctx.defender && ctx.defender.hasAbility('Leaf Guard', 'Magma Armor'))
+                    return false;
+                return isCritical;
             }
         ],
         finalMods: [

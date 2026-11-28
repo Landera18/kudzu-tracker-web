@@ -165,20 +165,20 @@ function renderCapShop(main) {
 
   main.append(el('h3', null, `Game Corner prize room — ${B.prizeCount} items`));
   const t2 = el('table', 'grid');
-  t2.innerHTML = '<tr><th>Item</th><th>Price</th><th>After you find one</th></tr>';
+  t2.innerHTML = '<tr><th>Item</th><th>Price</th><th>Sold</th></tr>';
   for (const p of B.prizes) {
     const item = (D.items || []).find((i) => i.constant === p.item);
     const tr = el('tr');
     tr.append(el('td', null, item?.displayName || pretty(p.item)));
     tr.append(el('td', 'mono', String(p.price)));
-    tr.append(el('td', 'mono', p.discountedPrice != null && p.discountedPrice !== p.price
-      ? `${p.discountedPrice}` : '—'));
+    tr.append(el('td', null, p.oneCopy ? 'one only' : p.restock ? 'when you have none' : 'any number'));
     t2.append(tr);
   }
   main.append(t2);
   main.append(el('div', 'const',
-    'Prices drop once you have collected the matching pickup out in the world, '
-    + 'so finding an item first makes buying a second one cheaper.'));
+    'The Early Importer sells each battle item once: buying one hides its pickup out in the '
+    + 'world, and finding the pickup first takes it off his list. Single-use items restock '
+    + 'whenever you have none.'));
 }
 
 function fillSpendOptions() {
@@ -194,8 +194,7 @@ function fillSpendOptions() {
   for (const p of B.prizes) {
     const item = (D.items || []).find((i) => i.constant === p.item);
     const name = item?.displayName || pretty(p.item);
-    const cheap = p.discountedPrice != null ? p.discountedPrice : p.price;
-    const o = el('option', null, `${name} — ${p.price}${cheap !== p.price ? `/${cheap}` : ''}`);
+    const o = el('option', null, `${name} — ${p.price}`);
     o.value = `prize:${p.item}:${p.price}`;
     sel.append(o);
   }

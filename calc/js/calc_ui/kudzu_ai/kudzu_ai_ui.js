@@ -35,6 +35,8 @@
         { key: "trickRoom", label: "Trick Room up", type: "check", def: false, always: true },
         { key: "playerLastMove", label: "Player's last move", type: "lastmove", def: -1, always: true },
         { key: "protectStreak", label: "AI protected", type: "select", def: 0, choices: [[0, "not last turn"], [1, "last turn"], [2, "2+ turns"]], when: function (ai) { return hasEffect(ai, "PROTECT") || hasEffect(ai, "ENDURE"); } },
+        { key: "aiUsedSuckerPunch", label: "AI used Sucker Punch last turn", type: "check", def: false, when: function (ai) { return hasEffect(ai, "SUCKER_PUNCH"); } },
+        { key: "aiChainedLastTurn", label: "AI used Fury Cutter / Echoed Voice last turn", type: "check", def: false, when: function (ai) { return hasEffect(ai, "FURY_CUTTER") || hasEffect(ai, "ECHOED_VOICE"); } },
         { key: "playerConfused", label: "Player confused / infatuated", type: "check", def: false, when: function (ai) { return ai.moves.some(function (m) { return m.present && (m.d && (m.d.cat === "Status" || (m.d.fx || []).some(function (f) { return f[0] === "FLINCH"; }))); }); } },
         { key: "playerSub", label: "Player behind Substitute", type: "check", def: false, when: function (ai) { return ai.moves.some(function (m) { return m.present && m.d && m.d.cat === "Status"; }); } },
         { key: "playerTaunted", label: "Player taunted", type: "check", def: false, when: function (ai) { return hasEffect(ai, "TAUNT"); } },

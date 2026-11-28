@@ -44,7 +44,7 @@
   "capTypeIsVariable": true,
   "initialValue": 0,
   "initialValueNote": "no script sets VAR_LEVEL_CAP before the first location, so the variable is still 0 for the Pallet Town rival fight",
-  "siteCount": 24,
+  "siteCount": 27,
   "maxSiteValue": 100,
   "spineFinalValue": 100,
   "spineReachesMax": true,
@@ -53,7 +53,7 @@
     "mapFolder": "CeladonCity_Gym_Frlg",
     "mapConstant": "MAP_CELADON_CITY_GYM",
     "file": "data/maps/CeladonCity_Gym_Frlg/scripts.inc",
-    "line": 37,
+    "line": 41,
     "value": 62,
     "script": "CeladonCity_Gym_EventScript_GiveTM19",
     "flagsSetInScript": [],
@@ -81,13 +81,10 @@
     "mapFolder": "CeruleanCity_Gym_Frlg",
     "mapConstant": "MAP_CERULEAN_CITY_GYM",
     "file": "data/maps/CeruleanCity_Gym_Frlg/scripts.inc",
-    "line": 19,
+    "line": 36,
     "value": 42,
-    "script": "CeruleanCity_Gym_EventScript_MistyDefeated",
-    "flagsSetInScript": [
-     "FLAG_BADGE03_GET",
-     "FLAG_DEFEATED_MISTY"
-    ],
+    "script": "CeruleanCity_Gym_EventScript_GiveTM03",
+    "flagsSetInScript": [],
     "trainersInScript": [],
     "claimedBy": [
      "misty"
@@ -98,7 +95,7 @@
     "mapFolder": "CinnabarIsland_Gym_Frlg",
     "mapConstant": "MAP_CINNABAR_ISLAND_GYM",
     "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc",
-    "line": 78,
+    "line": 82,
     "value": 89,
     "script": "CinnabarIsland_Gym_EventScript_GiveTM50",
     "flagsSetInScript": [],
@@ -120,7 +117,7 @@
     ],
     "trainersInScript": [],
     "claimedBy": [
-     "cynthia"
+     "giovanni"
     ],
     "claimedByLocation": "Rocket Warehouse"
    },
@@ -128,7 +125,7 @@
     "mapFolder": "FuchsiaCity_Gym_Frlg",
     "mapConstant": "MAP_FUCHSIA_CITY_GYM",
     "file": "data/maps/FuchsiaCity_Gym_Frlg/scripts.inc",
-    "line": 32,
+    "line": 36,
     "value": 75,
     "script": "FuchsiaCity_Gym_EventScript_GiveTM36",
     "flagsSetInScript": [],
@@ -174,13 +171,13 @@
     "mapFolder": "PalletTown_ProfessorOaksLab_Frlg",
     "mapConstant": "MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB",
     "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
-    "line": 550,
-    "value": 18,
+    "line": 549,
+    "value": 13,
     "script": "PalletTown_ProfessorOaksLab_EventScript_EndRivalBattle",
     "flagsSetInScript": [],
     "trainersInScript": [],
     "claimedBy": [
-     "falkner"
+     "brock"
     ],
     "claimedByLocation": "Pallet Town"
    },
@@ -188,8 +185,8 @@
     "mapFolder": "PewterCity_Gym_Frlg",
     "mapConstant": "MAP_PEWTER_CITY_GYM",
     "file": "data/maps/PewterCity_Gym_Frlg/scripts.inc",
-    "line": 34,
-    "value": 35,
+    "line": 38,
+    "value": 23,
     "script": "PewterCity_Gym_EventScript_GiveTM39",
     "flagsSetInScript": [],
     "trainersInScript": [],
@@ -197,6 +194,20 @@
      "brock"
     ],
     "claimedByLocation": "Pewter Gym"
+   },
+   {
+    "mapFolder": "PewterQuarryFrlgB1F",
+    "mapConstant": "MAP_PEWTER_QUARRY_FRLG_B1F",
+    "file": "data/maps/PewterQuarryFrlgB1F/scripts.inc",
+    "line": 83,
+    "value": 20,
+    "script": "PewterQuarryFrlgB1F_EventScript_RocketGruntDefeated",
+    "flagsSetInScript": [],
+    "trainersInScript": [],
+    "claimedBy": [
+     "brock"
+    ],
+    "claimedByLocation": "Pewter Quarry"
    },
    {
     "mapFolder": "PokemonMansion_B1F_Frlg",
@@ -266,23 +277,39 @@
     "mapFolder": "Route11_Frlg",
     "mapConstant": "MAP_ROUTE11",
     "file": "data/maps/Route11_Frlg/scripts.inc",
-    "line": 334,
-    "value": 21,
+    "line": 336,
+    "value": 25,
     "script": "Route11_EventScript_EarlyRival",
     "flagsSetInScript": [
      "FLAG_DEFEATED_RIVAL_ROUTE11"
     ],
     "trainersInScript": [],
     "claimedBy": [
-     "falkner"
+     "bugsy"
     ],
     "claimedByLocation": "Route 11"
+   },
+   {
+    "mapFolder": "Route22_Frlg",
+    "mapConstant": "MAP_ROUTE22",
+    "file": "data/maps/Route22_Frlg/scripts.inc",
+    "line": 200,
+    "value": 98,
+    "script": "Route22_EventScript_LateRival",
+    "flagsSetInScript": [
+     "FLAG_BADGEMAN_REMOVED"
+    ],
+    "trainersInScript": [],
+    "claimedBy": [
+     "victoryroad"
+    ],
+    "claimedByLocation": "Final Rival Battle"
    },
    {
     "mapFolder": "Route23_Frlg",
     "mapConstant": "MAP_ROUTE23",
     "file": "data/maps/Route23_Frlg/scripts.inc",
-    "line": 21,
+    "line": 37,
     "value": 100,
     "script": "Route23_EventScript_VictoryRoadCleared",
     "flagsSetInScript": [],
@@ -297,14 +324,14 @@
     "mapConstant": "MAP_ROUTE6",
     "file": "data/maps/Route6_Frlg/scripts.inc",
     "line": 37,
-    "value": 24,
+    "value": 28,
     "script": "Route6_EventScript_Petrel0Trigger",
     "flagsSetInScript": [
      "FLAG_DEFEATED_PETREL_ROUTE6"
     ],
     "trainersInScript": [],
     "claimedBy": [
-     "falkner"
+     "bugsy"
     ],
     "claimedByLocation": "Route 6"
    },
@@ -328,7 +355,7 @@
     "mapFolder": "SilphCo_11F_Frlg",
     "mapConstant": "MAP_SILPH_CO_11F",
     "file": "data/maps/SilphCo_11F_Frlg/scripts.inc",
-    "line": 604,
+    "line": 598,
     "value": 80,
     "script": "SilphCo_11F_EventScript_GiovanniSilphTagWon",
     "flagsSetInScript": [
@@ -345,12 +372,12 @@
     "mapConstant": "MAP_THREE_ISLAND",
     "file": "data/maps/ThreeIsland_Frlg/scripts.inc",
     "line": 562,
-    "value": 29,
+    "value": 33,
     "script": "ThreeIsland_EventScript_BattleBikersScene",
     "flagsSetInScript": [],
     "trainersInScript": [],
     "claimedBy": [
-     "falkner"
+     "bugsy"
     ],
     "claimedByLocation": "Three Island"
    },
@@ -358,7 +385,7 @@
     "mapFolder": "TrainerTower_Roof_Frlg",
     "mapConstant": "MAP_TRAINER_TOWER_ROOF",
     "file": "data/maps/TrainerTower_Roof_Frlg/scripts.inc",
-    "line": 42,
+    "line": 44,
     "value": 96,
     "script": "TrainerTower_Roof_EventScript_CynthiaAdvice",
     "flagsSetInScript": [],
@@ -372,7 +399,7 @@
     "mapFolder": "TwoIsleGrove_Gym_Frlg",
     "mapConstant": "MAP_TWO_ISLE_GROVE_GYM_FRLG",
     "file": "data/maps/TwoIsleGrove_Gym_Frlg/scripts.inc",
-    "line": 56,
+    "line": 66,
     "value": 52,
     "script": "TwoIsleGrove_Gym_EventScript_GiveTMIronHead",
     "flagsSetInScript": [],
@@ -398,18 +425,29 @@
     "mapFolder": "ViridianCity_Gym_Frlg",
     "mapConstant": "MAP_VIRIDIAN_CITY_GYM",
     "file": "data/maps/ViridianCity_Gym_Frlg/scripts.inc",
-    "line": 96,
-    "value": 33,
-    "script": "ViridianCity_Gym_EventScript_GiveTM40",
-    "flagsSetInScript": [
-     "FLAG_BADGE01_GET",
-     "FLAG_DEFEATED_FALKNER"
-    ],
+    "line": 99,
+    "value": 35,
+    "script": "ViridianCity_Gym_EventScript_GiveTM76",
+    "flagsSetInScript": [],
     "trainersInScript": [],
     "claimedBy": [
-     "falkner"
+     "bugsy"
     ],
     "claimedByLocation": "Three Island Gym"
+   },
+   {
+    "mapFolder": "ViridianCity_School_Frlg",
+    "mapConstant": "MAP_VIRIDIAN_CITY_SCHOOL",
+    "file": "data/maps/ViridianCity_School_Frlg/scripts.inc",
+    "line": 376,
+    "value": 18,
+    "script": "ViridianCity_School_EventScript_EliseDefeated",
+    "flagsSetInScript": [],
+    "trainersInScript": [],
+    "claimedBy": [
+     "brock"
+    ],
+    "claimedByLocation": "Viridian Trainer School"
    }
   ],
   "deadFlagLadder": {
@@ -472,13 +510,13 @@
  "splits": [
   {
    "index": 0,
-   "id": "falkner",
-   "label": "Falkner Split",
+   "id": "brock",
+   "label": "Brock Split",
    "endsOn": {
-    "locationLabel": "Three Island Gym",
-    "locationRunOrder": 19,
-    "declaredLeader": "TRAINER_LEADER_FALKNER",
-    "declaredLeaderFoundOnMap": "ViridianCity_Gym_Frlg",
+    "locationLabel": "Pewter Gym",
+    "locationRunOrder": 15,
+    "declaredLeader": "TRAINER_LEADER_BROCK",
+    "declaredLeaderFoundOnMap": "PewterCity_Gym_Frlg",
     "notableTrainersInSplit": [
      {
       "trainer": "TRAINER_RIVAL_OAKS_LAB_SQUIRTLE",
@@ -499,64 +537,45 @@
       "locationLabel": "Pallet Town"
      },
      {
-      "trainer": "TRAINER_RIVAL_ROUTE22_EARLY_SQUIRTLE",
-      "mapFolder": "Route11_Frlg",
-      "line": 414,
-      "locationLabel": "Route 11"
-     },
-     {
-      "trainer": "TRAINER_RIVAL_ROUTE22_EARLY_BULBASAUR",
-      "mapFolder": "Route11_Frlg",
-      "line": 420,
-      "locationLabel": "Route 11"
-     },
-     {
-      "trainer": "TRAINER_RIVAL_ROUTE22_EARLY_CHARMANDER",
-      "mapFolder": "Route11_Frlg",
-      "line": 426,
-      "locationLabel": "Route 11"
-     },
-     {
-      "trainer": "TRAINER_LEADER_FALKNER",
-      "mapFolder": "ViridianCity_Gym_Frlg",
-      "line": 82,
-      "locationLabel": "Three Island Gym"
+      "trainer": "TRAINER_LEADER_BROCK",
+      "mapFolder": "PewterCity_Gym_Frlg",
+      "line": 6,
+      "locationLabel": "Pewter Gym"
      }
     ],
     "badgeFlags": [
      {
       "flag": "FLAG_BADGE01_GET",
       "badgeNumber": 1,
-      "mapFolder": "ViridianCity_Gym_Frlg",
-      "file": "data/maps/ViridianCity_Gym_Frlg/scripts.inc",
-      "line": 92,
-      "script": "ViridianCity_Gym_EventScript_GiveTM40",
-      "locationLabel": "Three Island Gym",
-      "locationRunOrder": 19
+      "mapFolder": "PewterCity_Gym_Frlg",
+      "file": "data/maps/PewterCity_Gym_Frlg/scripts.inc",
+      "line": 16,
+      "script": "PewterCity_Gym_EventScript_DefeatedBrock",
+      "locationLabel": "Pewter Gym",
+      "locationRunOrder": 15
      }
     ],
     "milestoneFlags": [
      {
-      "flag": "FLAG_DEFEATED_FALKNER",
-      "mapFolder": "ViridianCity_Gym_Frlg",
-      "file": "data/maps/ViridianCity_Gym_Frlg/scripts.inc",
-      "line": 91,
-      "script": "ViridianCity_Gym_EventScript_GiveTM40"
+      "flag": "FLAG_DEFEATED_BROCK",
+      "mapFolder": "PewterCity_Gym_Frlg",
+      "file": "data/maps/PewterCity_Gym_Frlg/scripts.inc",
+      "line": 15,
+      "script": "PewterCity_Gym_EventScript_DefeatedBrock"
      }
     ],
     "kind": "badge"
    },
    "levelCap": {
-    "declaredAtEnd": 29,
-    "scriptAtEnd": 29,
+    "declaredAtEnd": 20,
+    "scriptAtEnd": 20,
     "atEntry": 0,
-    "atExit": 33,
+    "atExit": 23,
     "raisedTo": [
+     13,
      18,
-     21,
-     24,
-     29,
-     33
+     20,
+     23
     ],
     "declarationsChecked": 3,
     "capSourcesAgree": true
@@ -582,11 +601,11 @@
      "setsLevelCapTo": [
       {
        "map": "PalletTown_ProfessorOaksLab_Frlg",
-       "value": 18,
-       "line": 550
+       "value": 13,
+       "line": 549
       }
      ],
-     "levelCapAfter": 18,
+     "levelCapAfter": 13,
      "encounterMaps": [
       {
        "mapFolder": "PalletTown_Frlg",
@@ -617,11 +636,11 @@
      ],
      "unknownMaps": [],
      "note": null,
-     "declaredLevelCap": null,
-     "scriptLevelCap": 18,
-     "capSourcesAgree": null,
+     "declaredLevelCap": 13,
+     "scriptLevelCap": 13,
+     "capSourcesAgree": true,
      "setsLevelCapTo": [],
-     "levelCapAfter": 18,
+     "levelCapAfter": 13,
      "encounterMaps": [
       {
        "mapFolder": "Route1_Frlg",
@@ -642,29 +661,30 @@
     {
      "index": 2,
      "runOrder": 2,
-     "label": "Route 2",
+     "label": "Viridian City",
      "maps": [
-      "Route2_Frlg"
+      "ViridianCity_Frlg"
      ],
      "mapConstants": [
-      "MAP_ROUTE2"
+      "MAP_VIRIDIAN_CITY"
      ],
      "unknownMaps": [],
      "note": null,
      "declaredLevelCap": null,
-     "scriptLevelCap": 18,
+     "scriptLevelCap": 13,
      "capSourcesAgree": null,
      "setsLevelCapTo": [],
-     "levelCapAfter": 18,
+     "levelCapAfter": 13,
      "encounterMaps": [
       {
-       "mapFolder": "Route2_Frlg",
-       "mapConstant": "MAP_ROUTE2",
+       "mapFolder": "ViridianCity_Frlg",
+       "mapConstant": "MAP_VIRIDIAN_CITY",
        "tables": [
         {
-         "label": "sRoute2_FireRed",
+         "label": "sViridianCity_FireRed",
          "fields": [
-          "land_mons"
+          "fishing_mons",
+          "water_mons"
          ]
         }
        ]
@@ -676,36 +696,27 @@
     {
      "index": 3,
      "runOrder": 3,
-     "label": "Viridian City",
+     "label": "Viridian Trainer School",
      "maps": [
-      "ViridianCity_Frlg"
+      "ViridianCity_School_Frlg"
      ],
      "mapConstants": [
-      "MAP_VIRIDIAN_CITY"
+      "MAP_VIRIDIAN_CITY_SCHOOL"
      ],
      "unknownMaps": [],
-     "note": null,
+     "note": "Amari, Jon, then Elise. Elise gives the Trainer Scouter",
      "declaredLevelCap": null,
-     "scriptLevelCap": 18,
+     "scriptLevelCap": 13,
      "capSourcesAgree": null,
-     "setsLevelCapTo": [],
-     "levelCapAfter": 18,
-     "encounterMaps": [
+     "setsLevelCapTo": [
       {
-       "mapFolder": "ViridianCity_Frlg",
-       "mapConstant": "MAP_VIRIDIAN_CITY",
-       "tables": [
-        {
-         "label": "sViridianCity_FireRed",
-         "fields": [
-          "fishing_mons",
-          "land_mons",
-          "water_mons"
-         ]
-        }
-       ]
+       "map": "ViridianCity_School_Frlg",
+       "value": 18,
+       "line": 376
       }
      ],
+     "levelCapAfter": 18,
+     "encounterMaps": [],
      "parts": [],
      "oneEncounter": false
     },
@@ -748,6 +759,40 @@
     {
      "index": 5,
      "runOrder": 5,
+     "label": "Route 22 Cave",
+     "maps": [
+      "Route22Cave"
+     ],
+     "mapConstants": [
+      "MAP_ROUTE22CAVE"
+     ],
+     "unknownMaps": [],
+     "note": null,
+     "declaredLevelCap": null,
+     "scriptLevelCap": 18,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 18,
+     "encounterMaps": [
+      {
+       "mapFolder": "Route22Cave",
+       "mapConstant": "MAP_ROUTE22CAVE",
+       "tables": [
+        {
+         "label": "gRoute22Cave_FireRed",
+         "fields": [
+          "land_mons"
+         ]
+        }
+       ]
+      }
+     ],
+     "parts": [],
+     "oneEncounter": false
+    },
+    {
+     "index": 6,
+     "runOrder": 6,
      "label": "Route 21",
      "maps": [
       "Route21_North_Frlg",
@@ -798,8 +843,398 @@
      "oneEncounter": false
     },
     {
-     "index": 6,
-     "runOrder": 6,
+     "index": 7,
+     "runOrder": 7,
+     "label": "Route 2",
+     "maps": [
+      "Route2_Frlg"
+     ],
+     "mapConstants": [
+      "MAP_ROUTE2"
+     ],
+     "unknownMaps": [],
+     "note": null,
+     "declaredLevelCap": null,
+     "scriptLevelCap": 18,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 18,
+     "encounterMaps": [
+      {
+       "mapFolder": "Route2_Frlg",
+       "mapConstant": "MAP_ROUTE2",
+       "tables": [
+        {
+         "label": "sRoute2_FireRed",
+         "fields": [
+          "land_mons"
+         ]
+        }
+       ]
+      }
+     ],
+     "parts": [],
+     "oneEncounter": false
+    },
+    {
+     "index": 8,
+     "runOrder": 8,
+     "label": "Viridian Nook",
+     "maps": [
+      "VIRIDIAN_NOOK"
+     ],
+     "mapConstants": [
+      "MAP_VIRIDIAN_NOOK"
+     ],
+     "unknownMaps": [],
+     "note": null,
+     "declaredLevelCap": null,
+     "scriptLevelCap": 18,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 18,
+     "encounterMaps": [
+      {
+       "mapFolder": "VIRIDIAN_NOOK",
+       "mapConstant": "MAP_VIRIDIAN_NOOK",
+       "tables": [
+        {
+         "label": "gVIRIDIAN_NOOK_FireRed",
+         "fields": [
+          "land_mons"
+         ]
+        }
+       ]
+      }
+     ],
+     "parts": [],
+     "oneEncounter": false
+    },
+    {
+     "index": 9,
+     "runOrder": 9,
+     "label": "Viridian Forest",
+     "maps": [
+      "ViridianForest_Frlg"
+     ],
+     "mapConstants": [
+      "MAP_VIRIDIAN_FOREST"
+     ],
+     "unknownMaps": [],
+     "note": null,
+     "declaredLevelCap": 18,
+     "scriptLevelCap": 18,
+     "capSourcesAgree": true,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 18,
+     "encounterMaps": [
+      {
+       "mapFolder": "ViridianForest_Frlg",
+       "mapConstant": "MAP_VIRIDIAN_FOREST",
+       "tables": [
+        {
+         "label": "sViridianForest_FireRed",
+         "fields": [
+          "land_mons"
+         ]
+        }
+       ]
+      }
+     ],
+     "parts": [],
+     "oneEncounter": false
+    },
+    {
+     "index": 10,
+     "runOrder": 10,
+     "label": "Route 2 Clearing",
+     "maps": [
+      "Route2Clearing"
+     ],
+     "mapConstants": [
+      "MAP_ROUTE2CLEARING"
+     ],
+     "unknownMaps": [],
+     "note": null,
+     "declaredLevelCap": null,
+     "scriptLevelCap": 18,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 18,
+     "encounterMaps": [
+      {
+       "mapFolder": "Route2Clearing",
+       "mapConstant": "MAP_ROUTE2CLEARING",
+       "tables": [
+        {
+         "label": "gRoute2Clearing_FireRed",
+         "fields": [
+          "land_mons"
+         ]
+        }
+       ]
+      }
+     ],
+     "parts": [],
+     "oneEncounter": false
+    },
+    {
+     "index": 11,
+     "runOrder": 11,
+     "label": "Route 2 (Pewter side)",
+     "maps": [],
+     "mapConstants": [],
+     "unknownMaps": [],
+     "note": "The trainer outside the forest",
+     "declaredLevelCap": null,
+     "scriptLevelCap": 18,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 18,
+     "encounterMaps": [],
+     "parts": [
+      {
+       "map": "Route2_Frlg",
+       "trainers": [
+        "TRAINER_LASS_IVY"
+       ],
+       "wild": [],
+       "encounters": [],
+       "scripts": [],
+       "note": null
+      }
+     ],
+     "oneEncounter": false
+    },
+    {
+     "index": 12,
+     "runOrder": 12,
+     "label": "Pewter City",
+     "maps": [
+      "PewterCity_Frlg"
+     ],
+     "mapConstants": [
+      "MAP_PEWTER_CITY"
+     ],
+     "unknownMaps": [],
+     "note": null,
+     "declaredLevelCap": null,
+     "scriptLevelCap": 18,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 18,
+     "encounterMaps": [
+      {
+       "mapFolder": "PewterCity_Frlg",
+       "mapConstant": "MAP_PEWTER_CITY",
+       "tables": [
+        {
+         "label": "gPewterCity_FireRed",
+         "fields": [
+          "land_mons"
+         ]
+        }
+       ]
+      }
+     ],
+     "parts": [],
+     "oneEncounter": false
+    },
+    {
+     "index": 13,
+     "runOrder": 13,
+     "label": "Pewter Grove",
+     "maps": [
+      "PewterGrove"
+     ],
+     "mapConstants": [
+      "MAP_PEWTER_GROVE"
+     ],
+     "unknownMaps": [],
+     "note": null,
+     "declaredLevelCap": null,
+     "scriptLevelCap": 18,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 18,
+     "encounterMaps": [
+      {
+       "mapFolder": "PewterGrove",
+       "mapConstant": "MAP_PEWTER_GROVE",
+       "tables": [
+        {
+         "label": "gPewterGrove_FireRed",
+         "fields": [
+          "fishing_mons",
+          "land_mons",
+          "water_mons"
+         ]
+        }
+       ]
+      }
+     ],
+     "parts": [],
+     "oneEncounter": false
+    },
+    {
+     "index": 14,
+     "runOrder": 14,
+     "label": "Pewter Quarry",
+     "maps": [
+      "PewterQuarryFrlg",
+      "PewterQuarryFrlgB1F"
+     ],
+     "mapConstants": [
+      "MAP_PEWTER_QUARRY_FRLG",
+      "MAP_PEWTER_QUARRY_FRLG_B1F"
+     ],
+     "unknownMaps": [],
+     "note": "The Rocket in the basement guards the Slowpoke",
+     "declaredLevelCap": null,
+     "scriptLevelCap": 18,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [
+      {
+       "map": "PewterQuarryFrlgB1F",
+       "value": 20,
+       "line": 83
+      }
+     ],
+     "levelCapAfter": 20,
+     "encounterMaps": [
+      {
+       "mapFolder": "PewterQuarryFrlg",
+       "mapConstant": "MAP_PEWTER_QUARRY_FRLG",
+       "tables": [
+        {
+         "label": "gPewterQuarry_FireRed",
+         "fields": [
+          "land_mons"
+         ]
+        }
+       ]
+      },
+      {
+       "mapFolder": "PewterQuarryFrlgB1F",
+       "mapConstant": "MAP_PEWTER_QUARRY_FRLG_B1F",
+       "tables": [
+        {
+         "label": "gPewterQuarryFrlgB1F_FireRed",
+         "fields": [
+          "land_mons"
+         ]
+        }
+       ]
+      }
+     ],
+     "parts": [],
+     "oneEncounter": false
+    },
+    {
+     "index": 15,
+     "runOrder": 15,
+     "label": "Pewter Gym",
+     "maps": [
+      "PewterCity_Gym_Frlg"
+     ],
+     "mapConstants": [
+      "MAP_PEWTER_CITY_GYM"
+     ],
+     "unknownMaps": [],
+     "note": null,
+     "declaredLevelCap": 20,
+     "scriptLevelCap": 20,
+     "capSourcesAgree": true,
+     "setsLevelCapTo": [
+      {
+       "map": "PewterCity_Gym_Frlg",
+       "value": 23,
+       "line": 38
+      }
+     ],
+     "levelCapAfter": 23,
+     "encounterMaps": [],
+     "parts": [],
+     "oneEncounter": false
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "id": "bugsy",
+   "label": "Bugsy Split",
+   "endsOn": {
+    "locationLabel": "Three Island Gym",
+    "locationRunOrder": 29,
+    "declaredLeader": "TRAINER_LEADER_BUGSY",
+    "declaredLeaderFoundOnMap": "ViridianCity_Gym_Frlg",
+    "notableTrainersInSplit": [
+     {
+      "trainer": "TRAINER_RIVAL_ROUTE22_EARLY_SQUIRTLE",
+      "mapFolder": "Route11_Frlg",
+      "line": 416,
+      "locationLabel": "Route 11"
+     },
+     {
+      "trainer": "TRAINER_RIVAL_ROUTE22_EARLY_BULBASAUR",
+      "mapFolder": "Route11_Frlg",
+      "line": 422,
+      "locationLabel": "Route 11"
+     },
+     {
+      "trainer": "TRAINER_RIVAL_ROUTE22_EARLY_CHARMANDER",
+      "mapFolder": "Route11_Frlg",
+      "line": 428,
+      "locationLabel": "Route 11"
+     },
+     {
+      "trainer": "TRAINER_LEADER_BUGSY",
+      "mapFolder": "ViridianCity_Gym_Frlg",
+      "line": 70,
+      "locationLabel": "Three Island Gym"
+     }
+    ],
+    "badgeFlags": [
+     {
+      "flag": "FLAG_BADGE02_GET",
+      "badgeNumber": 2,
+      "mapFolder": "ViridianCity_Gym_Frlg",
+      "file": "data/maps/ViridianCity_Gym_Frlg/scripts.inc",
+      "line": 79,
+      "script": "ViridianCity_Gym_EventScript_DefeatedBugsy",
+      "locationLabel": "Three Island Gym",
+      "locationRunOrder": 29
+     }
+    ],
+    "milestoneFlags": [
+     {
+      "flag": "FLAG_DEFEATED_BUGSY",
+      "mapFolder": "ViridianCity_Gym_Frlg",
+      "file": "data/maps/ViridianCity_Gym_Frlg/scripts.inc",
+      "line": 78,
+      "script": "ViridianCity_Gym_EventScript_DefeatedBugsy"
+     }
+    ],
+    "kind": "badge"
+   },
+   "levelCap": {
+    "declaredAtEnd": 33,
+    "scriptAtEnd": 33,
+    "atEntry": 23,
+    "atExit": 35,
+    "raisedTo": [
+     25,
+     28,
+     33,
+     35
+    ],
+    "declarationsChecked": 4,
+    "capSourcesAgree": true
+   },
+   "locations": [
+    {
+     "index": 0,
+     "runOrder": 16,
      "label": "Diglett's Cave",
      "maps": [
       "DiglettsCave_B1F_Frlg"
@@ -810,10 +1245,10 @@
      "unknownMaps": [],
      "note": null,
      "declaredLevelCap": null,
-     "scriptLevelCap": 18,
+     "scriptLevelCap": 23,
      "capSourcesAgree": null,
      "setsLevelCapTo": [],
-     "levelCapAfter": 18,
+     "levelCapAfter": 23,
      "encounterMaps": [
       {
        "mapFolder": "DiglettsCave_B1F_Frlg",
@@ -832,8 +1267,8 @@
      "oneEncounter": false
     },
     {
-     "index": 7,
-     "runOrder": 7,
+     "index": 1,
+     "runOrder": 17,
      "label": "Route 11",
      "maps": [
       "Route11_Frlg"
@@ -843,17 +1278,17 @@
      ],
      "unknownMaps": [],
      "note": "Rival Fight 2 (Squirtle / Charmander / Bulbasaur)",
-     "declaredLevelCap": 18,
-     "scriptLevelCap": 18,
+     "declaredLevelCap": 23,
+     "scriptLevelCap": 23,
      "capSourcesAgree": true,
      "setsLevelCapTo": [
       {
        "map": "Route11_Frlg",
-       "value": 21,
-       "line": 334
+       "value": 25,
+       "line": 336
       }
      ],
-     "levelCapAfter": 21,
+     "levelCapAfter": 25,
      "encounterMaps": [
       {
        "mapFolder": "Route11_Frlg",
@@ -887,8 +1322,8 @@
      "oneEncounter": false
     },
     {
-     "index": 8,
-     "runOrder": 8,
+     "index": 2,
+     "runOrder": 18,
      "label": "Vermilion City",
      "maps": [
       "VermilionCity_Frlg"
@@ -899,10 +1334,10 @@
      "unknownMaps": [],
      "note": null,
      "declaredLevelCap": null,
-     "scriptLevelCap": 21,
+     "scriptLevelCap": 25,
      "capSourcesAgree": null,
      "setsLevelCapTo": [],
-     "levelCapAfter": 21,
+     "levelCapAfter": 25,
      "encounterMaps": [
       {
        "mapFolder": "VermilionCity_Frlg",
@@ -923,8 +1358,8 @@
      "oneEncounter": false
     },
     {
-     "index": 9,
-     "runOrder": 9,
+     "index": 3,
+     "runOrder": 19,
      "label": "Route 6",
      "maps": [
       "Route6_Frlg"
@@ -934,17 +1369,17 @@
      ],
      "unknownMaps": [],
      "note": null,
-     "declaredLevelCap": null,
-     "scriptLevelCap": 21,
-     "capSourcesAgree": null,
+     "declaredLevelCap": 25,
+     "scriptLevelCap": 25,
+     "capSourcesAgree": true,
      "setsLevelCapTo": [
       {
        "map": "Route6_Frlg",
-       "value": 24,
+       "value": 28,
        "line": 37
       }
      ],
-     "levelCapAfter": 24,
+     "levelCapAfter": 28,
      "encounterMaps": [
       {
        "mapFolder": "Route6_Frlg",
@@ -965,8 +1400,8 @@
      "oneEncounter": false
     },
     {
-     "index": 10,
-     "runOrder": 10,
+     "index": 4,
+     "runOrder": 20,
      "label": "One Island",
      "maps": [
       "OneIsland_Frlg"
@@ -977,10 +1412,10 @@
      "unknownMaps": [],
      "note": null,
      "declaredLevelCap": null,
-     "scriptLevelCap": 24,
+     "scriptLevelCap": 28,
      "capSourcesAgree": null,
      "setsLevelCapTo": [],
-     "levelCapAfter": 24,
+     "levelCapAfter": 28,
      "encounterMaps": [
       {
        "mapFolder": "OneIsland_Frlg",
@@ -1000,8 +1435,8 @@
      "oneEncounter": false
     },
     {
-     "index": 11,
-     "runOrder": 11,
+     "index": 5,
+     "runOrder": 21,
      "label": "Kindle Road",
      "maps": [
       "OneIsland_KindleRoad_Frlg"
@@ -1012,10 +1447,10 @@
      "unknownMaps": [],
      "note": "Only Fishing and Rock Smash for now; land, Surf and trainers come in the Janine split",
      "declaredLevelCap": null,
-     "scriptLevelCap": 24,
+     "scriptLevelCap": 28,
      "capSourcesAgree": null,
      "setsLevelCapTo": [],
-     "levelCapAfter": 24,
+     "levelCapAfter": 28,
      "encounterMaps": [
       {
        "mapFolder": "OneIsland_KindleRoad_Frlg",
@@ -1037,8 +1472,8 @@
      "oneEncounter": false
     },
     {
-     "index": 12,
-     "runOrder": 12,
+     "index": 6,
+     "runOrder": 22,
      "label": "Treasure Beach",
      "maps": [
       "OneIsland_TreasureBeach_Frlg"
@@ -1049,10 +1484,10 @@
      "unknownMaps": [],
      "note": null,
      "declaredLevelCap": null,
-     "scriptLevelCap": 24,
+     "scriptLevelCap": 28,
      "capSourcesAgree": null,
      "setsLevelCapTo": [],
-     "levelCapAfter": 24,
+     "levelCapAfter": 28,
      "encounterMaps": [
       {
        "mapFolder": "OneIsland_TreasureBeach_Frlg",
@@ -1073,8 +1508,8 @@
      "oneEncounter": false
     },
     {
-     "index": 13,
-     "runOrder": 13,
+     "index": 7,
+     "runOrder": 23,
      "label": "Two Island",
      "maps": [
       "TwoIsland_Frlg"
@@ -1085,30 +1520,17 @@
      "unknownMaps": [],
      "note": null,
      "declaredLevelCap": null,
-     "scriptLevelCap": 24,
+     "scriptLevelCap": 28,
      "capSourcesAgree": null,
      "setsLevelCapTo": [],
-     "levelCapAfter": 24,
-     "encounterMaps": [
-      {
-       "mapFolder": "TwoIsland_Frlg",
-       "mapConstant": "MAP_TWO_ISLAND",
-       "tables": [
-        {
-         "label": "sTwoIsland_FireRed",
-         "fields": [
-          "land_mons"
-         ]
-        }
-       ]
-      }
-     ],
+     "levelCapAfter": 28,
+     "encounterMaps": [],
      "parts": [],
      "oneEncounter": false
     },
     {
-     "index": 14,
-     "runOrder": 14,
+     "index": 8,
+     "runOrder": 24,
      "label": "Cape Brink",
      "maps": [
       "TwoIsland_CapeBrink_Frlg"
@@ -1119,10 +1541,10 @@
      "unknownMaps": [],
      "note": null,
      "declaredLevelCap": null,
-     "scriptLevelCap": 24,
+     "scriptLevelCap": 28,
      "capSourcesAgree": null,
      "setsLevelCapTo": [],
-     "levelCapAfter": 24,
+     "levelCapAfter": 28,
      "encounterMaps": [
       {
        "mapFolder": "TwoIsland_CapeBrink_Frlg",
@@ -1143,8 +1565,8 @@
      "oneEncounter": false
     },
     {
-     "index": 15,
-     "runOrder": 15,
+     "index": 9,
+     "runOrder": 25,
      "label": "Three Isle Port",
      "maps": [
       "ThreeIsland_Port_Frlg"
@@ -1155,10 +1577,10 @@
      "unknownMaps": [],
      "note": null,
      "declaredLevelCap": null,
-     "scriptLevelCap": 24,
+     "scriptLevelCap": 28,
      "capSourcesAgree": null,
      "setsLevelCapTo": [],
-     "levelCapAfter": 24,
+     "levelCapAfter": 28,
      "encounterMaps": [
       {
        "mapFolder": "ThreeIsland_Port_Frlg",
@@ -1177,8 +1599,8 @@
      "oneEncounter": false
     },
     {
-     "index": 16,
-     "runOrder": 16,
+     "index": 10,
+     "runOrder": 26,
      "label": "Three Island",
      "maps": [
       "ThreeIsland_Frlg"
@@ -1188,37 +1610,24 @@
      ],
      "unknownMaps": [],
      "note": null,
-     "declaredLevelCap": 24,
-     "scriptLevelCap": 24,
+     "declaredLevelCap": 28,
+     "scriptLevelCap": 28,
      "capSourcesAgree": true,
      "setsLevelCapTo": [
       {
        "map": "ThreeIsland_Frlg",
-       "value": 29,
+       "value": 33,
        "line": 562
       }
      ],
-     "levelCapAfter": 29,
-     "encounterMaps": [
-      {
-       "mapFolder": "ThreeIsland_Frlg",
-       "mapConstant": "MAP_THREE_ISLAND",
-       "tables": [
-        {
-         "label": "sThreeIsland_FireRed",
-         "fields": [
-          "land_mons"
-         ]
-        }
-       ]
-      }
-     ],
+     "levelCapAfter": 33,
+     "encounterMaps": [],
      "parts": [],
      "oneEncounter": false
     },
     {
-     "index": 17,
-     "runOrder": 17,
+     "index": 11,
+     "runOrder": 27,
      "label": "Bond Bridge",
      "maps": [
       "ThreeIsland_BondBridge_Frlg"
@@ -1229,10 +1638,10 @@
      "unknownMaps": [],
      "note": null,
      "declaredLevelCap": null,
-     "scriptLevelCap": 29,
+     "scriptLevelCap": 33,
      "capSourcesAgree": null,
      "setsLevelCapTo": [],
-     "levelCapAfter": 29,
+     "levelCapAfter": 33,
      "encounterMaps": [
       {
        "mapFolder": "ThreeIsland_BondBridge_Frlg",
@@ -1253,8 +1662,8 @@
      "oneEncounter": false
     },
     {
-     "index": 18,
-     "runOrder": 18,
+     "index": 12,
+     "runOrder": 28,
      "label": "Berry Forest",
      "maps": [
       "ThreeIsland_BerryForest_Frlg"
@@ -1265,10 +1674,10 @@
      "unknownMaps": [],
      "note": null,
      "declaredLevelCap": null,
-     "scriptLevelCap": 29,
+     "scriptLevelCap": 33,
      "capSourcesAgree": null,
      "setsLevelCapTo": [],
-     "levelCapAfter": 29,
+     "levelCapAfter": 33,
      "encounterMaps": [
       {
        "mapFolder": "ThreeIsland_BerryForest_Frlg",
@@ -1289,8 +1698,8 @@
      "oneEncounter": false
     },
     {
-     "index": 19,
-     "runOrder": 19,
+     "index": 13,
+     "runOrder": 29,
      "label": "Three Island Gym",
      "maps": [
       "ViridianCity_Gym_Frlg"
@@ -1300,197 +1709,14 @@
      ],
      "unknownMaps": [],
      "note": null,
-     "declaredLevelCap": 29,
-     "scriptLevelCap": 29,
-     "capSourcesAgree": true,
-     "setsLevelCapTo": [
-      {
-       "map": "ViridianCity_Gym_Frlg",
-       "value": 33,
-       "line": 96
-      }
-     ],
-     "levelCapAfter": 33,
-     "encounterMaps": [],
-     "parts": [],
-     "oneEncounter": false
-    }
-   ]
-  },
-  {
-   "index": 1,
-   "id": "brock",
-   "label": "Brock Split",
-   "endsOn": {
-    "locationLabel": "Pewter Gym",
-    "locationRunOrder": 23,
-    "declaredLeader": "TRAINER_LEADER_BROCK",
-    "declaredLeaderFoundOnMap": "PewterCity_Gym_Frlg",
-    "notableTrainersInSplit": [
-     {
-      "trainer": "TRAINER_LEADER_BROCK",
-      "mapFolder": "PewterCity_Gym_Frlg",
-      "line": 6,
-      "locationLabel": "Pewter Gym"
-     }
-    ],
-    "badgeFlags": [
-     {
-      "flag": "FLAG_BADGE02_GET",
-      "badgeNumber": 2,
-      "mapFolder": "PewterCity_Gym_Frlg",
-      "file": "data/maps/PewterCity_Gym_Frlg/scripts.inc",
-      "line": 16,
-      "script": "PewterCity_Gym_EventScript_DefeatedBrock",
-      "locationLabel": "Pewter Gym",
-      "locationRunOrder": 23
-     }
-    ],
-    "milestoneFlags": [
-     {
-      "flag": "FLAG_DEFEATED_BROCK",
-      "mapFolder": "PewterCity_Gym_Frlg",
-      "file": "data/maps/PewterCity_Gym_Frlg/scripts.inc",
-      "line": 15,
-      "script": "PewterCity_Gym_EventScript_DefeatedBrock"
-     }
-    ],
-    "kind": "badge"
-   },
-   "levelCap": {
-    "declaredAtEnd": 33,
-    "scriptAtEnd": 33,
-    "atEntry": 33,
-    "atExit": 35,
-    "raisedTo": [
-     35
-    ],
-    "declarationsChecked": 1,
-    "capSourcesAgree": true
-   },
-   "locations": [
-    {
-     "index": 0,
-     "runOrder": 20,
-     "label": "Viridian Forest",
-     "maps": [
-      "ViridianForest_Frlg"
-     ],
-     "mapConstants": [
-      "MAP_VIRIDIAN_FOREST"
-     ],
-     "unknownMaps": [],
-     "note": null,
-     "declaredLevelCap": null,
-     "scriptLevelCap": 33,
-     "capSourcesAgree": null,
-     "setsLevelCapTo": [],
-     "levelCapAfter": 33,
-     "encounterMaps": [
-      {
-       "mapFolder": "ViridianForest_Frlg",
-       "mapConstant": "MAP_VIRIDIAN_FOREST",
-       "tables": [
-        {
-         "label": "sViridianForest_FireRed",
-         "fields": [
-          "land_mons"
-         ]
-        }
-       ]
-      }
-     ],
-     "parts": [],
-     "oneEncounter": false
-    },
-    {
-     "index": 1,
-     "runOrder": 21,
-     "label": "Pewter City",
-     "maps": [
-      "PewterCity_Frlg"
-     ],
-     "mapConstants": [
-      "MAP_PEWTER_CITY"
-     ],
-     "unknownMaps": [],
-     "note": null,
-     "declaredLevelCap": null,
-     "scriptLevelCap": 33,
-     "capSourcesAgree": null,
-     "setsLevelCapTo": [],
-     "levelCapAfter": 33,
-     "encounterMaps": [
-      {
-       "mapFolder": "PewterCity_Frlg",
-       "mapConstant": "MAP_PEWTER_CITY",
-       "tables": [
-        {
-         "label": "gPewterCity_FireRed",
-         "fields": [
-          "land_mons"
-         ]
-        }
-       ]
-      }
-     ],
-     "parts": [],
-     "oneEncounter": false
-    },
-    {
-     "index": 2,
-     "runOrder": 22,
-     "label": "Pewter Quarry",
-     "maps": [
-      "PewterQuarryFrlg"
-     ],
-     "mapConstants": [
-      "MAP_PEWTER_QUARRY_FRLG"
-     ],
-     "unknownMaps": [],
-     "note": null,
-     "declaredLevelCap": null,
-     "scriptLevelCap": 33,
-     "capSourcesAgree": null,
-     "setsLevelCapTo": [],
-     "levelCapAfter": 33,
-     "encounterMaps": [
-      {
-       "mapFolder": "PewterQuarryFrlg",
-       "mapConstant": "MAP_PEWTER_QUARRY_FRLG",
-       "tables": [
-        {
-         "label": "gPewterQuarry_FireRed",
-         "fields": [
-          "land_mons"
-         ]
-        }
-       ]
-      }
-     ],
-     "parts": [],
-     "oneEncounter": false
-    },
-    {
-     "index": 3,
-     "runOrder": 23,
-     "label": "Pewter Gym",
-     "maps": [
-      "PewterCity_Gym_Frlg"
-     ],
-     "mapConstants": [
-      "MAP_PEWTER_CITY_GYM"
-     ],
-     "unknownMaps": [],
-     "note": null,
      "declaredLevelCap": 33,
      "scriptLevelCap": 33,
      "capSourcesAgree": true,
      "setsLevelCapTo": [
       {
-       "map": "PewterCity_Gym_Frlg",
+       "map": "ViridianCity_Gym_Frlg",
        "value": 35,
-       "line": 34
+       "line": 99
       }
      ],
      "levelCapAfter": 35,
@@ -1506,10 +1732,16 @@
    "label": "Misty Split",
    "endsOn": {
     "locationLabel": "Cerulean Gym",
-    "locationRunOrder": 32,
+    "locationRunOrder": 38,
     "declaredLeader": "TRAINER_LEADER_MISTY",
     "declaredLeaderFoundOnMap": "CeruleanCity_Gym_Frlg",
     "notableTrainersInSplit": [
+     {
+      "trainer": "TRAINER_BOSS_GIOVANNI_3",
+      "mapFolder": "CeruleanCave_1F_Frlg",
+      "line": 7,
+      "locationLabel": "Cerulean Cave"
+     },
      {
       "trainer": "TRAINER_LEADER_MISTY",
       "mapFolder": "CeruleanCity_Gym_Frlg",
@@ -1526,7 +1758,7 @@
       "line": 16,
       "script": "CeruleanCity_Gym_EventScript_MistyDefeated",
       "locationLabel": "Cerulean Gym",
-      "locationRunOrder": 32
+      "locationRunOrder": 38
      }
     ],
     "milestoneFlags": [
@@ -1555,7 +1787,7 @@
    "locations": [
     {
      "index": 0,
-     "runOrder": 24,
+     "runOrder": 30,
      "label": "Route 3",
      "maps": [
       "Route3_Frlg"
@@ -1589,43 +1821,7 @@
     },
     {
      "index": 1,
-     "runOrder": 25,
-     "label": "Route 4",
-     "maps": [
-      "Route4_Frlg"
-     ],
-     "mapConstants": [
-      "MAP_ROUTE4"
-     ],
-     "unknownMaps": [],
-     "note": "Crissy blocks Cerulean Cave",
-     "declaredLevelCap": null,
-     "scriptLevelCap": 35,
-     "capSourcesAgree": null,
-     "setsLevelCapTo": [],
-     "levelCapAfter": 35,
-     "encounterMaps": [
-      {
-       "mapFolder": "Route4_Frlg",
-       "mapConstant": "MAP_ROUTE4",
-       "tables": [
-        {
-         "label": "sRoute4_FireRed",
-         "fields": [
-          "fishing_mons",
-          "land_mons",
-          "water_mons"
-         ]
-        }
-       ]
-      }
-     ],
-     "parts": [],
-     "oneEncounter": false
-    },
-    {
-     "index": 2,
-     "runOrder": 26,
+     "runOrder": 31,
      "label": "Mt. Moon / Mt. Moon Square",
      "maps": [
       "MtMoon_1F_Frlg",
@@ -1708,8 +1904,44 @@
      "oneEncounter": false
     },
     {
+     "index": 2,
+     "runOrder": 32,
+     "label": "Route 4",
+     "maps": [
+      "Route4_Frlg"
+     ],
+     "mapConstants": [
+      "MAP_ROUTE4"
+     ],
+     "unknownMaps": [],
+     "note": "Crissy blocks Cerulean Cave",
+     "declaredLevelCap": null,
+     "scriptLevelCap": 39,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 39,
+     "encounterMaps": [
+      {
+       "mapFolder": "Route4_Frlg",
+       "mapConstant": "MAP_ROUTE4",
+       "tables": [
+        {
+         "label": "sRoute4_FireRed",
+         "fields": [
+          "fishing_mons",
+          "land_mons",
+          "water_mons"
+         ]
+        }
+       ]
+      }
+     ],
+     "parts": [],
+     "oneEncounter": false
+    },
+    {
      "index": 3,
-     "runOrder": 27,
+     "runOrder": 33,
      "label": "Pewter Museum",
      "maps": [
       "PewterCity_Museum_1F_Frlg"
@@ -1730,7 +1962,7 @@
     },
     {
      "index": 4,
-     "runOrder": 28,
+     "runOrder": 34,
      "label": "Cerulean Cave",
      "maps": [
       "CeruleanCave_1F_Frlg",
@@ -1799,7 +2031,7 @@
     },
     {
      "index": 5,
-     "runOrder": 29,
+     "runOrder": 35,
      "label": "Cerulean City",
      "maps": [
       "CeruleanCity_Frlg"
@@ -1834,7 +2066,7 @@
     },
     {
      "index": 6,
-     "runOrder": 30,
+     "runOrder": 36,
      "label": "Adoption Center",
      "maps": [
       "Route5_PokemonDayCare_Frlg"
@@ -1855,7 +2087,7 @@
     },
     {
      "index": 7,
-     "runOrder": 31,
+     "runOrder": 37,
      "label": "Route 5",
      "maps": [
       "Route5_Frlg"
@@ -1889,7 +2121,7 @@
     },
     {
      "index": 8,
-     "runOrder": 32,
+     "runOrder": 38,
      "label": "Cerulean Gym",
      "maps": [
       "CeruleanCity_Gym_Frlg"
@@ -1906,7 +2138,7 @@
       {
        "map": "CeruleanCity_Gym_Frlg",
        "value": 42,
-       "line": 19
+       "line": 36
       }
      ],
      "levelCapAfter": 42,
@@ -1922,7 +2154,7 @@
    "label": "Jasmine Split",
    "endsOn": {
     "locationLabel": "Two Isle Grove / Two Island Gym",
-    "locationRunOrder": 40,
+    "locationRunOrder": 46,
     "declaredLeader": "TRAINER_LEADER_JASMINE",
     "declaredLeaderFoundOnMap": "TwoIsleGrove_Gym_Frlg",
     "notableTrainersInSplit": [
@@ -1975,13 +2207,21 @@
       "badgeNumber": 4,
       "mapFolder": "TwoIsleGrove_Gym_Frlg",
       "file": "data/maps/TwoIsleGrove_Gym_Frlg/scripts.inc",
-      "line": 26,
+      "line": 28,
       "script": "TwoIsleGrove_Gym_EventScript_DefeatedJasmine",
       "locationLabel": "Two Isle Grove / Two Island Gym",
-      "locationRunOrder": 40
+      "locationRunOrder": 46
      }
     ],
-    "milestoneFlags": [],
+    "milestoneFlags": [
+     {
+      "flag": "FLAG_DEFEATED_JASMINE",
+      "mapFolder": "TwoIsleGrove_Gym_Frlg",
+      "file": "data/maps/TwoIsleGrove_Gym_Frlg/scripts.inc",
+      "line": 26,
+      "script": "TwoIsleGrove_Gym_EventScript_DefeatedJasmine"
+     }
+    ],
     "kind": "badge"
    },
    "levelCap": {
@@ -2000,7 +2240,7 @@
    "locations": [
     {
      "index": 0,
-     "runOrder": 33,
+     "runOrder": 39,
      "label": "Rival Fight in Cerulean",
      "maps": [],
      "mapConstants": [],
@@ -2038,7 +2278,7 @@
     },
     {
      "index": 1,
-     "runOrder": 34,
+     "runOrder": 40,
      "label": "Route 24",
      "maps": [
       "Route24_Frlg"
@@ -2074,7 +2314,7 @@
     },
     {
      "index": 2,
-     "runOrder": 35,
+     "runOrder": 41,
      "label": "Route 25",
      "maps": [
       "Route25_Frlg"
@@ -2110,7 +2350,7 @@
     },
     {
      "index": 3,
-     "runOrder": 36,
+     "runOrder": 42,
      "label": "Rocket Battle in Cerulean",
      "maps": [],
      "mapConstants": [],
@@ -2138,7 +2378,7 @@
     },
     {
      "index": 4,
-     "runOrder": 37,
+     "runOrder": 43,
      "label": "Altering Cave",
      "maps": [
       "SixIsland_AlteringCave_Frlg"
@@ -2220,7 +2460,7 @@
     },
     {
      "index": 5,
-     "runOrder": 38,
+     "runOrder": 44,
      "label": "Underground Path N-S",
      "maps": [
       "UndergroundPath_NorthEntrance_Frlg"
@@ -2241,7 +2481,7 @@
     },
     {
      "index": 6,
-     "runOrder": 39,
+     "runOrder": 45,
      "label": "S.S. Anne",
      "maps": [
       "SSAnne_Deck_Frlg",
@@ -2292,7 +2532,7 @@
     },
     {
      "index": 7,
-     "runOrder": 40,
+     "runOrder": 46,
      "label": "Two Isle Grove / Two Island Gym",
      "maps": [
       "TwoIsleGrove_Frlg",
@@ -2303,7 +2543,7 @@
       "MAP_TWO_ISLE_GROVE_GYM_FRLG"
      ],
      "unknownMaps": [],
-     "note": "Leader Jasmine is a Double Battle",
+     "note": null,
      "declaredLevelCap": 47,
      "scriptLevelCap": 47,
      "capSourcesAgree": true,
@@ -2311,7 +2551,7 @@
       {
        "map": "TwoIsleGrove_Gym_Frlg",
        "value": 52,
-       "line": 56
+       "line": 66
       }
      ],
      "levelCapAfter": 52,
@@ -2340,7 +2580,7 @@
    "label": "Erika Split",
    "endsOn": {
     "locationLabel": "Celadon Gym",
-    "locationRunOrder": 53,
+    "locationRunOrder": 59,
     "declaredLeader": "TRAINER_LEADER_ERIKA",
     "declaredLeaderFoundOnMap": "CeladonCity_Gym_Frlg",
     "notableTrainersInSplit": [
@@ -2360,7 +2600,7 @@
       "line": 22,
       "script": "CeladonCity_Gym_EventScript_DefeatedErika",
       "locationLabel": "Celadon Gym",
-      "locationRunOrder": 53
+      "locationRunOrder": 59
      }
     ],
     "milestoneFlags": [
@@ -2390,7 +2630,7 @@
    "locations": [
     {
      "index": 0,
-     "runOrder": 41,
+     "runOrder": 47,
      "label": "Route 9",
      "maps": [
       "Route9_Frlg"
@@ -2424,43 +2664,7 @@
     },
     {
      "index": 1,
-     "runOrder": 42,
-     "label": "Route 10",
-     "maps": [
-      "Route10_Frlg"
-     ],
-     "mapConstants": [
-      "MAP_ROUTE10"
-     ],
-     "unknownMaps": [],
-     "note": null,
-     "declaredLevelCap": null,
-     "scriptLevelCap": 52,
-     "capSourcesAgree": null,
-     "setsLevelCapTo": [],
-     "levelCapAfter": 52,
-     "encounterMaps": [
-      {
-       "mapFolder": "Route10_Frlg",
-       "mapConstant": "MAP_ROUTE10",
-       "tables": [
-        {
-         "label": "sRoute10_FireRed",
-         "fields": [
-          "fishing_mons",
-          "land_mons",
-          "water_mons"
-         ]
-        }
-       ]
-      }
-     ],
-     "parts": [],
-     "oneEncounter": false
-    },
-    {
-     "index": 2,
-     "runOrder": 43,
+     "runOrder": 48,
      "label": "Power Plant",
      "maps": [
       "PowerPlant_Frlg"
@@ -2499,8 +2703,44 @@
      "oneEncounter": false
     },
     {
+     "index": 2,
+     "runOrder": 49,
+     "label": "Route 10",
+     "maps": [
+      "Route10_Frlg"
+     ],
+     "mapConstants": [
+      "MAP_ROUTE10"
+     ],
+     "unknownMaps": [],
+     "note": null,
+     "declaredLevelCap": null,
+     "scriptLevelCap": 56,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 56,
+     "encounterMaps": [
+      {
+       "mapFolder": "Route10_Frlg",
+       "mapConstant": "MAP_ROUTE10",
+       "tables": [
+        {
+         "label": "sRoute10_FireRed",
+         "fields": [
+          "fishing_mons",
+          "land_mons",
+          "water_mons"
+         ]
+        }
+       ]
+      }
+     ],
+     "parts": [],
+     "oneEncounter": false
+    },
+    {
      "index": 3,
-     "runOrder": 44,
+     "runOrder": 50,
      "label": "Relic Passage",
      "maps": [
       "RockTunnel_1F_Frlg",
@@ -2549,7 +2789,7 @@
     },
     {
      "index": 4,
-     "runOrder": 45,
+     "runOrder": 51,
      "label": "Lavender Town",
      "maps": [
       "LavenderTown_Frlg"
@@ -2583,7 +2823,7 @@
     },
     {
      "index": 5,
-     "runOrder": 46,
+     "runOrder": 52,
      "label": "Route 8",
      "maps": [
       "Route8_Frlg"
@@ -2619,7 +2859,7 @@
     },
     {
      "index": 6,
-     "runOrder": 47,
+     "runOrder": 53,
      "label": "Route 12",
      "maps": [
       "Route12_Frlg"
@@ -2655,7 +2895,7 @@
     },
     {
      "index": 7,
-     "runOrder": 48,
+     "runOrder": 54,
      "label": "Saffron Woods",
      "maps": [
       "LavenderWoods1"
@@ -2695,7 +2935,7 @@
     },
     {
      "index": 8,
-     "runOrder": 49,
+     "runOrder": 55,
      "label": "Underground Path E-W",
      "maps": [
       "UndergroundPath_EastEntrance_Frlg"
@@ -2716,7 +2956,7 @@
     },
     {
      "index": 9,
-     "runOrder": 50,
+     "runOrder": 56,
      "label": "Route 7",
      "maps": [
       "Route7_Frlg"
@@ -2750,7 +2990,7 @@
     },
     {
      "index": 10,
-     "runOrder": 51,
+     "runOrder": 57,
      "label": "Celadon City",
      "maps": [
       "CeladonCity_Frlg"
@@ -2785,7 +3025,7 @@
     },
     {
      "index": 11,
-     "runOrder": 52,
+     "runOrder": 58,
      "label": "Route 16",
      "maps": [
       "Route16_Frlg"
@@ -2819,7 +3059,7 @@
     },
     {
      "index": 12,
-     "runOrder": 53,
+     "runOrder": 59,
      "label": "Celadon Gym",
      "maps": [
       "CeladonCity_Gym_Frlg"
@@ -2836,7 +3076,7 @@
       {
        "map": "CeladonCity_Gym_Frlg",
        "value": 62,
-       "line": 37
+       "line": 41
       }
      ],
      "levelCapAfter": 62,
@@ -2852,7 +3092,7 @@
    "label": "Janine Split",
    "endsOn": {
     "locationLabel": "Fuchsia Gym",
-    "locationRunOrder": 67,
+    "locationRunOrder": 73,
     "declaredLeader": "TRAINER_LEADER_JANINE",
     "declaredLeaderFoundOnMap": "FuchsiaCity_Gym_Frlg",
     "notableTrainersInSplit": [
@@ -2865,19 +3105,19 @@
      {
       "trainer": "TRAINER_RIVAL_POKEMON_TOWER_SQUIRTLE",
       "mapFolder": "PokemonTower_2F_Frlg",
-      "line": 61,
+      "line": 99,
       "locationLabel": "Pokemon Tower"
      },
      {
       "trainer": "TRAINER_RIVAL_POKEMON_TOWER_BULBASAUR",
       "mapFolder": "PokemonTower_2F_Frlg",
-      "line": 65,
+      "line": 103,
       "locationLabel": "Pokemon Tower"
      },
      {
       "trainer": "TRAINER_RIVAL_POKEMON_TOWER_CHARMANDER",
       "mapFolder": "PokemonTower_2F_Frlg",
-      "line": 69,
+      "line": 107,
       "locationLabel": "Pokemon Tower"
      },
      {
@@ -2896,7 +3136,7 @@
       "line": 17,
       "script": "FuchsiaCity_Gym_EventScript_DefeatedKoga",
       "locationLabel": "Fuchsia Gym",
-      "locationRunOrder": 67
+      "locationRunOrder": 73
      }
     ],
     "milestoneFlags": [
@@ -2926,7 +3166,7 @@
    "locations": [
     {
      "index": 0,
-     "runOrder": 54,
+     "runOrder": 60,
      "label": "Rocket Hideout",
      "maps": [
       "CeladonCity_GameCorner_Frlg",
@@ -2961,7 +3201,7 @@
     },
     {
      "index": 1,
-     "runOrder": 55,
+     "runOrder": 61,
      "label": "Pokemon Tower",
      "maps": [
       "PokemonTower_2F_Frlg",
@@ -3059,7 +3299,7 @@
     },
     {
      "index": 2,
-     "runOrder": 56,
+     "runOrder": 62,
      "label": "Zarude Gift",
      "maps": [
       "LavenderTown_VolunteerPokemonHouse_Frlg"
@@ -3080,7 +3320,7 @@
     },
     {
      "index": 3,
-     "runOrder": 57,
+     "runOrder": 63,
      "label": "Snorlax on Route 12 or 16",
      "maps": [],
      "mapConstants": [],
@@ -3118,7 +3358,7 @@
     },
     {
      "index": 4,
-     "runOrder": 58,
+     "runOrder": 64,
      "label": "Route 16",
      "maps": [],
      "mapConstants": [],
@@ -3152,7 +3392,7 @@
     },
     {
      "index": 5,
-     "runOrder": 59,
+     "runOrder": 65,
      "label": "Route 17",
      "maps": [
       "Route17_Frlg"
@@ -3186,7 +3426,7 @@
     },
     {
      "index": 6,
-     "runOrder": 60,
+     "runOrder": 66,
      "label": "Route 18",
      "maps": [
       "Route18_Frlg"
@@ -3220,7 +3460,7 @@
     },
     {
      "index": 7,
-     "runOrder": 61,
+     "runOrder": 67,
      "label": "Fuchsia City",
      "maps": [
       "FuchsiaCity_Frlg"
@@ -3256,7 +3496,7 @@
     },
     {
      "index": 8,
-     "runOrder": 62,
+     "runOrder": 68,
      "label": "Route 19",
      "maps": [
       "Route19_Frlg"
@@ -3292,42 +3532,7 @@
     },
     {
      "index": 9,
-     "runOrder": 63,
-     "label": "Route 20",
-     "maps": [
-      "Route20_Frlg"
-     ],
-     "mapConstants": [
-      "MAP_ROUTE20"
-     ],
-     "unknownMaps": [],
-     "note": null,
-     "declaredLevelCap": null,
-     "scriptLevelCap": 69,
-     "capSourcesAgree": null,
-     "setsLevelCapTo": [],
-     "levelCapAfter": 69,
-     "encounterMaps": [
-      {
-       "mapFolder": "Route20_Frlg",
-       "mapConstant": "MAP_ROUTE20",
-       "tables": [
-        {
-         "label": "sRoute20_FireRed",
-         "fields": [
-          "fishing_mons",
-          "water_mons"
-         ]
-        }
-       ]
-      }
-     ],
-     "parts": [],
-     "oneEncounter": false
-    },
-    {
-     "index": 10,
-     "runOrder": 64,
+     "runOrder": 69,
      "label": "Safari Zone",
      "maps": [
       "SafariZone_Center_Frlg",
@@ -3410,8 +3615,8 @@
      "oneEncounter": false
     },
     {
-     "index": 11,
-     "runOrder": 65,
+     "index": 10,
+     "runOrder": 70,
      "label": "Kindle Road",
      "maps": [],
      "mapConstants": [],
@@ -3452,8 +3657,8 @@
      "oneEncounter": false
     },
     {
-     "index": 12,
-     "runOrder": 66,
+     "index": 11,
+     "runOrder": 71,
      "label": "Mt. Ember (Exterior)",
      "maps": [
       "MtEmber_Exterior_Frlg"
@@ -3487,8 +3692,43 @@
      "oneEncounter": false
     },
     {
+     "index": 12,
+     "runOrder": 72,
+     "label": "Route 20",
+     "maps": [
+      "Route20_Frlg"
+     ],
+     "mapConstants": [
+      "MAP_ROUTE20"
+     ],
+     "unknownMaps": [],
+     "note": null,
+     "declaredLevelCap": null,
+     "scriptLevelCap": 69,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 69,
+     "encounterMaps": [
+      {
+       "mapFolder": "Route20_Frlg",
+       "mapConstant": "MAP_ROUTE20",
+       "tables": [
+        {
+         "label": "sRoute20_FireRed",
+         "fields": [
+          "fishing_mons",
+          "water_mons"
+         ]
+        }
+       ]
+      }
+     ],
+     "parts": [],
+     "oneEncounter": false
+    },
+    {
      "index": 13,
-     "runOrder": 67,
+     "runOrder": 73,
      "label": "Fuchsia Gym",
      "maps": [
       "FuchsiaCity_Gym_Frlg"
@@ -3505,7 +3745,7 @@
       {
        "map": "FuchsiaCity_Gym_Frlg",
        "value": 75,
-       "line": 32
+       "line": 36
       }
      ],
      "levelCapAfter": 75,
@@ -3521,7 +3761,7 @@
    "label": "Blaine Split",
    "endsOn": {
     "locationLabel": "Cinnabar Gym",
-    "locationRunOrder": 78,
+    "locationRunOrder": 84,
     "declaredLeader": "TRAINER_LEADER_BLAINE",
     "declaredLeaderFoundOnMap": "CinnabarIsland_Gym_Frlg",
     "notableTrainersInSplit": [
@@ -3546,7 +3786,7 @@
      {
       "trainer": "TRAINER_BOSS_GIOVANNI_2",
       "mapFolder": "SilphCo_11F_Frlg",
-      "line": 514,
+      "line": 508,
       "locationLabel": "Silph Co."
      },
      {
@@ -3565,7 +3805,7 @@
       "line": 60,
       "script": "CinnabarIsland_Gym_EventScript_DefeatedBlaine",
       "locationLabel": "Cinnabar Gym",
-      "locationRunOrder": 78
+      "locationRunOrder": 84
      }
     ],
     "milestoneFlags": [
@@ -3595,7 +3835,7 @@
    "locations": [
     {
      "index": 0,
-     "runOrder": 68,
+     "runOrder": 74,
      "label": "Route 15",
      "maps": [
       "Route15_Frlg"
@@ -3629,7 +3869,7 @@
     },
     {
      "index": 1,
-     "runOrder": 69,
+     "runOrder": 75,
      "label": "Route 14",
      "maps": [
       "Route14_Frlg"
@@ -3663,7 +3903,7 @@
     },
     {
      "index": 2,
-     "runOrder": 70,
+     "runOrder": 76,
      "label": "Route 13",
      "maps": [
       "Route13_Frlg"
@@ -3699,7 +3939,7 @@
     },
     {
      "index": 3,
-     "runOrder": 71,
+     "runOrder": 77,
      "label": "Route 12",
      "maps": [],
      "mapConstants": [],
@@ -3737,7 +3977,28 @@
     },
     {
      "index": 4,
-     "runOrder": 72,
+     "runOrder": 78,
+     "label": "Saffron City Dojo",
+     "maps": [
+      "SaffronCity_Dojo_Frlg"
+     ],
+     "mapConstants": [
+      "MAP_SAFFRON_CITY_DOJO"
+     ],
+     "unknownMaps": [],
+     "note": null,
+     "declaredLevelCap": null,
+     "scriptLevelCap": 75,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 75,
+     "encounterMaps": [],
+     "parts": [],
+     "oneEncounter": false
+    },
+    {
+     "index": 5,
+     "runOrder": 79,
      "label": "Silph Co.",
      "maps": [
       "SilphCo_2F_Frlg",
@@ -3772,7 +4033,7 @@
       {
        "map": "SilphCo_11F_Frlg",
        "value": 80,
-       "line": 604
+       "line": 598
       }
      ],
      "levelCapAfter": 80,
@@ -3781,29 +4042,8 @@
      "oneEncounter": false
     },
     {
-     "index": 5,
-     "runOrder": 73,
-     "label": "Saffron City Dojo",
-     "maps": [
-      "SaffronCity_Dojo_Frlg"
-     ],
-     "mapConstants": [
-      "MAP_SAFFRON_CITY_DOJO"
-     ],
-     "unknownMaps": [],
-     "note": null,
-     "declaredLevelCap": null,
-     "scriptLevelCap": 80,
-     "capSourcesAgree": null,
-     "setsLevelCapTo": [],
-     "levelCapAfter": 80,
-     "encounterMaps": [],
-     "parts": [],
-     "oneEncounter": false
-    },
-    {
      "index": 6,
-     "runOrder": 74,
+     "runOrder": 80,
      "label": "Seafoam Islands",
      "maps": [
       "SeafoamIslands_1F_Frlg",
@@ -3897,7 +4137,7 @@
     },
     {
      "index": 7,
-     "runOrder": 75,
+     "runOrder": 81,
      "label": "Cinnabar Island",
      "maps": [
       "CinnabarIsland_Frlg"
@@ -3932,7 +4172,52 @@
     },
     {
      "index": 8,
-     "runOrder": 76,
+     "runOrder": 82,
+     "label": "Route 21",
+     "maps": [],
+     "mapConstants": [],
+     "unknownMaps": [],
+     "note": "The trainers",
+     "declaredLevelCap": null,
+     "scriptLevelCap": 80,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 80,
+     "encounterMaps": [],
+     "parts": [
+      {
+       "map": "Route21_North_Frlg",
+       "trainers": [
+        "TRAINER_BEAUTY_BILLIE",
+        "TRAINER_BEAUTY_CHARLI",
+        "TRAINER_SIS_AND_BRO_LIL_IAN",
+        "TRAINER_SWIMMER_MALE_SPENCER"
+       ],
+       "wild": [],
+       "encounters": [],
+       "scripts": [],
+       "note": null
+      },
+      {
+       "map": "Route21_South_Frlg",
+       "trainers": [
+        "TRAINER_FISHERMAN_CLAUDE",
+        "TRAINER_FISHERMAN_NOLAN",
+        "TRAINER_SWIMMER_MALE_JACK",
+        "TRAINER_SWIMMER_MALE_JEROME",
+        "TRAINER_SWIMMER_MALE_ROLAND"
+       ],
+       "wild": [],
+       "encounters": [],
+       "scripts": [],
+       "note": null
+      }
+     ],
+     "oneEncounter": false
+    },
+    {
+     "index": 9,
+     "runOrder": 83,
      "label": "Pokemon Mansion",
      "maps": [
       "PokemonMansion_1F_Frlg",
@@ -4013,53 +4298,8 @@
      "oneEncounter": false
     },
     {
-     "index": 9,
-     "runOrder": 77,
-     "label": "Route 21",
-     "maps": [],
-     "mapConstants": [],
-     "unknownMaps": [],
-     "note": "The trainers",
-     "declaredLevelCap": null,
-     "scriptLevelCap": 83,
-     "capSourcesAgree": null,
-     "setsLevelCapTo": [],
-     "levelCapAfter": 83,
-     "encounterMaps": [],
-     "parts": [
-      {
-       "map": "Route21_North_Frlg",
-       "trainers": [
-        "TRAINER_BEAUTY_BILLIE",
-        "TRAINER_BEAUTY_CHARLI",
-        "TRAINER_SIS_AND_BRO_LIL_IAN",
-        "TRAINER_SWIMMER_MALE_SPENCER"
-       ],
-       "wild": [],
-       "encounters": [],
-       "scripts": [],
-       "note": null
-      },
-      {
-       "map": "Route21_South_Frlg",
-       "trainers": [
-        "TRAINER_FISHERMAN_CLAUDE",
-        "TRAINER_FISHERMAN_NOLAN",
-        "TRAINER_SWIMMER_MALE_JACK",
-        "TRAINER_SWIMMER_MALE_JEROME",
-        "TRAINER_SWIMMER_MALE_ROLAND"
-       ],
-       "wild": [],
-       "encounters": [],
-       "scripts": [],
-       "note": null
-      }
-     ],
-     "oneEncounter": false
-    },
-    {
      "index": 10,
-     "runOrder": 78,
+     "runOrder": 84,
      "label": "Cinnabar Gym",
      "maps": [
       "CinnabarIsland_Gym_Frlg"
@@ -4076,7 +4316,7 @@
       {
        "map": "CinnabarIsland_Gym_Frlg",
        "value": 89,
-       "line": 78
+       "line": 82
       }
      ],
      "levelCapAfter": 89,
@@ -4088,14 +4328,32 @@
   },
   {
    "index": 7,
-   "id": "cynthia",
-   "label": "Cynthia Split",
+   "id": "giovanni",
+   "label": "Giovanni Split",
    "endsOn": {
-    "locationLabel": "Cynthia Fight",
-    "locationRunOrder": 98,
-    "declaredLeader": "TRAINER_CYNTHIA_2",
-    "declaredLeaderFoundOnMap": "TrainerTower_Roof_Frlg",
+    "locationLabel": "Rocket Warehouse",
+    "locationRunOrder": 100,
+    "declaredLeader": "TRAINER_BOSS_GIOVANNI_3",
+    "declaredLeaderFoundOnMap": "FiveIsland_RocketWarehouse_Frlg",
     "notableTrainersInSplit": [
+     {
+      "trainer": "TRAINER_RIVAL_FOUR_ISLAND_SQUIRTLE",
+      "mapFolder": "FourIsland_Frlg",
+      "line": 63,
+      "locationLabel": "Four Island"
+     },
+     {
+      "trainer": "TRAINER_RIVAL_FOUR_ISLAND_BULBASAUR",
+      "mapFolder": "FourIsland_Frlg",
+      "line": 67,
+      "locationLabel": "Four Island"
+     },
+     {
+      "trainer": "TRAINER_RIVAL_FOUR_ISLAND_CHARMANDER",
+      "mapFolder": "FourIsland_Frlg",
+      "line": 71,
+      "locationLabel": "Four Island"
+     },
      {
       "trainer": "TRAINER_BOSS_GIOVANNI_3",
       "mapFolder": "FiveIsland_RocketWarehouse_Frlg",
@@ -4103,29 +4361,32 @@
       "locationLabel": "Rocket Warehouse"
      }
     ],
-    "badgeFlags": [
+    "badgeFlags": [],
+    "milestoneFlags": [
      {
-      "flag": "FLAG_BADGE08_GET",
-      "badgeNumber": 8,
-      "mapFolder": "TrainerTower_Roof_Frlg",
-      "file": "data/maps/TrainerTower_Roof_Frlg/scripts.inc",
-      "line": 30,
-      "script": "TrainerTower_Roof_EventScript_CynthiaTrigger",
-      "locationLabel": "Cynthia Fight",
-      "locationRunOrder": 98
+      "flag": "FLAG_RECOVERED_SAPPHIRE",
+      "mapFolder": "FiveIsland_RocketWarehouse_Frlg",
+      "file": "data/maps/FiveIsland_RocketWarehouse_Frlg/scripts.inc",
+      "line": 59,
+      "script": "FiveIsland_RocketWarehouse_EventScript_DefeatedGideon"
+     },
+     {
+      "flag": "FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE",
+      "mapFolder": "FiveIsland_RocketWarehouse_Frlg",
+      "file": "data/maps/FiveIsland_RocketWarehouse_Frlg/scripts.inc",
+      "line": 91,
+      "script": "FiveIsland_RocketWarehouse_EventScript_DefeatedGiovanni"
      }
     ],
-    "milestoneFlags": [],
-    "kind": "badge"
+    "kind": "milestone"
    },
    "levelCap": {
     "declaredAtEnd": null,
-    "scriptAtEnd": 93,
+    "scriptAtEnd": 89,
     "atEntry": 89,
-    "atExit": 96,
+    "atExit": 93,
     "raisedTo": [
-     93,
-     96
+     93
     ],
     "declarationsChecked": 0,
     "capSourcesAgree": null
@@ -4133,7 +4394,7 @@
    "locations": [
     {
      "index": 0,
-     "runOrder": 79,
+     "runOrder": 85,
      "label": "Mt. Ember (Exterior)",
      "maps": [],
      "mapConstants": [],
@@ -4165,7 +4426,7 @@
     },
     {
      "index": 1,
-     "runOrder": 80,
+     "runOrder": 86,
      "label": "Mt. Ember (Interior)",
      "maps": [
       "MtEmber_RubyPath_1F_Frlg",
@@ -4318,7 +4579,7 @@
     },
     {
      "index": 2,
-     "runOrder": 81,
+     "runOrder": 87,
      "label": "Four Island",
      "maps": [
       "FourIsland_Frlg"
@@ -4354,7 +4615,7 @@
     },
     {
      "index": 3,
-     "runOrder": 82,
+     "runOrder": 88,
      "label": "Icefall Cave",
      "maps": [
       "FourIsland_IcefallCave_Entrance_Frlg",
@@ -4434,7 +4695,7 @@
     },
     {
      "index": 4,
-     "runOrder": 83,
+     "runOrder": 89,
      "label": "Six Island",
      "maps": [
       "SixIsland_Frlg"
@@ -4468,7 +4729,41 @@
     },
     {
      "index": 5,
-     "runOrder": 84,
+     "runOrder": 90,
+     "label": "Seven Island",
+     "maps": [
+      "SevenIsland_Frlg"
+     ],
+     "mapConstants": [
+      "MAP_SEVEN_ISLAND"
+     ],
+     "unknownMaps": [],
+     "note": null,
+     "declaredLevelCap": null,
+     "scriptLevelCap": 89,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 89,
+     "encounterMaps": [
+      {
+       "mapFolder": "SevenIsland_Frlg",
+       "mapConstant": "MAP_SEVEN_ISLAND",
+       "tables": [
+        {
+         "label": "gSevenIsland_FireRed",
+         "fields": [
+          "land_mons"
+         ]
+        }
+       ]
+      }
+     ],
+     "parts": [],
+     "oneEncounter": false
+    },
+    {
+     "index": 6,
+     "runOrder": 91,
      "label": "Water Path",
      "maps": [
       "SixIsland_WaterPath_Frlg"
@@ -4503,8 +4798,8 @@
      "oneEncounter": false
     },
     {
-     "index": 6,
-     "runOrder": 85,
+     "index": 7,
+     "runOrder": 92,
      "label": "Green Path",
      "maps": [
       "SixIsland_GreenPath_Frlg"
@@ -4539,8 +4834,8 @@
      "oneEncounter": false
     },
     {
-     "index": 7,
-     "runOrder": 86,
+     "index": 8,
+     "runOrder": 93,
      "label": "Ruin Valley",
      "maps": [
       "SixIsland_RuinValley_Frlg"
@@ -4575,8 +4870,8 @@
      "oneEncounter": false
     },
     {
-     "index": 8,
-     "runOrder": 87,
+     "index": 9,
+     "runOrder": 94,
      "label": "Five Island",
      "maps": [
       "FiveIsland_Frlg"
@@ -4611,8 +4906,8 @@
      "oneEncounter": false
     },
     {
-     "index": 9,
-     "runOrder": 88,
+     "index": 10,
+     "runOrder": 95,
      "label": "Water Labyrinth",
      "maps": [
       "FiveIsland_WaterLabyrinth_Frlg"
@@ -4646,8 +4941,8 @@
      "oneEncounter": false
     },
     {
-     "index": 10,
-     "runOrder": 89,
+     "index": 11,
+     "runOrder": 96,
      "label": "Resort Gorgeous",
      "maps": [
       "FiveIsland_ResortGorgeous_Frlg"
@@ -4682,8 +4977,8 @@
      "oneEncounter": false
     },
     {
-     "index": 11,
-     "runOrder": 90,
+     "index": 12,
+     "runOrder": 97,
      "label": "Lost Cave",
      "maps": [
       "FiveIsland_LostCave_Room1_Frlg",
@@ -4744,8 +5039,8 @@
      "oneEncounter": false
     },
     {
-     "index": 12,
-     "runOrder": 91,
+     "index": 13,
+     "runOrder": 98,
      "label": "Five Island Meadow",
      "maps": [
       "FiveIsland_Meadow_Frlg"
@@ -4780,8 +5075,8 @@
      "oneEncounter": false
     },
     {
-     "index": 13,
-     "runOrder": 92,
+     "index": 14,
+     "runOrder": 99,
      "label": "Memorial Pillar",
      "maps": [
       "FiveIsland_MemorialPillar_Frlg"
@@ -4816,8 +5111,8 @@
      "oneEncounter": false
     },
     {
-     "index": 14,
-     "runOrder": 93,
+     "index": 15,
+     "runOrder": 100,
      "label": "Rocket Warehouse",
      "maps": [
       "FiveIsland_RocketWarehouse_Frlg"
@@ -4841,10 +5136,49 @@
      "encounterMaps": [],
      "parts": [],
      "oneEncounter": false
-    },
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "id": "cynthia",
+   "label": "Cynthia Split",
+   "endsOn": {
+    "locationLabel": "Cynthia Fight",
+    "locationRunOrder": 105,
+    "declaredLeader": "TRAINER_CYNTHIA_2",
+    "declaredLeaderFoundOnMap": "TrainerTower_Roof_Frlg",
+    "notableTrainersInSplit": [],
+    "badgeFlags": [
+     {
+      "flag": "FLAG_BADGE08_GET",
+      "badgeNumber": 8,
+      "mapFolder": "TrainerTower_Roof_Frlg",
+      "file": "data/maps/TrainerTower_Roof_Frlg/scripts.inc",
+      "line": 28,
+      "script": "TrainerTower_Roof_EventScript_CynthiaTrigger",
+      "locationLabel": "Cynthia Fight",
+      "locationRunOrder": 105
+     }
+    ],
+    "milestoneFlags": [],
+    "kind": "badge"
+   },
+   "levelCap": {
+    "declaredAtEnd": null,
+    "scriptAtEnd": 93,
+    "atEntry": 93,
+    "atExit": 96,
+    "raisedTo": [
+     96
+    ],
+    "declarationsChecked": 0,
+    "capSourcesAgree": null
+   },
+   "locations": [
     {
-     "index": 15,
-     "runOrder": 94,
+     "index": 0,
+     "runOrder": 101,
      "label": "Navel Rock",
      "maps": [
       "NavelRock_Exterior_Frlg",
@@ -4906,8 +5240,8 @@
      "oneEncounter": false
     },
     {
-     "index": 16,
-     "runOrder": 95,
+     "index": 1,
+     "runOrder": 102,
      "label": "Trainer Tower",
      "maps": [
       "SevenIsland_TrainerTower_Frlg",
@@ -4943,8 +5277,8 @@
      "oneEncounter": false
     },
     {
-     "index": 17,
-     "runOrder": 96,
+     "index": 2,
+     "runOrder": 103,
      "label": "Sevault Canyon",
      "maps": [
       "SevenIsland_SevaultCanyon_Entrance_Frlg",
@@ -4992,8 +5326,8 @@
      "oneEncounter": false
     },
     {
-     "index": 18,
-     "runOrder": 97,
+     "index": 3,
+     "runOrder": 104,
      "label": "Tanoby Ruins",
      "maps": [
       "SevenIsland_TanobyRuins_Frlg",
@@ -5125,8 +5459,8 @@
      "oneEncounter": false
     },
     {
-     "index": 19,
-     "runOrder": 98,
+     "index": 4,
+     "runOrder": 105,
      "label": "Cynthia Fight",
      "maps": [
       "TrainerTower_Roof_Frlg"
@@ -5143,7 +5477,7 @@
       {
        "map": "TrainerTower_Roof_Frlg",
        "value": 96,
-       "line": 42
+       "line": 44
       }
      ],
      "levelCapAfter": 96,
@@ -5154,31 +5488,31 @@
    ]
   },
   {
-   "index": 8,
+   "index": 9,
    "id": "victoryroad",
    "label": "Victory Road Split",
    "endsOn": {
     "locationLabel": "Victory Road",
-    "locationRunOrder": 104,
+    "locationRunOrder": 112,
     "declaredLeader": null,
     "declaredLeaderFoundOnMap": null,
     "notableTrainersInSplit": [
      {
       "trainer": "TRAINER_RIVAL_ROUTE22_LATE_SQUIRTLE",
       "mapFolder": "Route22_Frlg",
-      "line": 215,
+      "line": 220,
       "locationLabel": "Final Rival Battle"
      },
      {
       "trainer": "TRAINER_RIVAL_ROUTE22_LATE_BULBASAUR",
       "mapFolder": "Route22_Frlg",
-      "line": 219,
+      "line": 224,
       "locationLabel": "Final Rival Battle"
      },
      {
       "trainer": "TRAINER_RIVAL_ROUTE22_LATE_CHARMANDER",
       "mapFolder": "Route22_Frlg",
-      "line": 223,
+      "line": 228,
       "locationLabel": "Final Rival Battle"
      }
     ],
@@ -5188,17 +5522,19 @@
    },
    "levelCap": {
     "declaredAtEnd": null,
-    "scriptAtEnd": 96,
+    "scriptAtEnd": 98,
     "atEntry": 96,
-    "atExit": 96,
-    "raisedTo": [],
+    "atExit": 98,
+    "raisedTo": [
+     98
+    ],
     "declarationsChecked": 0,
     "capSourcesAgree": null
    },
    "locations": [
     {
      "index": 0,
-     "runOrder": 99,
+     "runOrder": 106,
      "label": "Pattern Bush",
      "maps": [
       "SixIsland_PatternBush_Frlg"
@@ -5232,7 +5568,35 @@
     },
     {
      "index": 1,
-     "runOrder": 100,
+     "runOrder": 107,
+     "label": "Green Path",
+     "maps": [],
+     "mapConstants": [],
+     "unknownMaps": [],
+     "note": "Malik, fought between Pattern Bush and Outcast Island",
+     "declaredLevelCap": null,
+     "scriptLevelCap": 96,
+     "capSourcesAgree": null,
+     "setsLevelCapTo": [],
+     "levelCapAfter": 96,
+     "encounterMaps": [],
+     "parts": [
+      {
+       "map": "SixIsland_GreenPath_Frlg",
+       "trainers": [
+        "TRAINER_COOLTRAINER_MALIK"
+       ],
+       "wild": [],
+       "encounters": [],
+       "scripts": [],
+       "note": null
+      }
+     ],
+     "oneEncounter": false
+    },
+    {
+     "index": 2,
+     "runOrder": 108,
      "label": "Outcast Island",
      "maps": [
       "SixIsland_OutcastIsland_Frlg"
@@ -5266,8 +5630,8 @@
      "oneEncounter": false
     },
     {
-     "index": 2,
-     "runOrder": 101,
+     "index": 3,
+     "runOrder": 109,
      "label": "Birth Island",
      "maps": [
       "BirthIsland_Exterior_Frlg",
@@ -5289,8 +5653,8 @@
      "oneEncounter": false
     },
     {
-     "index": 3,
-     "runOrder": 102,
+     "index": 4,
+     "runOrder": 110,
      "label": "Final Rival Battle",
      "maps": [],
      "mapConstants": [],
@@ -5299,8 +5663,14 @@
      "declaredLevelCap": null,
      "scriptLevelCap": 96,
      "capSourcesAgree": null,
-     "setsLevelCapTo": [],
-     "levelCapAfter": 96,
+     "setsLevelCapTo": [
+      {
+       "map": "Route22_Frlg",
+       "value": 98,
+       "line": 200
+      }
+     ],
+     "levelCapAfter": 98,
      "encounterMaps": [],
      "parts": [
       {
@@ -5312,15 +5682,17 @@
        ],
        "wild": [],
        "encounters": [],
-       "scripts": [],
+       "scripts": [
+        "Route22_EventScript_LateRival"
+       ],
        "note": null
       }
      ],
      "oneEncounter": false
     },
     {
-     "index": 4,
-     "runOrder": 103,
+     "index": 5,
+     "runOrder": 111,
      "label": "Route 23",
      "maps": [
       "Route23_Frlg"
@@ -5331,10 +5703,10 @@
      "unknownMaps": [],
      "note": null,
      "declaredLevelCap": null,
-     "scriptLevelCap": 96,
+     "scriptLevelCap": 98,
      "capSourcesAgree": null,
      "setsLevelCapTo": [],
-     "levelCapAfter": 96,
+     "levelCapAfter": 98,
      "encounterMaps": [
       {
        "mapFolder": "Route23_Frlg",
@@ -5355,8 +5727,8 @@
      "oneEncounter": false
     },
     {
-     "index": 5,
-     "runOrder": 104,
+     "index": 6,
+     "runOrder": 112,
      "label": "Victory Road",
      "maps": [
       "VictoryRoad_1F_Frlg",
@@ -5371,10 +5743,10 @@
      "unknownMaps": [],
      "note": null,
      "declaredLevelCap": null,
-     "scriptLevelCap": 96,
+     "scriptLevelCap": 98,
      "capSourcesAgree": null,
      "setsLevelCapTo": [],
-     "levelCapAfter": 96,
+     "levelCapAfter": 98,
      "encounterMaps": [
       {
        "mapFolder": "VictoryRoad_1F_Frlg",
@@ -5419,61 +5791,61 @@
    ]
   },
   {
-   "index": 9,
+   "index": 10,
    "id": "elitefour",
    "label": "Elite Four",
    "endsOn": {
     "locationLabel": "Champion",
-    "locationRunOrder": 110,
+    "locationRunOrder": 118,
     "declaredLeader": null,
     "declaredLeaderFoundOnMap": null,
     "notableTrainersInSplit": [
      {
       "trainer": "TRAINER_ELITE_FOUR_LORELEI",
       "mapFolder": "PokemonLeague_LoreleisRoom_Frlg",
-      "line": 79,
+      "line": 83,
       "locationLabel": "Lorelei"
      },
      {
       "trainer": "TRAINER_ELITE_FOUR_LORELEI_2",
       "mapFolder": "PokemonLeague_LoreleisRoom_Frlg",
-      "line": 89,
+      "line": 93,
       "locationLabel": "Lorelei"
      },
      {
       "trainer": "TRAINER_ELITE_FOUR_BRUNO",
       "mapFolder": "PokemonLeague_BrunosRoom_Frlg",
-      "line": 81,
+      "line": 85,
       "locationLabel": "Bruno"
      },
      {
       "trainer": "TRAINER_ELITE_FOUR_BRUNO_2",
       "mapFolder": "PokemonLeague_BrunosRoom_Frlg",
-      "line": 91,
+      "line": 95,
       "locationLabel": "Bruno"
      },
      {
       "trainer": "TRAINER_ELITE_FOUR_AGATHA",
       "mapFolder": "PokemonLeague_AgathasRoom_Frlg",
-      "line": 82,
+      "line": 86,
       "locationLabel": "Agatha"
      },
      {
       "trainer": "TRAINER_ELITE_FOUR_AGATHA_2",
       "mapFolder": "PokemonLeague_AgathasRoom_Frlg",
-      "line": 92,
+      "line": 96,
       "locationLabel": "Agatha"
      },
      {
       "trainer": "TRAINER_ELITE_FOUR_LANCE",
       "mapFolder": "PokemonLeague_LancesRoom_Frlg",
-      "line": 135,
+      "line": 139,
       "locationLabel": "Lance"
      },
      {
       "trainer": "TRAINER_ELITE_FOUR_LANCE_2",
       "mapFolder": "PokemonLeague_LancesRoom_Frlg",
-      "line": 145,
+      "line": 149,
       "locationLabel": "Lance"
      },
      {
@@ -5489,7 +5861,7 @@
       "flag": "FLAG_DEFEATED_CHAMP",
       "mapFolder": "PokemonLeague_ChampionsRoom_Frlg",
       "file": "data/maps/PokemonLeague_ChampionsRoom_Frlg/scripts.inc",
-      "line": 45,
+      "line": 49,
       "script": "PokemonLeague_ChampionsRoom_EventScript_EnterRoom"
      }
     ],
@@ -5498,7 +5870,7 @@
    "levelCap": {
     "declaredAtEnd": null,
     "scriptAtEnd": 100,
-    "atEntry": 96,
+    "atEntry": 98,
     "atExit": 100,
     "raisedTo": [
      100
@@ -5509,7 +5881,7 @@
    "locations": [
     {
      "index": 0,
-     "runOrder": 105,
+     "runOrder": 113,
      "label": "Indigo Plateau",
      "maps": [
       "IndigoPlateau_Exterior_Frlg",
@@ -5524,13 +5896,13 @@
      "unknownMaps": [],
      "note": "Clearing Victory Road fires Route23_EventScript_VictoryRoadCleared, the setvar that raises the cap to 100. It is taken here rather than left with Route 23 so the final cap belongs to the Indigo League and the Elite Four.",
      "declaredLevelCap": null,
-     "scriptLevelCap": 96,
+     "scriptLevelCap": 98,
      "capSourcesAgree": null,
      "setsLevelCapTo": [
       {
        "map": "Route23_Frlg",
        "value": 100,
-       "line": 21
+       "line": 37
       }
      ],
      "levelCapAfter": 100,
@@ -5551,7 +5923,7 @@
     },
     {
      "index": 1,
-     "runOrder": 106,
+     "runOrder": 114,
      "label": "Lorelei",
      "maps": [
       "PokemonLeague_LoreleisRoom_Frlg"
@@ -5572,7 +5944,7 @@
     },
     {
      "index": 2,
-     "runOrder": 107,
+     "runOrder": 115,
      "label": "Bruno",
      "maps": [
       "PokemonLeague_BrunosRoom_Frlg"
@@ -5593,7 +5965,7 @@
     },
     {
      "index": 3,
-     "runOrder": 108,
+     "runOrder": 116,
      "label": "Agatha",
      "maps": [
       "PokemonLeague_AgathasRoom_Frlg"
@@ -5614,7 +5986,7 @@
     },
     {
      "index": 4,
-     "runOrder": 109,
+     "runOrder": 117,
      "label": "Lance",
      "maps": [
       "PokemonLeague_LancesRoom_Frlg"
@@ -5635,7 +6007,7 @@
     },
     {
      "index": 5,
-     "runOrder": 110,
+     "runOrder": 118,
      "label": "Champion",
      "maps": [
       "PokemonLeague_ChampionsRoom_Frlg"
@@ -5658,32 +6030,42 @@
   }
  ],
  "trainerClaims": {
-  "TRAINER_RIVAL_ROUTE22_EARLY_SQUIRTLE": {
-   "splitId": "falkner",
+  "TRAINER_LASS_IVY": {
+   "splitId": "brock",
    "splitIndex": 0,
-   "locationIndex": 7,
+   "locationIndex": 11,
+   "locationLabel": "Route 2 (Pewter side)",
+   "locationRunOrder": 11,
+   "map": "Route2_Frlg",
+   "source": "part",
+   "note": null
+  },
+  "TRAINER_RIVAL_ROUTE22_EARLY_SQUIRTLE": {
+   "splitId": "bugsy",
+   "splitIndex": 1,
+   "locationIndex": 1,
    "locationLabel": "Route 11",
-   "locationRunOrder": 7,
+   "locationRunOrder": 17,
    "map": "Route11_Frlg",
    "source": "part",
    "note": "Route 11 fights the ROUTE22_EARLY rival ids; Route 22's own early-rival script has no trigger left"
   },
   "TRAINER_RIVAL_ROUTE22_EARLY_BULBASAUR": {
-   "splitId": "falkner",
-   "splitIndex": 0,
-   "locationIndex": 7,
+   "splitId": "bugsy",
+   "splitIndex": 1,
+   "locationIndex": 1,
    "locationLabel": "Route 11",
-   "locationRunOrder": 7,
+   "locationRunOrder": 17,
    "map": "Route11_Frlg",
    "source": "part",
    "note": "Route 11 fights the ROUTE22_EARLY rival ids; Route 22's own early-rival script has no trigger left"
   },
   "TRAINER_RIVAL_ROUTE22_EARLY_CHARMANDER": {
-   "splitId": "falkner",
-   "splitIndex": 0,
-   "locationIndex": 7,
+   "splitId": "bugsy",
+   "splitIndex": 1,
+   "locationIndex": 1,
    "locationLabel": "Route 11",
-   "locationRunOrder": 7,
+   "locationRunOrder": 17,
    "map": "Route11_Frlg",
    "source": "part",
    "note": "Route 11 fights the ROUTE22_EARLY rival ids; Route 22's own early-rival script has no trigger left"
@@ -5693,7 +6075,7 @@
    "splitIndex": 3,
    "locationIndex": 0,
    "locationLabel": "Rival Fight in Cerulean",
-   "locationRunOrder": 33,
+   "locationRunOrder": 39,
    "map": "CeruleanCity_Frlg",
    "source": "part",
    "note": null
@@ -5703,7 +6085,7 @@
    "splitIndex": 3,
    "locationIndex": 0,
    "locationLabel": "Rival Fight in Cerulean",
-   "locationRunOrder": 33,
+   "locationRunOrder": 39,
    "map": "CeruleanCity_Frlg",
    "source": "part",
    "note": null
@@ -5713,7 +6095,7 @@
    "splitIndex": 3,
    "locationIndex": 0,
    "locationLabel": "Rival Fight in Cerulean",
-   "locationRunOrder": 33,
+   "locationRunOrder": 39,
    "map": "CeruleanCity_Frlg",
    "source": "part",
    "note": null
@@ -5723,7 +6105,7 @@
    "splitIndex": 3,
    "locationIndex": 3,
    "locationLabel": "Rocket Battle in Cerulean",
-   "locationRunOrder": 36,
+   "locationRunOrder": 42,
    "map": "CeruleanCity_Frlg",
    "source": "part",
    "note": null
@@ -5733,7 +6115,7 @@
    "splitIndex": 5,
    "locationIndex": 4,
    "locationLabel": "Route 16",
-   "locationRunOrder": 58,
+   "locationRunOrder": 64,
    "map": "Route16_Frlg",
    "source": "part",
    "note": null
@@ -5743,7 +6125,7 @@
    "splitIndex": 5,
    "locationIndex": 4,
    "locationLabel": "Route 16",
-   "locationRunOrder": 58,
+   "locationRunOrder": 64,
    "map": "Route16_Frlg",
    "source": "part",
    "note": null
@@ -5753,7 +6135,7 @@
    "splitIndex": 5,
    "locationIndex": 4,
    "locationLabel": "Route 16",
-   "locationRunOrder": 58,
+   "locationRunOrder": 64,
    "map": "Route16_Frlg",
    "source": "part",
    "note": null
@@ -5763,7 +6145,7 @@
    "splitIndex": 5,
    "locationIndex": 4,
    "locationLabel": "Route 16",
-   "locationRunOrder": 58,
+   "locationRunOrder": 64,
    "map": "Route16_Frlg",
    "source": "part",
    "note": null
@@ -5773,7 +6155,7 @@
    "splitIndex": 5,
    "locationIndex": 4,
    "locationLabel": "Route 16",
-   "locationRunOrder": 58,
+   "locationRunOrder": 64,
    "map": "Route16_Frlg",
    "source": "part",
    "note": null
@@ -5783,7 +6165,7 @@
    "splitIndex": 5,
    "locationIndex": 4,
    "locationLabel": "Route 16",
-   "locationRunOrder": 58,
+   "locationRunOrder": 64,
    "map": "Route16_Frlg",
    "source": "part",
    "note": null
@@ -5793,7 +6175,7 @@
    "splitIndex": 5,
    "locationIndex": 4,
    "locationLabel": "Route 16",
-   "locationRunOrder": 58,
+   "locationRunOrder": 64,
    "map": "Route16_Frlg",
    "source": "part",
    "note": null
@@ -5801,9 +6183,9 @@
   "TRAINER_BLACK_BELT_HUGH": {
    "splitId": "janine",
    "splitIndex": 5,
-   "locationIndex": 11,
+   "locationIndex": 10,
    "locationLabel": "Kindle Road",
-   "locationRunOrder": 65,
+   "locationRunOrder": 70,
    "map": "OneIsland_KindleRoad_Frlg",
    "source": "part",
    "note": null
@@ -5811,9 +6193,9 @@
   "TRAINER_BLACK_BELT_SHEA": {
    "splitId": "janine",
    "splitIndex": 5,
-   "locationIndex": 11,
+   "locationIndex": 10,
    "locationLabel": "Kindle Road",
-   "locationRunOrder": 65,
+   "locationRunOrder": 70,
    "map": "OneIsland_KindleRoad_Frlg",
    "source": "part",
    "note": null
@@ -5821,9 +6203,9 @@
   "TRAINER_CAMPER_BRYCE": {
    "splitId": "janine",
    "splitIndex": 5,
-   "locationIndex": 11,
+   "locationIndex": 10,
    "locationLabel": "Kindle Road",
-   "locationRunOrder": 65,
+   "locationRunOrder": 70,
    "map": "OneIsland_KindleRoad_Frlg",
    "source": "part",
    "note": null
@@ -5831,9 +6213,9 @@
   "TRAINER_CAMPER_GARRETT": {
    "splitId": "janine",
    "splitIndex": 5,
-   "locationIndex": 11,
+   "locationIndex": 10,
    "locationLabel": "Kindle Road",
-   "locationRunOrder": 65,
+   "locationRunOrder": 70,
    "map": "OneIsland_KindleRoad_Frlg",
    "source": "part",
    "note": null
@@ -5841,9 +6223,9 @@
   "TRAINER_CRUSH_GIRL_SHARON": {
    "splitId": "janine",
    "splitIndex": 5,
-   "locationIndex": 11,
+   "locationIndex": 10,
    "locationLabel": "Kindle Road",
-   "locationRunOrder": 65,
+   "locationRunOrder": 70,
    "map": "OneIsland_KindleRoad_Frlg",
    "source": "part",
    "note": null
@@ -5851,9 +6233,9 @@
   "TRAINER_CRUSH_GIRL_TANYA": {
    "splitId": "janine",
    "splitIndex": 5,
-   "locationIndex": 11,
+   "locationIndex": 10,
    "locationLabel": "Kindle Road",
-   "locationRunOrder": 65,
+   "locationRunOrder": 70,
    "map": "OneIsland_KindleRoad_Frlg",
    "source": "part",
    "note": null
@@ -5861,9 +6243,9 @@
   "TRAINER_CRUSH_KIN_MIK_KIA": {
    "splitId": "janine",
    "splitIndex": 5,
-   "locationIndex": 11,
+   "locationIndex": 10,
    "locationLabel": "Kindle Road",
-   "locationRunOrder": 65,
+   "locationRunOrder": 70,
    "map": "OneIsland_KindleRoad_Frlg",
    "source": "part",
    "note": null
@@ -5871,9 +6253,9 @@
   "TRAINER_FISHERMAN_TOMMY": {
    "splitId": "janine",
    "splitIndex": 5,
-   "locationIndex": 11,
+   "locationIndex": 10,
    "locationLabel": "Kindle Road",
-   "locationRunOrder": 65,
+   "locationRunOrder": 70,
    "map": "OneIsland_KindleRoad_Frlg",
    "source": "part",
    "note": null
@@ -5881,9 +6263,9 @@
   "TRAINER_PICNICKER_CLAIRE": {
    "splitId": "janine",
    "splitIndex": 5,
-   "locationIndex": 11,
+   "locationIndex": 10,
    "locationLabel": "Kindle Road",
-   "locationRunOrder": 65,
+   "locationRunOrder": 70,
    "map": "OneIsland_KindleRoad_Frlg",
    "source": "part",
    "note": null
@@ -5891,9 +6273,9 @@
   "TRAINER_SWIMMER_FEMALE_ABIGAIL": {
    "splitId": "janine",
    "splitIndex": 5,
-   "locationIndex": 11,
+   "locationIndex": 10,
    "locationLabel": "Kindle Road",
-   "locationRunOrder": 65,
+   "locationRunOrder": 70,
    "map": "OneIsland_KindleRoad_Frlg",
    "source": "part",
    "note": null
@@ -5901,9 +6283,9 @@
   "TRAINER_SWIMMER_FEMALE_MARIA": {
    "splitId": "janine",
    "splitIndex": 5,
-   "locationIndex": 11,
+   "locationIndex": 10,
    "locationLabel": "Kindle Road",
-   "locationRunOrder": 65,
+   "locationRunOrder": 70,
    "map": "OneIsland_KindleRoad_Frlg",
    "source": "part",
    "note": null
@@ -5911,9 +6293,9 @@
   "TRAINER_SWIMMER_MALE_FINN": {
    "splitId": "janine",
    "splitIndex": 5,
-   "locationIndex": 11,
+   "locationIndex": 10,
    "locationLabel": "Kindle Road",
-   "locationRunOrder": 65,
+   "locationRunOrder": 70,
    "map": "OneIsland_KindleRoad_Frlg",
    "source": "part",
    "note": null
@@ -5923,7 +6305,7 @@
    "splitIndex": 6,
    "locationIndex": 3,
    "locationLabel": "Route 12",
-   "locationRunOrder": 71,
+   "locationRunOrder": 77,
    "map": "Route12_Frlg",
    "source": "part",
    "note": null
@@ -5933,7 +6315,7 @@
    "splitIndex": 6,
    "locationIndex": 3,
    "locationLabel": "Route 12",
-   "locationRunOrder": 71,
+   "locationRunOrder": 77,
    "map": "Route12_Frlg",
    "source": "part",
    "note": null
@@ -5943,7 +6325,7 @@
    "splitIndex": 6,
    "locationIndex": 3,
    "locationLabel": "Route 12",
-   "locationRunOrder": 71,
+   "locationRunOrder": 77,
    "map": "Route12_Frlg",
    "source": "part",
    "note": null
@@ -5953,7 +6335,7 @@
    "splitIndex": 6,
    "locationIndex": 3,
    "locationLabel": "Route 12",
-   "locationRunOrder": 71,
+   "locationRunOrder": 77,
    "map": "Route12_Frlg",
    "source": "part",
    "note": null
@@ -5963,7 +6345,7 @@
    "splitIndex": 6,
    "locationIndex": 3,
    "locationLabel": "Route 12",
-   "locationRunOrder": 71,
+   "locationRunOrder": 77,
    "map": "Route12_Frlg",
    "source": "part",
    "note": null
@@ -5973,7 +6355,7 @@
    "splitIndex": 6,
    "locationIndex": 3,
    "locationLabel": "Route 12",
-   "locationRunOrder": 71,
+   "locationRunOrder": 77,
    "map": "Route12_Frlg",
    "source": "part",
    "note": null
@@ -5983,7 +6365,7 @@
    "splitIndex": 6,
    "locationIndex": 3,
    "locationLabel": "Route 12",
-   "locationRunOrder": 71,
+   "locationRunOrder": 77,
    "map": "Route12_Frlg",
    "source": "part",
    "note": null
@@ -5991,9 +6373,9 @@
   "TRAINER_BEAUTY_BILLIE": {
    "splitId": "blaine",
    "splitIndex": 6,
-   "locationIndex": 9,
+   "locationIndex": 8,
    "locationLabel": "Route 21",
-   "locationRunOrder": 77,
+   "locationRunOrder": 82,
    "map": "Route21_North_Frlg",
    "source": "part",
    "note": null
@@ -6001,9 +6383,9 @@
   "TRAINER_BEAUTY_CHARLI": {
    "splitId": "blaine",
    "splitIndex": 6,
-   "locationIndex": 9,
+   "locationIndex": 8,
    "locationLabel": "Route 21",
-   "locationRunOrder": 77,
+   "locationRunOrder": 82,
    "map": "Route21_North_Frlg",
    "source": "part",
    "note": null
@@ -6011,9 +6393,9 @@
   "TRAINER_SIS_AND_BRO_LIL_IAN": {
    "splitId": "blaine",
    "splitIndex": 6,
-   "locationIndex": 9,
+   "locationIndex": 8,
    "locationLabel": "Route 21",
-   "locationRunOrder": 77,
+   "locationRunOrder": 82,
    "map": "Route21_North_Frlg",
    "source": "part",
    "note": null
@@ -6021,9 +6403,9 @@
   "TRAINER_SWIMMER_MALE_SPENCER": {
    "splitId": "blaine",
    "splitIndex": 6,
-   "locationIndex": 9,
+   "locationIndex": 8,
    "locationLabel": "Route 21",
-   "locationRunOrder": 77,
+   "locationRunOrder": 82,
    "map": "Route21_North_Frlg",
    "source": "part",
    "note": null
@@ -6031,9 +6413,9 @@
   "TRAINER_FISHERMAN_CLAUDE": {
    "splitId": "blaine",
    "splitIndex": 6,
-   "locationIndex": 9,
+   "locationIndex": 8,
    "locationLabel": "Route 21",
-   "locationRunOrder": 77,
+   "locationRunOrder": 82,
    "map": "Route21_South_Frlg",
    "source": "part",
    "note": null
@@ -6041,9 +6423,9 @@
   "TRAINER_FISHERMAN_NOLAN": {
    "splitId": "blaine",
    "splitIndex": 6,
-   "locationIndex": 9,
+   "locationIndex": 8,
    "locationLabel": "Route 21",
-   "locationRunOrder": 77,
+   "locationRunOrder": 82,
    "map": "Route21_South_Frlg",
    "source": "part",
    "note": null
@@ -6051,9 +6433,9 @@
   "TRAINER_SWIMMER_MALE_JACK": {
    "splitId": "blaine",
    "splitIndex": 6,
-   "locationIndex": 9,
+   "locationIndex": 8,
    "locationLabel": "Route 21",
-   "locationRunOrder": 77,
+   "locationRunOrder": 82,
    "map": "Route21_South_Frlg",
    "source": "part",
    "note": null
@@ -6061,9 +6443,9 @@
   "TRAINER_SWIMMER_MALE_JEROME": {
    "splitId": "blaine",
    "splitIndex": 6,
-   "locationIndex": 9,
+   "locationIndex": 8,
    "locationLabel": "Route 21",
-   "locationRunOrder": 77,
+   "locationRunOrder": 82,
    "map": "Route21_South_Frlg",
    "source": "part",
    "note": null
@@ -6071,103 +6453,578 @@
   "TRAINER_SWIMMER_MALE_ROLAND": {
    "splitId": "blaine",
    "splitIndex": 6,
-   "locationIndex": 9,
+   "locationIndex": 8,
    "locationLabel": "Route 21",
-   "locationRunOrder": 77,
+   "locationRunOrder": 82,
    "map": "Route21_South_Frlg",
    "source": "part",
    "note": null
   },
   "TRAINER_CRUSH_GIRL_JOCELYN": {
-   "splitId": "cynthia",
+   "splitId": "giovanni",
    "splitIndex": 7,
    "locationIndex": 0,
    "locationLabel": "Mt. Ember (Exterior)",
-   "locationRunOrder": 79,
+   "locationRunOrder": 85,
    "map": "MtEmber_Exterior_Frlg",
    "source": "part",
    "note": null
   },
   "TRAINER_MT_EMBER_ROCKET_GRUNT_1": {
-   "splitId": "cynthia",
+   "splitId": "giovanni",
    "splitIndex": 7,
    "locationIndex": 0,
    "locationLabel": "Mt. Ember (Exterior)",
-   "locationRunOrder": 79,
+   "locationRunOrder": 85,
    "map": "MtEmber_Exterior_Frlg",
    "source": "part",
    "note": null
   },
   "TRAINER_MT_EMBER_ROCKET_GRUNT_2": {
-   "splitId": "cynthia",
+   "splitId": "giovanni",
    "splitIndex": 7,
    "locationIndex": 0,
    "locationLabel": "Mt. Ember (Exterior)",
-   "locationRunOrder": 79,
+   "locationRunOrder": 85,
    "map": "MtEmber_Exterior_Frlg",
    "source": "part",
    "note": null
   },
   "TRAINER_PKMN_RANGER_BETH": {
-   "splitId": "cynthia",
+   "splitId": "giovanni",
    "splitIndex": 7,
    "locationIndex": 0,
    "locationLabel": "Mt. Ember (Exterior)",
-   "locationRunOrder": 79,
+   "locationRunOrder": 85,
    "map": "MtEmber_Exterior_Frlg",
    "source": "part",
    "note": null
   },
   "TRAINER_PKMN_RANGER_LOGAN": {
-   "splitId": "cynthia",
+   "splitId": "giovanni",
    "splitIndex": 7,
    "locationIndex": 0,
    "locationLabel": "Mt. Ember (Exterior)",
-   "locationRunOrder": 79,
+   "locationRunOrder": 85,
    "map": "MtEmber_Exterior_Frlg",
+   "source": "part",
+   "note": null
+  },
+  "TRAINER_COOLTRAINER_MALIK": {
+   "splitId": "victoryroad",
+   "splitIndex": 9,
+   "locationIndex": 1,
+   "locationLabel": "Green Path",
+   "locationRunOrder": 107,
+   "map": "SixIsland_GreenPath_Frlg",
    "source": "part",
    "note": null
   },
   "TRAINER_RIVAL_ROUTE22_LATE_SQUIRTLE": {
    "splitId": "victoryroad",
-   "splitIndex": 8,
-   "locationIndex": 3,
+   "splitIndex": 9,
+   "locationIndex": 4,
    "locationLabel": "Final Rival Battle",
-   "locationRunOrder": 102,
+   "locationRunOrder": 110,
    "map": "Route22_Frlg",
    "source": "part",
    "note": null
   },
   "TRAINER_RIVAL_ROUTE22_LATE_BULBASAUR": {
    "splitId": "victoryroad",
-   "splitIndex": 8,
-   "locationIndex": 3,
+   "splitIndex": 9,
+   "locationIndex": 4,
    "locationLabel": "Final Rival Battle",
-   "locationRunOrder": 102,
+   "locationRunOrder": 110,
    "map": "Route22_Frlg",
    "source": "part",
    "note": null
   },
   "TRAINER_RIVAL_ROUTE22_LATE_CHARMANDER": {
    "splitId": "victoryroad",
-   "splitIndex": 8,
-   "locationIndex": 3,
+   "splitIndex": 9,
+   "locationIndex": 4,
    "locationLabel": "Final Rival Battle",
-   "locationRunOrder": 102,
+   "locationRunOrder": 110,
    "map": "Route22_Frlg",
    "source": "part",
    "note": null
-  },
-  "TRAINER_COOLTRAINER_MALIK": {
-   "splitId": "victoryroad",
-   "splitIndex": 8,
-   "locationIndex": null,
-   "locationLabel": null,
-   "locationRunOrder": null,
-   "map": null,
-   "source": "override",
-   "note": "Baby-team joke fight. The doc calls this Water Path; the repo actually places her on Six Island Green Path"
   }
+ },
+ "trainerSeq": {
+  "TRAINER_RIVAL_OAKS_LAB_SQUIRTLE": 0,
+  "TRAINER_RIVAL_OAKS_LAB_BULBASAUR": 1,
+  "TRAINER_RIVAL_OAKS_LAB_CHARMANDER": 2,
+  "TRAINER_YOUNGSTER_AMARI": 3,
+  "TRAINER_YOUNGSTER_JON": 4,
+  "TRAINER_LASS_ELISE": 5,
+  "TRAINER_AROMA_LADY_TULIP": 6,
+  "TRAINER_BUG_CATCHER_DOUG": 7,
+  "TRAINER_CAMPER_CHARLIE": 8,
+  "TRAINER_PICNICKER_ANTOINETTE": 9,
+  "TRAINER_CRUSH_GIRL_MIA": 10,
+  "TRAINER_BUG_CATCHER_SAMMY": 11,
+  "TRAINER_LASS_IVY": 12,
+  "TRAINER_FISHERMAN_WADE": 13,
+  "TRAINER_HIKER_MARCEL": 14,
+  "TRAINER_YOUNGSTER_XAVIER": 15,
+  "TRAINER_PEWTER_QUARRY_ROCKET_GRUNT": 16,
+  "TRAINER_BLACK_BELT_ATSUSHI": 17,
+  "TRAINER_BLACK_BELT_TAKASHI": 18,
+  "TRAINER_CAMPER_LIAM": 19,
+  "TRAINER_LEADER_BROCK": 20,
+  "TRAINER_GAMER_DARIAN": 1000,
+  "TRAINER_YOUNGSTER_EDDIE": 1001,
+  "TRAINER_YOUNGSTER_DAVE": 1002,
+  "TRAINER_YOUNGSTER_YASU": 1003,
+  "TRAINER_ENGINEER_BRAXTON": 1004,
+  "TRAINER_YOUNGSTER_DILLON": 1005,
+  "TRAINER_GAMER_DIRK": 1006,
+  "TRAINER_GAMER_JASPER": 1007,
+  "TRAINER_RIVAL_ROUTE22_EARLY_SQUIRTLE": 1008,
+  "TRAINER_RIVAL_ROUTE22_EARLY_BULBASAUR": 1009,
+  "TRAINER_RIVAL_ROUTE22_EARLY_CHARMANDER": 1010,
+  "TRAINER_CAMPER_JEFF": 1011,
+  "TRAINER_PICNICKER_NANCY": 1012,
+  "TRAINER_CAMPER_RICKY": 1013,
+  "TRAINER_BUG_CATCHER_ELIJAH": 1014,
+  "TRAINER_BUG_CATCHER_KEIGO": 1015,
+  "TRAINER_PICNICKER_ISABELLE": 1016,
+  "TRAINER_PETREL_0": 1017,
+  "TRAINER_SWIMMER_FEMALE_AMARA": 1018,
+  "TRAINER_BIKER_GOON": 1019,
+  "TRAINER_BIKER_GOON_2": 1020,
+  "TRAINER_BIKER_GOON_3": 1021,
+  "TRAINER_CUE_BALL_PAXTON": 1022,
+  "TRAINER_AROMA_LADY_NIKKI": 1023,
+  "TRAINER_TWINS_JOY_MEG": 1024,
+  "TRAINER_TUBER_AMIRA": 1025,
+  "TRAINER_TUBER_ALEXIS": 1026,
+  "TRAINER_AROMA_LADY_VIOLET": 1027,
+  "TRAINER_SWIMMER_FEMALE_TISHA": 1028,
+  "TRAINER_TAMER_JASON": 1029,
+  "TRAINER_COOLTRAINER_WARREN": 1030,
+  "TRAINER_COOLTRAINER_YUJI": 1031,
+  "TRAINER_COOLTRAINER_SAMUEL": 1032,
+  "TRAINER_LEADER_BUGSY": 1033,
+  "TRAINER_BUG_CATCHER_COLTON": 2000,
+  "TRAINER_LASS_JANICE": 2001,
+  "TRAINER_YOUNGSTER_CALVIN": 2002,
+  "TRAINER_YOUNGSTER_BEN": 2003,
+  "TRAINER_BUG_CATCHER_JAMES": 2004,
+  "TRAINER_LASS_SALLY": 2005,
+  "TRAINER_BUG_CATCHER_GREG": 2006,
+  "TRAINER_LASS_ROBIN": 2007,
+  "TRAINER_LASS_IRIS": 2008,
+  "TRAINER_BUG_CATCHER_KENT": 2009,
+  "TRAINER_LASS_MIRIAM": 2010,
+  "TRAINER_YOUNGSTER_JOSH": 2011,
+  "TRAINER_SUPER_NERD_JOVAN": 2012,
+  "TRAINER_BUG_CATCHER_ROBBY": 2013,
+  "TRAINER_HIKER_MARCOS": 2014,
+  "TRAINER_MT_MOON_ROCKET_GRUNT_1": 2015,
+  "TRAINER_MT_MOON_ROCKET_GRUNT_2": 2016,
+  "TRAINER_MT_MOON_ROCKET_GRUNT_3": 2017,
+  "TRAINER_MT_MOON_ROCKET_GRUNT_4": 2018,
+  "TRAINER_SUPER_NERD_MIGUEL": 2019,
+  "TRAINER_TEAM_ROCKET_PROTON_MTMOON": 2020,
+  "TRAINER_LASS_CRISSY": 2021,
+  "TRAINER_SWIMMER_MALE_LUIS": 2022,
+  "TRAINER_PICNICKER_DIANA": 2023,
+  "TRAINER_LEADER_MISTY": 2024,
+  "TRAINER_RIVAL_CERULEAN_BULBASAUR": 3000,
+  "TRAINER_RIVAL_CERULEAN_CHARMANDER": 3001,
+  "TRAINER_RIVAL_CERULEAN_SQUIRTLE": 3002,
+  "TRAINER_BUG_CATCHER_CALE": 3003,
+  "TRAINER_LASS_ALI": 3004,
+  "TRAINER_YOUNGSTER_TIMMY": 3005,
+  "TRAINER_LASS_RELI": 3006,
+  "TRAINER_CAMPER_ETHAN": 3007,
+  "TRAINER_ROUTE24_ROCKET_GRUNT_1": 3008,
+  "TRAINER_CAMPER_SHANE": 3009,
+  "TRAINER_YOUNGSTER_JOEY": 3010,
+  "TRAINER_HIKER_WAYNE": 3011,
+  "TRAINER_HIKER_FRANKLIN": 3012,
+  "TRAINER_PSYCHIC_KELSEY": 3013,
+  "TRAINER_YOUNGSTER_DAN": 3014,
+  "TRAINER_CAMPER_FLINT": 3015,
+  "TRAINER_HIKER_NOB": 3016,
+  "TRAINER_YOUNGSTER_CHAD": 3017,
+  "TRAINER_LASS_HALEY": 3018,
+  "TRAINER_CERULEAN_CITY_ROCKET_GRUNT_1": 3019,
+  "TRAINER_TEAM_ROCKET_SS_ANNE_1": 3020,
+  "TRAINER_TEAM_ROCKET_SS_ANNE_2": 3021,
+  "TRAINER_TEAM_ROCKET_SS_ANNE_3": 3022,
+  "TRAINER_TEAM_ROCKET_SS_ANNE_4": 3023,
+  "TRAINER_TEAM_ROCKET_SS_ANNE_5": 3024,
+  "TRAINER_TEAM_ROCKET_SS_ANNE_6": 3025,
+  "TRAINER_TEAM_ROCKET_SS_ANNE_7": 3026,
+  "TRAINER_TEAM_ROCKET_SS_ANNE_9": 3027,
+  "TRAINER_TEAM_ROCKET_SS_ANNE_8": 3028,
+  "TRAINER_TEAM_ROCKET_PETREL_SS_ANNE": 3029,
+  "TRAINER_TEAM_ROCKET_ARCHER_SS_ANNE": 3030,
+  "TRAINER_LASS_DAWN": 3031,
+  "TRAINER_GENTLEMAN_LAMAR": 3032,
+  "TRAINER_FISHERMAN_DALE": 3033,
+  "TRAINER_GENTLEMAN_BROOKS": 3034,
+  "TRAINER_YOUNGSTER_TYLER": 3035,
+  "TRAINER_LASS_ANN": 3036,
+  "TRAINER_SAILOR_DYLAN": 3037,
+  "TRAINER_SAILOR_HUEY": 3038,
+  "TRAINER_SAILOR_EDMOND": 3039,
+  "TRAINER_SAILOR_TREVOR": 3040,
+  "TRAINER_SAILOR_PHILLIP": 3041,
+  "TRAINER_FISHERMAN_BARNY": 3042,
+  "TRAINER_SAILOR_DUNCAN": 3043,
+  "TRAINER_SAILOR_LEONARD": 3044,
+  "TRAINER_GENTLEMAN_ARTHUR": 3045,
+  "TRAINER_ENGINEER_BAILY": 3046,
+  "TRAINER_GENTLEMAN_TUCKER": 3047,
+  "TRAINER_SAILOR_DWAYNE": 3048,
+  "TRAINER_LASS_DEE": 3049,
+  "TRAINER_LEADER_JASMINE": 3050,
+  "TRAINER_BUG_CATCHER_BRENT": 4000,
+  "TRAINER_CAMPER_CHRIS": 4001,
+  "TRAINER_HIKER_JEREMY": 4002,
+  "TRAINER_CAMPER_DREW": 4003,
+  "TRAINER_PICNICKER_ALICIA": 4004,
+  "TRAINER_HIKER_BRICE": 4005,
+  "TRAINER_BUG_CATCHER_CONNER": 4006,
+  "TRAINER_HIKER_ALAN": 4007,
+  "TRAINER_PICNICKER_CAITLIN": 4008,
+  "TRAINER_ROCKET_GRUNT_PP1": 4009,
+  "TRAINER_ROCKET_GRUNT_PP2": 4010,
+  "TRAINER_ROCKET_GRUNT_PP3": 4011,
+  "TRAINER_TEAM_ROCKET_ARIANA_POWERPLANT": 4012,
+  "TRAINER_POKEMANIAC_MARK": 4013,
+  "TRAINER_CAMPER_HEIDI": 4014,
+  "TRAINER_POKEMANIAC_ASHTON": 4015,
+  "TRAINER_POKEMANIAC_WINSTON": 4016,
+  "TRAINER_PICNICKER_MARTHA": 4017,
+  "TRAINER_POKEMANIAC_STEVE": 4018,
+  "TRAINER_HIKER_ERIC": 4019,
+  "TRAINER_HIKER_ALLEN": 4020,
+  "TRAINER_HIKER_LENNY": 4021,
+  "TRAINER_HIKER_OLIVER": 4022,
+  "TRAINER_HIKER_LUCAS": 4023,
+  "TRAINER_PSYCHIC_SOFIA": 4024,
+  "TRAINER_HIKER_DUDLEY": 4025,
+  "TRAINER_POKEMANIAC_COOPER": 4026,
+  "TRAINER_PICNICKER_LEAH": 4027,
+  "TRAINER_PICNICKER_DANA": 4028,
+  "TRAINER_POKEMANIAC_HERMAN": 4029,
+  "TRAINER_PICNICKER_CAROL": 4030,
+  "TRAINER_GAMER_RICH": 4031,
+  "TRAINER_SUPER_NERD_AIDAN": 4032,
+  "TRAINER_TWINS_ELI_ANNE": 4033,
+  "TRAINER_LASS_MEGAN": 4034,
+  "TRAINER_LASS_PAIGE": 4035,
+  "TRAINER_LASS_ANDREA": 4036,
+  "TRAINER_LASS_JULIA": 4037,
+  "TRAINER_ROCKET_SW1": 4038,
+  "TRAINER_ROCKET_SW2": 4039,
+  "TRAINER_PETREL_LW": 4040,
+  "TRAINER_GAMER_STAN": 4041,
+  "TRAINER_BIKER_JAREN": 4042,
+  "TRAINER_BIKER_RICARDO": 4043,
+  "TRAINER_BEAUTY_LORI": 4044,
+  "TRAINER_LASS_KAY": 4045,
+  "TRAINER_COOLTRAINER_MARY": 4046,
+  "TRAINER_BEAUTY_TAMIA": 4047,
+  "TRAINER_BEAUTY_BRIDGET": 4048,
+  "TRAINER_LASS_LISA": 4049,
+  "TRAINER_PICNICKER_TINA": 4050,
+  "TRAINER_LEADER_ERIKA": 4051,
+  "TRAINER_GAME_CORNER_ROCKET_GRUNT_1": 5000,
+  "TRAINER_HIDEOUT_B1F_ROCKET_GRUNT_1": 5001,
+  "TRAINER_HIDEOUT_B1F_ROCKET_GRUNT_2": 5002,
+  "TRAINER_HIDEOUT_B1F_ROCKET_GRUNT_3": 5003,
+  "TRAINER_HIDEOUT_B1F_ROCKET_GRUNT_4": 5004,
+  "TRAINER_HIDEOUT_B2F_ROCKET_GRUNT_1": 5005,
+  "TRAINER_HIDEOUT_B3F_ROCKET_GRUNT_1": 5006,
+  "TRAINER_HIDEOUT_B3F_ROCKET_GRUNT_2": 5007,
+  "TRAINER_HIDEOUT_B1F_ROCKET_GRUNT_5": 5008,
+  "TRAINER_HIDEOUT_B4F_ROCKET_GRUNT_3": 5009,
+  "TRAINER_HIDEOUT_B4F_KOGA": 5010,
+  "TRAINER_HIDEOUT_B4F_LT_SURGE": 5011,
+  "TRAINER_BOSS_GIOVANNI": 5012,
+  "TRAINER_RIVAL_POKEMON_TOWER_BULBASAUR": 5013,
+  "TRAINER_RIVAL_POKEMON_TOWER_CHARMANDER": 5014,
+  "TRAINER_RIVAL_POKEMON_TOWER_SQUIRTLE": 5015,
+  "TRAINER_CHANNELER_HOPE": 5016,
+  "TRAINER_CHANNELER_PATRICIA": 5017,
+  "TRAINER_CHANNELER_LAUREL": 5018,
+  "TRAINER_CHANNELER_PAULA": 5019,
+  "TRAINER_CHANNELER_RUTH": 5020,
+  "TRAINER_CHANNELER_TAMMY": 5021,
+  "TRAINER_CHANNELER_ANGELICA": 5022,
+  "TRAINER_CHANNELER_JENNIFER": 5023,
+  "TRAINER_POKEMON_TOWER_ROCKET_GRUNT_1": 5024,
+  "TRAINER_POKEMON_TOWER_ROCKET_GRUNT_2": 5025,
+  "TRAINER_POKEMON_TOWER_ROCKET_GRUNT_3": 5026,
+  "TRAINER_TEAM_ROCKET_PROTON_POKEMON_TOWER": 5027,
+  "TRAINER_CHANNELER_CARLY": 5028,
+  "TRAINER_CHANNELER_JODY": 5029,
+  "TRAINER_CHANNELER_KARINA": 5030,
+  "TRAINER_CHANNELER_JANAE": 5031,
+  "TRAINER_CHANNELER_EMILIA": 5032,
+  "TRAINER_YOUNG_COUPLE_LEA_JED": 5033,
+  "TRAINER_BIKER_LAO": 5034,
+  "TRAINER_CUE_BALL_KOJI": 5035,
+  "TRAINER_CUE_BALL_CAMRON": 5036,
+  "TRAINER_BIKER_RUBEN": 5037,
+  "TRAINER_BIKER_HIDEO": 5038,
+  "TRAINER_CUE_BALL_LUKE": 5039,
+  "TRAINER_CUE_BALL_COREY": 5040,
+  "TRAINER_BIKER_VIRGIL": 5041,
+  "TRAINER_CUE_BALL_ISAIAH": 5042,
+  "TRAINER_CUE_BALL_JAMAL": 5043,
+  "TRAINER_BIKER_BILLY": 5044,
+  "TRAINER_BIKER_JAXON": 5045,
+  "TRAINER_CUE_BALL_RAUL": 5046,
+  "TRAINER_CUE_BALL_ZEEK": 5047,
+  "TRAINER_BIKER_WILLIAM": 5048,
+  "TRAINER_BIRD_KEEPER_WILTON": 5049,
+  "TRAINER_BIRD_KEEPER_RAMIRO": 5050,
+  "TRAINER_BIRD_KEEPER_JACOB": 5051,
+  "TRAINER_SWIMMER_MALE_REECE": 5052,
+  "TRAINER_SWIMMER_MALE_RICHARD": 5053,
+  "TRAINER_PICNICKER_CLAIRE": 5054,
+  "TRAINER_CRUSH_KIN_MIK_KIA": 5055,
+  "TRAINER_FISHERMAN_TOMMY": 5056,
+  "TRAINER_CRUSH_GIRL_SHARON": 5057,
+  "TRAINER_BLACK_BELT_HUGH": 5058,
+  "TRAINER_BLACK_BELT_SHEA": 5059,
+  "TRAINER_SWIMMER_FEMALE_MARIA": 5060,
+  "TRAINER_SWIMMER_MALE_FINN": 5061,
+  "TRAINER_SWIMMER_MALE_DOUGLAS": 5062,
+  "TRAINER_SWIMMER_MALE_MATTHEW": 5063,
+  "TRAINER_SWIMMER_FEMALE_ALICE": 5064,
+  "TRAINER_SWIMMER_FEMALE_ANYA": 5065,
+  "TRAINER_SIS_AND_BRO_LIA_LUC": 5066,
+  "TRAINER_SWIMMER_MALE_BARRY": 5067,
+  "TRAINER_SWIMMER_FEMALE_SHIRLEY": 5068,
+  "TRAINER_SWIMMER_MALE_TONY": 5069,
+  "TRAINER_SWIMMER_MALE_DAVID": 5070,
+  "TRAINER_SWIMMER_MALE_AXLE": 5071,
+  "TRAINER_SWIMMER_FEMALE_CONNIE": 5072,
+  "TRAINER_SWIMMER_MALE_DARRIN": 5073,
+  "TRAINER_SWIMMER_FEMALE_MELISSA": 5074,
+  "TRAINER_PICNICKER_IRENE": 5075,
+  "TRAINER_SWIMMER_FEMALE_TIFFANY": 5076,
+  "TRAINER_SWIMMER_FEMALE_NORA": 5077,
+  "TRAINER_SWIMMER_MALE_DEAN": 5078,
+  "TRAINER_JUGGLER_KIRK": 5079,
+  "TRAINER_TAMER_EDGAR": 5080,
+  "TRAINER_TAMER_PHIL": 5081,
+  "TRAINER_JUGGLER_SHAWN": 5082,
+  "TRAINER_JUGGLER_NATE": 5083,
+  "TRAINER_LEADER_JANINE": 5084,
+  "TRAINER_BIRD_KEEPER_CHESTER": 6000,
+  "TRAINER_BEAUTY_OLIVIA": 6001,
+  "TRAINER_BEAUTY_GRACE": 6002,
+  "TRAINER_TWINS_KIRI_JAN": 6003,
+  "TRAINER_BIRD_KEEPER_MITCH": 6004,
+  "TRAINER_BIKER_ISAAC": 6005,
+  "TRAINER_BIKER_MALIK": 6006,
+  "TRAINER_BIKER_GERALD": 6007,
+  "TRAINER_BIRD_KEEPER_CARTER": 6008,
+  "TRAINER_BIRD_KEEPER_DONALD": 6009,
+  "TRAINER_FISHERMAN_MARLON": 6010,
+  "TRAINER_PICNICKER_GWEN": 6011,
+  "TRAINER_BEAUTY_SHEILA": 6012,
+  "TRAINER_BEAUTY_LOLA": 6013,
+  "TRAINER_PICNICKER_VALERIE": 6014,
+  "TRAINER_PICNICKER_ALMA": 6015,
+  "TRAINER_PICNICKER_SUSIE": 6016,
+  "TRAINER_BIRD_KEEPER_SEBASTIAN": 6017,
+  "TRAINER_FISHERMAN_ELLIOT": 6018,
+  "TRAINER_ROCKER_LUCA": 6019,
+  "TRAINER_FISHERMAN_NED": 6020,
+  "TRAINER_CAMPER_JUSTIN": 6021,
+  "TRAINER_FISHERMAN_HANK": 6022,
+  "TRAINER_FISHERMAN_CHIP": 6023,
+  "TRAINER_PICNICKER_BECKY": 6024,
+  "TRAINER_PICNICKER_CELIA": 6025,
+  "TRAINER_COOLTRAINER_BENNY": 6026,
+  "TRAINER_BIRD_KEEPER_BECK": 6027,
+  "TRAINER_CRUSH_KIN_RON_MYA": 6028,
+  "TRAINER_FISHERMAN_ANDREW": 6029,
+  "TRAINER_PICNICKER_YAZMIN": 6030,
+  "TRAINER_PICNICKER_KINDRA": 6031,
+  "TRAINER_BIRD_KEEPER_EDWIN": 6032,
+  "TRAINER_BIRD_KEEPER_PERRY": 6033,
+  "TRAINER_BIKER_ERNEST": 6034,
+  "TRAINER_BIKER_ALEX": 6035,
+  "TRAINER_BIKER_LUKAS": 6036,
+  "TRAINER_BIKER_JARED": 6037,
+  "TRAINER_BLACK_BELT_HIDEKI": 6038,
+  "TRAINER_BLACK_BELT_HITOSHI": 6039,
+  "TRAINER_BLACK_BELT_MIKE": 6040,
+  "TRAINER_BLACK_BELT_AARON": 6041,
+  "TRAINER_BLACK_BELT_KOICHI": 6042,
+  "TRAINER_SILPH_CO_2F_ROCKET_GRUNT_1": 6043,
+  "TRAINER_SILPH_CO_2F_ROCKET_GRUNT_2": 6044,
+  "TRAINER_SILPH_CO_6F_ROCKET_GRUNT_2": 6045,
+  "TRAINER_SILPH_CO_6F_ROCKET_GRUNT_1": 6046,
+  "TRAINER_SILPH_CO_8F_ROCKET_GRUNT_1": 6047,
+  "TRAINER_SILPH_CO_10F_ROCKET_GRUNT_1": 6048,
+  "TRAINER_SILPH_CO_11F_ROCKET_GRUNT_1": 6049,
+  "TRAINER_SILPH_CO_9F_ROCKET_GRUNT_2": 6050,
+  "TRAINER_SILPH_CO_9F_ROCKET_GRUNT_1": 6051,
+  "TRAINER_SILPH_CO_3F_ROCKET_GRUNT_1": 6052,
+  "TRAINER_SCIENTIST_JOSE": 6053,
+  "TRAINER_RIVAL_SILPH_SQUIRTLE": 6054,
+  "TRAINER_RIVAL_SILPH_CHARMANDER": 6055,
+  "TRAINER_RIVAL_SILPH_BULBASAUR": 6056,
+  "TRAINER_SILPH_CO_11F_SABRINA": 6057,
+  "TRAINER_BOSS_GIOVANNI_2": 6058,
+  "TRAINER_SCIENTIST_JERRY": 6059,
+  "TRAINER_SCIENTIST_CONNOR": 6060,
+  "TRAINER_SILPH_CO_5F_ROCKET_GRUNT_2": 6061,
+  "TRAINER_SILPH_CO_7F_ROCKET_GRUNT_1": 6062,
+  "TRAINER_SILPH_CO_7F_ROCKET_GRUNT_3": 6063,
+  "TRAINER_SILPH_CO_7F_ROCKET_GRUNT_2": 6064,
+  "TRAINER_SCIENTIST_PARKER": 6065,
+  "TRAINER_SCIENTIST_TAYLOR": 6066,
+  "TRAINER_SILPH_CO_8F_ROCKET_GRUNT_2": 6067,
+  "TRAINER_SCIENTIST_JOSHUA": 6068,
+  "TRAINER_SILPH_CO_4F_ROCKET_GRUNT_2": 6069,
+  "TRAINER_SCIENTIST_RODNEY": 6070,
+  "TRAINER_SILPH_CO_4F_ROCKET_GRUNT_1": 6071,
+  "TRAINER_SCIENTIST_TRAVIS": 6072,
+  "TRAINER_JUGGLER_DALTON": 6073,
+  "TRAINER_SILPH_CO_5F_ROCKET_GRUNT_1": 6074,
+  "TRAINER_SCIENTIST_BEAU": 6075,
+  "TRAINER_SCIENTIST_ED": 6076,
+  "TRAINER_SEAFOAM_ISLANDS_ROCKET_GRUNT_1": 6077,
+  "TRAINER_SEAFOAM_ISLANDS_ROCKET_GRUNT_2": 6078,
+  "TRAINER_SEAFOAM_ISLANDS_ROCKET_GRUNT_3": 6079,
+  "TRAINER_SEAFOAM_ISLANDS_ROCKET_GRUNT_4": 6080,
+  "TRAINER_TEAM_ROCKET_ARIANA_SEAFOAM": 6081,
+  "TRAINER_SIS_AND_BRO_LIL_IAN": 6082,
+  "TRAINER_SWIMMER_MALE_SPENCER": 6083,
+  "TRAINER_SWIMMER_MALE_ROLAND": 6084,
+  "TRAINER_SWIMMER_MALE_JACK": 6085,
+  "TRAINER_SWIMMER_MALE_JEROME": 6086,
+  "TRAINER_FISHERMAN_CLAUDE": 6087,
+  "TRAINER_FISHERMAN_NOLAN": 6088,
+  "TRAINER_BEAUTY_CHARLI": 6089,
+  "TRAINER_BEAUTY_BILLIE": 6090,
+  "TRAINER_BURGLAR_ARNIE": 6091,
+  "TRAINER_YOUNGSTER_JOHNSON": 6092,
+  "TRAINER_SCIENTIST_TED": 6093,
+  "TRAINER_SCIENTIST_IVAN": 6094,
+  "TRAINER_BURGLAR_LEWIS": 6095,
+  "TRAINER_TEAM_ROCKET_ARCHER_MANSION": 6096,
+  "TRAINER_BURGLAR_QUINN": 6097,
+  "TRAINER_SUPER_NERD_AVERY": 6098,
+  "TRAINER_SUPER_NERD_ERIK": 6099,
+  "TRAINER_BURGLAR_RAMON": 6100,
+  "TRAINER_BURGLAR_DUSTY": 6101,
+  "TRAINER_SUPER_NERD_DEREK": 6102,
+  "TRAINER_SUPER_NERD_ZAC": 6103,
+  "TRAINER_LEADER_BLAINE": 6104,
+  "TRAINER_CRUSH_GIRL_JOCELYN": 7000,
+  "TRAINER_PKMN_RANGER_BETH": 7001,
+  "TRAINER_PKMN_RANGER_LOGAN": 7002,
+  "TRAINER_MT_EMBER_ROCKET_GRUNT_1": 7003,
+  "TRAINER_MT_EMBER_ROCKET_GRUNT_2": 7004,
+  "TRAINER_MT_EMBER_INTERIOR_ROCKET_GRUNT_1": 7005,
+  "TRAINER_MT_EMBER_INTERIOR_ROCKET_GRUNT_2": 7006,
+  "TRAINER_MT_EMBER_INTERIOR_ROCKET_GRUNT_3": 7007,
+  "TRAINER_MT_EMBER_INTERIOR_ROCKET_GRUNT_4": 7008,
+  "TRAINER_TEAM_ROCKET_ARIANA_MT_EMBER": 7009,
+  "TRAINER_RIVAL_FOUR_ISLAND_SQUIRTLE": 7010,
+  "TRAINER_RIVAL_FOUR_ISLAND_BULBASAUR": 7011,
+  "TRAINER_RIVAL_FOUR_ISLAND_CHARMANDER": 7012,
+  "TRAINER_ICEFALL_CAVE_ROCKET_GRUNT_1": 7013,
+  "TRAINER_ICEFALL_CAVE_ROCKET_GRUNT_2": 7014,
+  "TRAINER_ICEFALL_CAVE_ROCKET_GRUNT_3": 7015,
+  "TRAINER_ICEFALL_CAVE_ROCKET_GRUNT_4": 7016,
+  "TRAINER_ICEFALL_CAVE_ROCKET_GRUNT_5": 7017,
+  "TRAINER_TEAM_ROCKET_PROTON_ICEFALL_CAVE": 7018,
+  "TRAINER_JUGGLER_EDWARD": 7019,
+  "TRAINER_HIKER_EARL": 7020,
+  "TRAINER_SWIMMER_MALE_SAMIR": 7021,
+  "TRAINER_SWIMMER_FEMALE_DENISE": 7022,
+  "TRAINER_AROMA_LADY_ROSE": 7023,
+  "TRAINER_POKEMANIAC_HECTOR": 7024,
+  "TRAINER_RUIN_MANIAC_STANLY": 7025,
+  "TRAINER_RUIN_MANIAC_FOSTER": 7026,
+  "TRAINER_RUIN_MANIAC_LARRY": 7027,
+  "TRAINER_TEAM_ROCKET_PETREL_RUIN_VALLEY": 7028,
+  "TRAINER_ROCKET_GRUNT_5STACK1": 7029,
+  "TRAINER_ROCKET_GRUNT_5STACK2": 7030,
+  "TRAINER_ROCKET_GRUNT_5STACK3": 7031,
+  "TRAINER_ROCKET_GRUNT_5STACK4": 7032,
+  "TRAINER_ROCKET_GRUNT_5STACK5": 7033,
+  "TRAINER_YOUNGSTER_DESTIN": 7034,
+  "TRAINER_PAINTER_CELINA": 7035,
+  "TRAINER_LADY_GILLIAN": 7036,
+  "TRAINER_PAINTER_DAISY": 7037,
+  "TRAINER_SWIMMER_MALE_TOBY": 7038,
+  "TRAINER_RUIN_MANIAC_LAWSON": 7039,
+  "TRAINER_PSYCHIC_LAURA": 7040,
+  "TRAINER_TEAM_ROCKET_ARCHER_LOST_CAVE": 7041,
+  "TRAINER_FIVE_ISLAND_MEADOW_ROCKET_GRUNT_1": 7042,
+  "TRAINER_BIRD_KEEPER_MILO": 7043,
+  "TRAINER_DRAGON_TAMER_CHAZ": 7044,
+  "TRAINER_SUPER_NERD_HAROLD": 7045,
+  "TRAINER_FIVE_ISLAND_MEADOW_ROCKET_GRUNT_2": 7046,
+  "TRAINER_FIVE_ISLAND_MEADOW_ROCKET_GRUNT_3": 7047,
+  "TRAINER_ROCKET_WAREHOUSE_ROCKET_GRUNT_1": 7048,
+  "TRAINER_ROCKET_WAREHOUSE_ROCKET_GRUNT_2": 7049,
+  "TRAINER_TEAM_ROCKET_ADMIN": 7050,
+  "TRAINER_ROCKET_WAREHOUSE_ROCKET_GRUNT_3": 7051,
+  "TRAINER_BOSS_GIOVANNI_3": 7052,
+  "TRAINER_SCIENTIST_GIDEON": 7053,
+  "TRAINER_JUGGLER_MASON": 8000,
+  "TRAINER_AROMA_LADY_MIAH": 8001,
+  "TRAINER_PKMN_RANGER_NICOLAS": 8002,
+  "TRAINER_YOUNG_COUPLE_EVE_JON": 8003,
+  "TRAINER_PKMN_RANGER_MADELINE": 8004,
+  "TRAINER_TAMER_EVAN": 8005,
+  "TRAINER_COOL_COUPLE_LEX_NYA": 8006,
+  "TRAINER_PKMN_RANGER_KATELYN": 8007,
+  "TRAINER_PKMN_RANGER_JACKSON": 8008,
+  "TRAINER_GENTLEMAN_CLIFFORD": 8009,
+  "TRAINER_PAINTER_EDNA": 8010,
+  "TRAINER_RUIN_MANIAC_BRANDON": 8011,
+  "TRAINER_RUIN_MANIAC_BENJAMIN": 8012,
+  "TRAINER_CYNTHIA_1": 8013,
+  "TRAINER_CYNTHIA_2": 8014,
+  "TRAINER_YOUNGSTER_CORDELL": 9000,
+  "TRAINER_BUG_CATCHER_GARRET": 9001,
+  "TRAINER_LASS_JOANA": 9002,
+  "TRAINER_PKMN_BREEDER_BETHANY": 9003,
+  "TRAINER_YOUNGSTER_NASH": 9004,
+  "TRAINER_BUG_CATCHER_VANCE": 9005,
+  "TRAINER_RUIN_MANIAC_LAYTON": 9006,
+  "TRAINER_COOLTRAINER_MALIK": 9007,
+  "TRAINER_SWIMMER_FEMALE_NICOLE": 9008,
+  "TRAINER_SIS_AND_BRO_AVA_GEB": 9009,
+  "TRAINER_SWIMMER_MALE_MYMO": 9010,
+  "TRAINER_PICNICKER_MARCY": 9011,
+  "TRAINER_BEAUTY_DALIA": 9012,
+  "TRAINER_COOLTRAINER_JONAH": 9013,
+  "TRAINER_PALACE_MAVEN_SPENSER": 9014,
+  "TRAINER_RIVAL_ROUTE22_LATE_SQUIRTLE": 9015,
+  "TRAINER_RIVAL_ROUTE22_LATE_CHARMANDER": 9016,
+  "TRAINER_RIVAL_ROUTE22_LATE_BULBASAUR": 9017,
+  "TRAINER_COOLTRAINER_NAOMI": 9018,
+  "TRAINER_COOLTRAINER_ROLANDO": 9019,
+  "TRAINER_PSYCHIC_VINCENT": 9020,
+  "TRAINER_COOLTRAINER_ALEXA": 9021,
+  "TRAINER_POKEMANIAC_DAWSON": 9022,
+  "TRAINER_JUGGLER_NELSON": 9023,
+  "TRAINER_BLACK_BELT_DAISUKE": 9024,
+  "TRAINER_COOLTRAINER_CAROLINE": 9025,
+  "TRAINER_COOLTRAINER_COLBY": 9026,
+  "TRAINER_GENTLEMAN_RJ": 9027,
+  "TRAINER_COOL_COUPLE_RAY_TYRA": 9028,
+  "TRAINER_COOLTRAINER_GEORGE": 9029,
+  "TRAINER_FILTHY_CHEATER": 9030
  },
  "encounterClaims": [
   {
@@ -6175,7 +7032,7 @@
    "splitIndex": 5,
    "locationIndex": 3,
    "locationLabel": "Snorlax on Route 12 or 16",
-   "locationRunOrder": 57,
+   "locationRunOrder": 63,
    "mapFolder": "Route12_Frlg",
    "mapConstant": "MAP_ROUTE12",
    "wild": [],
@@ -6189,7 +7046,7 @@
    "splitIndex": 5,
    "locationIndex": 3,
    "locationLabel": "Snorlax on Route 12 or 16",
-   "locationRunOrder": 57,
+   "locationRunOrder": 63,
    "mapFolder": "Route16_Frlg",
    "mapConstant": "MAP_ROUTE16",
    "wild": [],
@@ -6201,9 +7058,9 @@
   {
    "splitId": "janine",
    "splitIndex": 5,
-   "locationIndex": 11,
+   "locationIndex": 10,
    "locationLabel": "Kindle Road",
-   "locationRunOrder": 65,
+   "locationRunOrder": 70,
    "mapFolder": "OneIsland_KindleRoad_Frlg",
    "mapConstant": "MAP_ONE_ISLAND_KINDLE_ROAD",
    "wild": [
@@ -6218,7 +7075,7 @@
    "splitIndex": 6,
    "locationIndex": 3,
    "locationLabel": "Route 12",
-   "locationRunOrder": 71,
+   "locationRunOrder": 77,
    "mapFolder": "Route12_Frlg",
    "mapConstant": "MAP_ROUTE12",
    "wild": [
@@ -6236,6 +7093,12 @@
    "script": "CeruleanCity_EventScript_Rival",
    "locationLabel": "Rival Fight in Cerulean",
    "splitId": "jasmine"
+  },
+  {
+   "mapFolder": "Route22_Frlg",
+   "script": "Route22_EventScript_LateRival",
+   "locationLabel": "Final Rival Battle",
+   "splitId": "victoryroad"
   },
   {
    "mapFolder": "Route23_Frlg",
@@ -6276,16 +7139,16 @@
     "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM11",
     "label": "Lost Cave",
     "splitIndex": 7,
-    "splitId": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "locationRunOrder": 90,
-    "locationIndex": 11,
+    "splitId": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "locationRunOrder": 97,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "hops": 0,
     "rule": "sameSection",
     "via": "FiveIsland_LostCave_Room1_Frlg",
     "confidence": "high",
-    "typicalLevel": 75.0
+    "typicalLevel": 83.0
    }
   },
   {
@@ -6306,16 +7169,16 @@
     "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM12",
     "label": "Lost Cave",
     "splitIndex": 7,
-    "splitId": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "locationRunOrder": 90,
-    "locationIndex": 11,
+    "splitId": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "locationRunOrder": 97,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "hops": 0,
     "rule": "sameSection",
     "via": "FiveIsland_LostCave_Room1_Frlg",
     "confidence": "high",
-    "typicalLevel": 75.0
+    "typicalLevel": 83.0
    }
   },
   {
@@ -6336,16 +7199,16 @@
     "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM13",
     "label": "Lost Cave",
     "splitIndex": 7,
-    "splitId": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "locationRunOrder": 90,
-    "locationIndex": 11,
+    "splitId": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "locationRunOrder": 97,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "hops": 0,
     "rule": "sameSection",
     "via": "FiveIsland_LostCave_Room1_Frlg",
     "confidence": "high",
-    "typicalLevel": 75.0
+    "typicalLevel": 83.0
    }
   },
   {
@@ -6366,16 +7229,16 @@
     "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM14",
     "label": "Lost Cave",
     "splitIndex": 7,
-    "splitId": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "locationRunOrder": 90,
-    "locationIndex": 11,
+    "splitId": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "locationRunOrder": 97,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "hops": 0,
     "rule": "sameSection",
     "via": "FiveIsland_LostCave_Room1_Frlg",
     "confidence": "high",
-    "typicalLevel": 75.0
+    "typicalLevel": 83.0
    }
   },
   {
@@ -6396,16 +7259,16 @@
     "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM2",
     "label": "Lost Cave",
     "splitIndex": 7,
-    "splitId": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "locationRunOrder": 90,
-    "locationIndex": 11,
+    "splitId": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "locationRunOrder": 97,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "hops": 0,
     "rule": "sameSection",
     "via": "FiveIsland_LostCave_Room1_Frlg",
     "confidence": "high",
-    "typicalLevel": 75.0
+    "typicalLevel": 83.0
    }
   },
   {
@@ -6426,16 +7289,16 @@
     "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM3",
     "label": "Lost Cave",
     "splitIndex": 7,
-    "splitId": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "locationRunOrder": 90,
-    "locationIndex": 11,
+    "splitId": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "locationRunOrder": 97,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "hops": 0,
     "rule": "sameSection",
     "via": "FiveIsland_LostCave_Room1_Frlg",
     "confidence": "high",
-    "typicalLevel": 75.0
+    "typicalLevel": 83.0
    }
   },
   {
@@ -6456,16 +7319,16 @@
     "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM5",
     "label": "Lost Cave",
     "splitIndex": 7,
-    "splitId": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "locationRunOrder": 90,
-    "locationIndex": 11,
+    "splitId": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "locationRunOrder": 97,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "hops": 0,
     "rule": "sameSection",
     "via": "FiveIsland_LostCave_Room1_Frlg",
     "confidence": "high",
-    "typicalLevel": 75.0
+    "typicalLevel": 83.0
    }
   },
   {
@@ -6486,16 +7349,16 @@
     "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM6",
     "label": "Lost Cave",
     "splitIndex": 7,
-    "splitId": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "locationRunOrder": 90,
-    "locationIndex": 11,
+    "splitId": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "locationRunOrder": 97,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "hops": 0,
     "rule": "sameSection",
     "via": "FiveIsland_LostCave_Room1_Frlg",
     "confidence": "high",
-    "typicalLevel": 75.0
+    "typicalLevel": 83.0
    }
   },
   {
@@ -6516,16 +7379,16 @@
     "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM7",
     "label": "Lost Cave",
     "splitIndex": 7,
-    "splitId": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "locationRunOrder": 90,
-    "locationIndex": 11,
+    "splitId": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "locationRunOrder": 97,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "hops": 0,
     "rule": "sameSection",
     "via": "FiveIsland_LostCave_Room1_Frlg",
     "confidence": "high",
-    "typicalLevel": 75.0
+    "typicalLevel": 83.0
    }
   },
   {
@@ -6546,16 +7409,16 @@
     "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM8",
     "label": "Lost Cave",
     "splitIndex": 7,
-    "splitId": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "locationRunOrder": 90,
-    "locationIndex": 11,
+    "splitId": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "locationRunOrder": 97,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "hops": 0,
     "rule": "sameSection",
     "via": "FiveIsland_LostCave_Room1_Frlg",
     "confidence": "high",
-    "typicalLevel": 75.0
+    "typicalLevel": 83.0
    }
   },
   {
@@ -6576,47 +7439,16 @@
     "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM9",
     "label": "Lost Cave",
     "splitIndex": 7,
-    "splitId": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "locationRunOrder": 90,
-    "locationIndex": 11,
+    "splitId": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "locationRunOrder": 97,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "hops": 0,
     "rule": "sameSection",
     "via": "FiveIsland_LostCave_Room1_Frlg",
     "confidence": "high",
-    "typicalLevel": 75.0
-   }
-  },
-  {
-   "mapConstant": "MAP_SEVEN_ISLAND",
-   "mapFolder": "SevenIsland_Frlg",
-   "label": "Seven Island",
-   "tables": [
-    {
-     "label": "gSevenIsland_FireRed",
-     "fields": [
-      "land_mons"
-     ]
-    }
-   ],
-   "scriptLevelCapSites": [],
-   "derived": {
-    "mapFolder": "SevenIsland_Frlg",
-    "mapConstant": "MAP_SEVEN_ISLAND",
-    "label": "Seven Island",
-    "splitIndex": 7,
-    "splitId": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "locationRunOrder": 95,
-    "locationIndex": 16,
-    "locationLabel": "Seven Island",
-    "anchorLabel": "Trainer Tower",
-    "rule": "adjacent",
-    "via": "SevenIsland_TrainerTower_Frlg",
-    "hops": 1,
-    "confidence": "medium",
-    "typicalLevel": 75.0
+    "typicalLevel": 83.0
    }
   },
   {
@@ -6640,14 +7472,14 @@
     "splitIndex": 3,
     "splitId": "jasmine",
     "splitLabel": "Jasmine Split",
-    "locationRunOrder": 39,
+    "locationRunOrder": 45,
     "locationIndex": 6,
     "locationLabel": "S.S. Anne",
     "hops": 0,
     "rule": "sameSection",
     "via": "SSAnne_Deck_Frlg",
     "confidence": "high",
-    "typicalLevel": 35
+    "typicalLevel": 40
    }
   }
  ],
@@ -6659,7 +7491,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6675,7 +7507,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6691,7 +7523,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6707,7 +7539,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6723,7 +7555,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6739,7 +7571,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6755,7 +7587,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6771,7 +7603,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6787,7 +7619,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6803,7 +7635,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6819,7 +7651,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6835,7 +7667,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6851,7 +7683,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6867,7 +7699,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6883,7 +7715,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6899,7 +7731,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6915,7 +7747,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6931,7 +7763,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 51,
+   "locationRunOrder": 57,
    "locationIndex": 10,
    "locationLabel": "Celadon City",
    "hops": 0,
@@ -6947,7 +7779,7 @@
    "splitIndex": 2,
    "splitId": "misty",
    "splitLabel": "Misty Split",
-   "locationRunOrder": 29,
+   "locationRunOrder": 35,
    "locationIndex": 5,
    "locationLabel": "Cerulean City",
    "hops": 0,
@@ -6963,7 +7795,7 @@
    "splitIndex": 2,
    "splitId": "misty",
    "splitLabel": "Misty Split",
-   "locationRunOrder": 29,
+   "locationRunOrder": 35,
    "locationIndex": 5,
    "locationLabel": "Cerulean City",
    "hops": 0,
@@ -6979,7 +7811,7 @@
    "splitIndex": 2,
    "splitId": "misty",
    "splitLabel": "Misty Split",
-   "locationRunOrder": 29,
+   "locationRunOrder": 35,
    "locationIndex": 5,
    "locationLabel": "Cerulean City",
    "hops": 0,
@@ -6995,7 +7827,7 @@
    "splitIndex": 2,
    "splitId": "misty",
    "splitLabel": "Misty Split",
-   "locationRunOrder": 29,
+   "locationRunOrder": 35,
    "locationIndex": 5,
    "locationLabel": "Cerulean City",
    "hops": 0,
@@ -7011,7 +7843,7 @@
    "splitIndex": 2,
    "splitId": "misty",
    "splitLabel": "Misty Split",
-   "locationRunOrder": 29,
+   "locationRunOrder": 35,
    "locationIndex": 5,
    "locationLabel": "Cerulean City",
    "hops": 0,
@@ -7027,7 +7859,7 @@
    "splitIndex": 2,
    "splitId": "misty",
    "splitLabel": "Misty Split",
-   "locationRunOrder": 29,
+   "locationRunOrder": 35,
    "locationIndex": 5,
    "locationLabel": "Cerulean City",
    "hops": 0,
@@ -7043,7 +7875,7 @@
    "splitIndex": 2,
    "splitId": "misty",
    "splitLabel": "Misty Split",
-   "locationRunOrder": 29,
+   "locationRunOrder": 35,
    "locationIndex": 5,
    "locationLabel": "Cerulean City",
    "hops": 0,
@@ -7059,7 +7891,7 @@
    "splitIndex": 2,
    "splitId": "misty",
    "splitLabel": "Misty Split",
-   "locationRunOrder": 29,
+   "locationRunOrder": 35,
    "locationIndex": 5,
    "locationLabel": "Cerulean City",
    "hops": 0,
@@ -7075,7 +7907,7 @@
    "splitIndex": 2,
    "splitId": "misty",
    "splitLabel": "Misty Split",
-   "locationRunOrder": 29,
+   "locationRunOrder": 35,
    "locationIndex": 5,
    "locationLabel": "Cerulean City",
    "hops": 0,
@@ -7091,7 +7923,7 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 75,
+   "locationRunOrder": 81,
    "locationIndex": 7,
    "locationLabel": "Cinnabar Island",
    "hops": 0,
@@ -7107,7 +7939,7 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 75,
+   "locationRunOrder": 81,
    "locationIndex": 7,
    "locationLabel": "Cinnabar Island",
    "hops": 0,
@@ -7123,7 +7955,7 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 75,
+   "locationRunOrder": 81,
    "locationIndex": 7,
    "locationLabel": "Cinnabar Island",
    "hops": 0,
@@ -7139,7 +7971,7 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 75,
+   "locationRunOrder": 81,
    "locationIndex": 7,
    "locationLabel": "Cinnabar Island",
    "hops": 0,
@@ -7155,7 +7987,7 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 75,
+   "locationRunOrder": 81,
    "locationIndex": 7,
    "locationLabel": "Cinnabar Island",
    "hops": 0,
@@ -7171,7 +8003,7 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 75,
+   "locationRunOrder": 81,
    "locationIndex": 7,
    "locationLabel": "Cinnabar Island",
    "hops": 0,
@@ -7187,7 +8019,7 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 75,
+   "locationRunOrder": 81,
    "locationIndex": 7,
    "locationLabel": "Cinnabar Island",
    "hops": 0,
@@ -7200,11 +8032,11 @@
    "mapFolder": "DiglettsCave_NorthEntrance_Frlg",
    "mapConstant": "MAP_DIGLETTS_CAVE_NORTH_ENTRANCE",
    "label": "Diglett's Cave",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 6,
-   "locationIndex": 6,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 16,
+   "locationIndex": 0,
    "locationLabel": "Diglett's Cave",
    "hops": 0,
    "rule": "sameSection",
@@ -7216,11 +8048,11 @@
    "mapFolder": "DiglettsCave_SouthEntrance_Frlg",
    "mapConstant": "MAP_DIGLETTS_CAVE_SOUTH_ENTRANCE",
    "label": "Diglett's Cave",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 6,
-   "locationIndex": 6,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 16,
+   "locationIndex": 0,
    "locationLabel": "Diglett's Cave",
    "hops": 0,
    "rule": "sameSection",
@@ -7233,10 +8065,10 @@
    "mapConstant": "MAP_FIVE_ISLAND_HARBOR",
    "label": "Five Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 87,
-   "locationIndex": 8,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 94,
+   "locationIndex": 9,
    "locationLabel": "Five Island",
    "hops": 0,
    "rule": "sameSection",
@@ -7249,10 +8081,10 @@
    "mapConstant": "MAP_FIVE_ISLAND_HOUSE1",
    "label": "Five Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 87,
-   "locationIndex": 8,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 94,
+   "locationIndex": 9,
    "locationLabel": "Five Island",
    "hops": 0,
    "rule": "sameSection",
@@ -7265,10 +8097,10 @@
    "mapConstant": "MAP_FIVE_ISLAND_HOUSE2",
    "label": "Five Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 87,
-   "locationIndex": 8,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 94,
+   "locationIndex": 9,
    "locationLabel": "Five Island",
    "hops": 0,
    "rule": "sameSection",
@@ -7281,10 +8113,10 @@
    "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ENTRANCE",
    "label": "Lost Cave",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 90,
-   "locationIndex": 11,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 97,
+   "locationIndex": 12,
    "locationLabel": "Lost Cave",
    "hops": 0,
    "rule": "sameSection",
@@ -7297,186 +8129,186 @@
    "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM11",
    "label": "Lost Cave",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 90,
-   "locationIndex": 11,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 97,
+   "locationIndex": 12,
    "locationLabel": "Lost Cave",
    "hops": 0,
    "rule": "sameSection",
    "via": "FiveIsland_LostCave_Room1_Frlg",
    "confidence": "high",
-   "typicalLevel": 75.0
+   "typicalLevel": 83.0
   },
   {
    "mapFolder": "FiveIsland_LostCave_Room12_Frlg",
    "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM12",
    "label": "Lost Cave",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 90,
-   "locationIndex": 11,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 97,
+   "locationIndex": 12,
    "locationLabel": "Lost Cave",
    "hops": 0,
    "rule": "sameSection",
    "via": "FiveIsland_LostCave_Room1_Frlg",
    "confidence": "high",
-   "typicalLevel": 75.0
+   "typicalLevel": 83.0
   },
   {
    "mapFolder": "FiveIsland_LostCave_Room13_Frlg",
    "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM13",
    "label": "Lost Cave",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 90,
-   "locationIndex": 11,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 97,
+   "locationIndex": 12,
    "locationLabel": "Lost Cave",
    "hops": 0,
    "rule": "sameSection",
    "via": "FiveIsland_LostCave_Room1_Frlg",
    "confidence": "high",
-   "typicalLevel": 75.0
+   "typicalLevel": 83.0
   },
   {
    "mapFolder": "FiveIsland_LostCave_Room14_Frlg",
    "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM14",
    "label": "Lost Cave",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 90,
-   "locationIndex": 11,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 97,
+   "locationIndex": 12,
    "locationLabel": "Lost Cave",
    "hops": 0,
    "rule": "sameSection",
    "via": "FiveIsland_LostCave_Room1_Frlg",
    "confidence": "high",
-   "typicalLevel": 75.0
+   "typicalLevel": 83.0
   },
   {
    "mapFolder": "FiveIsland_LostCave_Room2_Frlg",
    "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM2",
    "label": "Lost Cave",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 90,
-   "locationIndex": 11,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 97,
+   "locationIndex": 12,
    "locationLabel": "Lost Cave",
    "hops": 0,
    "rule": "sameSection",
    "via": "FiveIsland_LostCave_Room1_Frlg",
    "confidence": "high",
-   "typicalLevel": 75.0
+   "typicalLevel": 83.0
   },
   {
    "mapFolder": "FiveIsland_LostCave_Room3_Frlg",
    "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM3",
    "label": "Lost Cave",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 90,
-   "locationIndex": 11,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 97,
+   "locationIndex": 12,
    "locationLabel": "Lost Cave",
    "hops": 0,
    "rule": "sameSection",
    "via": "FiveIsland_LostCave_Room1_Frlg",
    "confidence": "high",
-   "typicalLevel": 75.0
+   "typicalLevel": 83.0
   },
   {
    "mapFolder": "FiveIsland_LostCave_Room5_Frlg",
    "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM5",
    "label": "Lost Cave",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 90,
-   "locationIndex": 11,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 97,
+   "locationIndex": 12,
    "locationLabel": "Lost Cave",
    "hops": 0,
    "rule": "sameSection",
    "via": "FiveIsland_LostCave_Room1_Frlg",
    "confidence": "high",
-   "typicalLevel": 75.0
+   "typicalLevel": 83.0
   },
   {
    "mapFolder": "FiveIsland_LostCave_Room6_Frlg",
    "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM6",
    "label": "Lost Cave",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 90,
-   "locationIndex": 11,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 97,
+   "locationIndex": 12,
    "locationLabel": "Lost Cave",
    "hops": 0,
    "rule": "sameSection",
    "via": "FiveIsland_LostCave_Room1_Frlg",
    "confidence": "high",
-   "typicalLevel": 75.0
+   "typicalLevel": 83.0
   },
   {
    "mapFolder": "FiveIsland_LostCave_Room7_Frlg",
    "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM7",
    "label": "Lost Cave",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 90,
-   "locationIndex": 11,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 97,
+   "locationIndex": 12,
    "locationLabel": "Lost Cave",
    "hops": 0,
    "rule": "sameSection",
    "via": "FiveIsland_LostCave_Room1_Frlg",
    "confidence": "high",
-   "typicalLevel": 75.0
+   "typicalLevel": 83.0
   },
   {
    "mapFolder": "FiveIsland_LostCave_Room8_Frlg",
    "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM8",
    "label": "Lost Cave",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 90,
-   "locationIndex": 11,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 97,
+   "locationIndex": 12,
    "locationLabel": "Lost Cave",
    "hops": 0,
    "rule": "sameSection",
    "via": "FiveIsland_LostCave_Room1_Frlg",
    "confidence": "high",
-   "typicalLevel": 75.0
+   "typicalLevel": 83.0
   },
   {
    "mapFolder": "FiveIsland_LostCave_Room9_Frlg",
    "mapConstant": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM9",
    "label": "Lost Cave",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 90,
-   "locationIndex": 11,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 97,
+   "locationIndex": 12,
    "locationLabel": "Lost Cave",
    "hops": 0,
    "rule": "sameSection",
    "via": "FiveIsland_LostCave_Room1_Frlg",
    "confidence": "high",
-   "typicalLevel": 75.0
+   "typicalLevel": 83.0
   },
   {
    "mapFolder": "FiveIsland_PokemonCenter_1F_Frlg",
    "mapConstant": "MAP_FIVE_ISLAND_POKEMON_CENTER_1F",
    "label": "Five Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 87,
-   "locationIndex": 8,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 94,
+   "locationIndex": 9,
    "locationLabel": "Five Island",
    "hops": 0,
    "rule": "sameSection",
@@ -7489,10 +8321,10 @@
    "mapConstant": "MAP_FIVE_ISLAND_POKEMON_CENTER_2F",
    "label": "Five Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 87,
-   "locationIndex": 8,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 94,
+   "locationIndex": 9,
    "locationLabel": "Five Island",
    "hops": 0,
    "rule": "sameSection",
@@ -7505,10 +8337,10 @@
    "mapConstant": "MAP_FIVE_ISLAND_RESORT_GORGEOUS_HOUSE",
    "label": "Resort Gorgeous",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 89,
-   "locationIndex": 10,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 96,
+   "locationIndex": 11,
    "locationLabel": "Resort Gorgeous",
    "hops": 0,
    "rule": "sameSection",
@@ -7521,9 +8353,9 @@
    "mapConstant": "MAP_FOUR_ISLAND_HARBOR",
    "label": "Four Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 81,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 87,
    "locationIndex": 2,
    "locationLabel": "Four Island",
    "hops": 0,
@@ -7537,9 +8369,9 @@
    "mapConstant": "MAP_FOUR_ISLAND_HOUSE1",
    "label": "Four Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 81,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 87,
    "locationIndex": 2,
    "locationLabel": "Four Island",
    "hops": 0,
@@ -7553,9 +8385,9 @@
    "mapConstant": "MAP_FOUR_ISLAND_HOUSE2",
    "label": "Four Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 81,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 87,
    "locationIndex": 2,
    "locationLabel": "Four Island",
    "hops": 0,
@@ -7569,9 +8401,9 @@
    "mapConstant": "MAP_FOUR_ISLAND_LORELEIS_HOUSE",
    "label": "Four Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 81,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 87,
    "locationIndex": 2,
    "locationLabel": "Four Island",
    "hops": 0,
@@ -7585,9 +8417,9 @@
    "mapConstant": "MAP_FOUR_ISLAND_MART",
    "label": "Four Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 81,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 87,
    "locationIndex": 2,
    "locationLabel": "Four Island",
    "hops": 0,
@@ -7601,9 +8433,9 @@
    "mapConstant": "MAP_FOUR_ISLAND_POKEMON_CENTER_1F",
    "label": "Four Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 81,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 87,
    "locationIndex": 2,
    "locationLabel": "Four Island",
    "hops": 0,
@@ -7617,9 +8449,9 @@
    "mapConstant": "MAP_FOUR_ISLAND_POKEMON_CENTER_2F",
    "label": "Four Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 81,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 87,
    "locationIndex": 2,
    "locationLabel": "Four Island",
    "hops": 0,
@@ -7633,9 +8465,9 @@
    "mapConstant": "MAP_FOUR_ISLAND_POKEMON_DAY_CARE",
    "label": "Four Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 81,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 87,
    "locationIndex": 2,
    "locationLabel": "Four Island",
    "hops": 0,
@@ -7651,7 +8483,7 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 61,
+   "locationRunOrder": 67,
    "locationIndex": 7,
    "locationLabel": "Fuchsia City",
    "hops": 0,
@@ -7667,7 +8499,7 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 61,
+   "locationRunOrder": 67,
    "locationIndex": 7,
    "locationLabel": "Fuchsia City",
    "hops": 0,
@@ -7683,7 +8515,7 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 61,
+   "locationRunOrder": 67,
    "locationIndex": 7,
    "locationLabel": "Fuchsia City",
    "hops": 0,
@@ -7699,7 +8531,7 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 61,
+   "locationRunOrder": 67,
    "locationIndex": 7,
    "locationLabel": "Fuchsia City",
    "hops": 0,
@@ -7715,7 +8547,7 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 61,
+   "locationRunOrder": 67,
    "locationIndex": 7,
    "locationLabel": "Fuchsia City",
    "hops": 0,
@@ -7731,7 +8563,7 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 61,
+   "locationRunOrder": 67,
    "locationIndex": 7,
    "locationLabel": "Fuchsia City",
    "hops": 0,
@@ -7747,7 +8579,7 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 61,
+   "locationRunOrder": 67,
    "locationIndex": 7,
    "locationLabel": "Fuchsia City",
    "hops": 0,
@@ -7763,7 +8595,7 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 61,
+   "locationRunOrder": 67,
    "locationIndex": 7,
    "locationLabel": "Fuchsia City",
    "hops": 0,
@@ -7779,7 +8611,7 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 61,
+   "locationRunOrder": 67,
    "locationIndex": 7,
    "locationLabel": "Fuchsia City",
    "hops": 0,
@@ -7795,7 +8627,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 45,
+   "locationRunOrder": 51,
    "locationIndex": 4,
    "locationLabel": "Lavender Town",
    "hops": 0,
@@ -7811,7 +8643,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 45,
+   "locationRunOrder": 51,
    "locationIndex": 4,
    "locationLabel": "Lavender Town",
    "hops": 0,
@@ -7827,7 +8659,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 45,
+   "locationRunOrder": 51,
    "locationIndex": 4,
    "locationLabel": "Lavender Town",
    "hops": 0,
@@ -7843,7 +8675,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 45,
+   "locationRunOrder": 51,
    "locationIndex": 4,
    "locationLabel": "Lavender Town",
    "hops": 0,
@@ -7859,12 +8691,28 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 45,
+   "locationRunOrder": 51,
    "locationIndex": 4,
    "locationLabel": "Lavender Town",
    "hops": 0,
    "rule": "sameSection",
    "via": "LavenderTown_Frlg",
+   "confidence": "high",
+   "typicalLevel": null
+  },
+  {
+   "mapFolder": "LavenderWoods2",
+   "mapConstant": "MAP_LAVENDER_WOODS2",
+   "label": "Saffron Woods",
+   "splitIndex": 4,
+   "splitId": "erika",
+   "splitLabel": "Erika Split",
+   "locationRunOrder": 54,
+   "locationIndex": 7,
+   "locationLabel": "Saffron Woods",
+   "hops": 0,
+   "rule": "sameSection",
+   "via": "LavenderWoods1",
    "confidence": "high",
    "typicalLevel": null
   },
@@ -7875,8 +8723,8 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 66,
-   "locationIndex": 12,
+   "locationRunOrder": 71,
+   "locationIndex": 11,
    "locationLabel": "Mt. Ember (Exterior)",
    "hops": 0,
    "rule": "sameSection",
@@ -7891,8 +8739,8 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 66,
-   "locationIndex": 12,
+   "locationRunOrder": 71,
+   "locationIndex": 11,
    "locationLabel": "Mt. Ember (Exterior)",
    "hops": 0,
    "rule": "sameSection",
@@ -7907,8 +8755,8 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 66,
-   "locationIndex": 12,
+   "locationRunOrder": 71,
+   "locationIndex": 11,
    "locationLabel": "Mt. Ember (Exterior)",
    "hops": 0,
    "rule": "sameSection",
@@ -7920,11 +8768,11 @@
    "mapFolder": "OneIsland_Harbor_Frlg",
    "mapConstant": "MAP_ONE_ISLAND_HARBOR",
    "label": "One Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 10,
-   "locationIndex": 10,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 20,
+   "locationIndex": 4,
    "locationLabel": "One Island",
    "hops": 0,
    "rule": "sameSection",
@@ -7936,11 +8784,11 @@
    "mapFolder": "OneIsland_House1_Frlg",
    "mapConstant": "MAP_ONE_ISLAND_HOUSE1",
    "label": "One Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 10,
-   "locationIndex": 10,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 20,
+   "locationIndex": 4,
    "locationLabel": "One Island",
    "hops": 0,
    "rule": "sameSection",
@@ -7952,11 +8800,11 @@
    "mapFolder": "OneIsland_House2_Frlg",
    "mapConstant": "MAP_ONE_ISLAND_HOUSE2",
    "label": "One Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 10,
-   "locationIndex": 10,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 20,
+   "locationIndex": 4,
    "locationLabel": "One Island",
    "hops": 0,
    "rule": "sameSection",
@@ -7968,11 +8816,11 @@
    "mapFolder": "OneIsland_KindleRoad_EmberSpa_Frlg",
    "mapConstant": "MAP_ONE_ISLAND_KINDLE_ROAD_EMBER_SPA",
    "label": "Ember Spa",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 11,
-   "locationIndex": 11,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 21,
+   "locationIndex": 5,
    "locationLabel": "Ember Spa",
    "anchorLabel": "Kindle Road",
    "rule": "adjacent",
@@ -7985,11 +8833,11 @@
    "mapFolder": "OneIsland_PokemonCenter_1F_Frlg",
    "mapConstant": "MAP_ONE_ISLAND_POKEMON_CENTER_1F",
    "label": "One Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 10,
-   "locationIndex": 10,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 20,
+   "locationIndex": 4,
    "locationLabel": "One Island",
    "hops": 0,
    "rule": "sameSection",
@@ -8001,11 +8849,11 @@
    "mapFolder": "OneIsland_PokemonCenter_2F_Frlg",
    "mapConstant": "MAP_ONE_ISLAND_POKEMON_CENTER_2F",
    "label": "One Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 10,
-   "locationIndex": 10,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 20,
+   "locationIndex": 4,
    "locationLabel": "One Island",
    "hops": 0,
    "rule": "sameSection",
@@ -8018,8 +8866,8 @@
    "mapConstant": "MAP_PALLET_TOWN_PLAYERS_HOUSE_1F",
    "label": "Pallet Town",
    "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
+   "splitId": "brock",
+   "splitLabel": "Brock Split",
    "locationRunOrder": 0,
    "locationIndex": 0,
    "locationLabel": "Pallet Town",
@@ -8034,8 +8882,8 @@
    "mapConstant": "MAP_PALLET_TOWN_PLAYERS_HOUSE_2F",
    "label": "Pallet Town",
    "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
+   "splitId": "brock",
+   "splitLabel": "Brock Split",
    "locationRunOrder": 0,
    "locationIndex": 0,
    "locationLabel": "Pallet Town",
@@ -8050,8 +8898,8 @@
    "mapConstant": "MAP_PALLET_TOWN_RIVALS_HOUSE",
    "label": "Pallet Town",
    "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
+   "splitId": "brock",
+   "splitLabel": "Brock Split",
    "locationRunOrder": 0,
    "locationIndex": 0,
    "locationLabel": "Pallet Town",
@@ -8065,11 +8913,11 @@
    "mapFolder": "PewterCity_House1_Frlg",
    "mapConstant": "MAP_PEWTER_CITY_HOUSE1",
    "label": "Pewter City",
-   "splitIndex": 1,
+   "splitIndex": 0,
    "splitId": "brock",
    "splitLabel": "Brock Split",
-   "locationRunOrder": 21,
-   "locationIndex": 1,
+   "locationRunOrder": 12,
+   "locationIndex": 12,
    "locationLabel": "Pewter City",
    "hops": 0,
    "rule": "sameSection",
@@ -8081,11 +8929,11 @@
    "mapFolder": "PewterCity_House2_Frlg",
    "mapConstant": "MAP_PEWTER_CITY_HOUSE2",
    "label": "Pewter City",
-   "splitIndex": 1,
+   "splitIndex": 0,
    "splitId": "brock",
    "splitLabel": "Brock Split",
-   "locationRunOrder": 21,
-   "locationIndex": 1,
+   "locationRunOrder": 12,
+   "locationIndex": 12,
    "locationLabel": "Pewter City",
    "hops": 0,
    "rule": "sameSection",
@@ -8097,11 +8945,11 @@
    "mapFolder": "PewterCity_Mart_Frlg",
    "mapConstant": "MAP_PEWTER_CITY_MART",
    "label": "Pewter City",
-   "splitIndex": 1,
+   "splitIndex": 0,
    "splitId": "brock",
    "splitLabel": "Brock Split",
-   "locationRunOrder": 21,
-   "locationIndex": 1,
+   "locationRunOrder": 12,
+   "locationIndex": 12,
    "locationLabel": "Pewter City",
    "hops": 0,
    "rule": "sameSection",
@@ -8116,7 +8964,7 @@
    "splitIndex": 2,
    "splitId": "misty",
    "splitLabel": "Misty Split",
-   "locationRunOrder": 27,
+   "locationRunOrder": 33,
    "locationIndex": 3,
    "locationLabel": "Pewter Museum",
    "hops": 0,
@@ -8129,11 +8977,11 @@
    "mapFolder": "PewterCity_PokemonCenter_1F_Frlg",
    "mapConstant": "MAP_PEWTER_CITY_POKEMON_CENTER_1F",
    "label": "Pewter City",
-   "splitIndex": 1,
+   "splitIndex": 0,
    "splitId": "brock",
    "splitLabel": "Brock Split",
-   "locationRunOrder": 21,
-   "locationIndex": 1,
+   "locationRunOrder": 12,
+   "locationIndex": 12,
    "locationLabel": "Pewter City",
    "hops": 0,
    "rule": "sameSection",
@@ -8145,11 +8993,11 @@
    "mapFolder": "PewterCity_PokemonCenter_2F_Frlg",
    "mapConstant": "MAP_PEWTER_CITY_POKEMON_CENTER_2F",
    "label": "Pewter City",
-   "splitIndex": 1,
+   "splitIndex": 0,
    "splitId": "brock",
    "splitLabel": "Brock Split",
-   "locationRunOrder": 21,
-   "locationIndex": 1,
+   "locationRunOrder": 12,
+   "locationIndex": 12,
    "locationLabel": "Pewter City",
    "hops": 0,
    "rule": "sameSection",
@@ -8161,10 +9009,10 @@
    "mapFolder": "PokemonLeague_HallOfFame_Frlg",
    "mapConstant": "MAP_POKEMON_LEAGUE_HALL_OF_FAME",
    "label": "Pokémon League",
-   "splitIndex": 9,
+   "splitIndex": 10,
    "splitId": "elitefour",
    "splitLabel": "Elite Four",
-   "locationRunOrder": 106,
+   "locationRunOrder": 114,
    "locationIndex": 1,
    "locationLabel": "Lorelei",
    "hops": 0,
@@ -8180,7 +9028,7 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 55,
+   "locationRunOrder": 61,
    "locationIndex": 1,
    "locationLabel": "Pokemon Tower",
    "hops": 0,
@@ -8196,7 +9044,7 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 54,
+   "locationRunOrder": 60,
    "locationIndex": 0,
    "locationLabel": "Rocket Hideout",
    "hops": 0,
@@ -8212,8 +9060,8 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 42,
-   "locationIndex": 1,
+   "locationRunOrder": 49,
+   "locationIndex": 2,
    "locationLabel": "Route 10",
    "hops": 0,
    "rule": "sameSection",
@@ -8228,8 +9076,8 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 42,
-   "locationIndex": 1,
+   "locationRunOrder": 49,
+   "locationIndex": 2,
    "locationLabel": "Route 10",
    "hops": 0,
    "rule": "sameSection",
@@ -8241,11 +9089,11 @@
    "mapFolder": "Route11_EastEntrance_1F_Frlg",
    "mapConstant": "MAP_ROUTE11_EAST_ENTRANCE_1F",
    "label": "Route 11",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 7,
-   "locationIndex": 7,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 17,
+   "locationIndex": 1,
    "locationLabel": "Route 11",
    "hops": 0,
    "rule": "sameSection",
@@ -8257,11 +9105,11 @@
    "mapFolder": "Route11_EastEntrance_2F_Frlg",
    "mapConstant": "MAP_ROUTE11_EAST_ENTRANCE_2F",
    "label": "Route 11",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 7,
-   "locationIndex": 7,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 17,
+   "locationIndex": 1,
    "locationLabel": "Route 11",
    "hops": 0,
    "rule": "sameSection",
@@ -8276,7 +9124,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 47,
+   "locationRunOrder": 53,
    "locationIndex": 6,
    "locationLabel": "Route 12",
    "hops": 0,
@@ -8292,7 +9140,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 47,
+   "locationRunOrder": 53,
    "locationIndex": 6,
    "locationLabel": "Route 12",
    "hops": 0,
@@ -8308,7 +9156,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 47,
+   "locationRunOrder": 53,
    "locationIndex": 6,
    "locationLabel": "Route 12",
    "hops": 0,
@@ -8324,7 +9172,7 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 68,
+   "locationRunOrder": 74,
    "locationIndex": 0,
    "locationLabel": "Route 15",
    "hops": 0,
@@ -8340,7 +9188,7 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 68,
+   "locationRunOrder": 74,
    "locationIndex": 0,
    "locationLabel": "Route 15",
    "hops": 0,
@@ -8356,7 +9204,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 52,
+   "locationRunOrder": 58,
    "locationIndex": 11,
    "locationLabel": "Route 16",
    "hops": 0,
@@ -8372,7 +9220,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 52,
+   "locationRunOrder": 58,
    "locationIndex": 11,
    "locationLabel": "Route 16",
    "hops": 0,
@@ -8388,7 +9236,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 52,
+   "locationRunOrder": 58,
    "locationIndex": 11,
    "locationLabel": "Route 16",
    "hops": 0,
@@ -8404,7 +9252,7 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 60,
+   "locationRunOrder": 66,
    "locationIndex": 6,
    "locationLabel": "Route 18",
    "hops": 0,
@@ -8420,7 +9268,7 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 60,
+   "locationRunOrder": 66,
    "locationIndex": 6,
    "locationLabel": "Route 18",
    "hops": 0,
@@ -8434,8 +9282,8 @@
    "mapConstant": "MAP_ROUTE22_NORTH_ENTRANCE",
    "label": "Route 22",
    "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
+   "splitId": "brock",
+   "splitLabel": "Brock Split",
    "locationRunOrder": 4,
    "locationIndex": 4,
    "locationLabel": "Route 22",
@@ -8452,7 +9300,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 35,
+   "locationRunOrder": 41,
    "locationIndex": 2,
    "locationLabel": "Route 25",
    "hops": 0,
@@ -8466,10 +9314,10 @@
    "mapConstant": "MAP_ROUTE2_EAST_BUILDING",
    "label": "Route 2",
    "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 2,
-   "locationIndex": 2,
+   "splitId": "brock",
+   "splitLabel": "Brock Split",
+   "locationRunOrder": 7,
+   "locationIndex": 7,
    "locationLabel": "Route 2",
    "hops": 0,
    "rule": "sameSection",
@@ -8482,10 +9330,10 @@
    "mapConstant": "MAP_ROUTE2_HOUSE",
    "label": "Route 2",
    "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 2,
-   "locationIndex": 2,
+   "splitId": "brock",
+   "splitLabel": "Brock Split",
+   "locationRunOrder": 7,
+   "locationIndex": 7,
    "locationLabel": "Route 2",
    "hops": 0,
    "rule": "sameSection",
@@ -8498,10 +9346,10 @@
    "mapConstant": "MAP_ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE",
    "label": "Route 2",
    "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 2,
-   "locationIndex": 2,
+   "splitId": "brock",
+   "splitLabel": "Brock Split",
+   "locationRunOrder": 7,
+   "locationIndex": 7,
    "locationLabel": "Route 2",
    "hops": 0,
    "rule": "sameSection",
@@ -8514,10 +9362,10 @@
    "mapConstant": "MAP_ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE",
    "label": "Route 2",
    "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 2,
-   "locationIndex": 2,
+   "splitId": "brock",
+   "splitLabel": "Brock Split",
+   "locationRunOrder": 7,
+   "locationIndex": 7,
    "locationLabel": "Route 2",
    "hops": 0,
    "rule": "sameSection",
@@ -8532,8 +9380,8 @@
    "splitIndex": 2,
    "splitId": "misty",
    "splitLabel": "Misty Split",
-   "locationRunOrder": 25,
-   "locationIndex": 1,
+   "locationRunOrder": 32,
+   "locationIndex": 2,
    "locationLabel": "Route 4",
    "hops": 0,
    "rule": "sameSection",
@@ -8548,8 +9396,8 @@
    "splitIndex": 2,
    "splitId": "misty",
    "splitLabel": "Misty Split",
-   "locationRunOrder": 25,
-   "locationIndex": 1,
+   "locationRunOrder": 32,
+   "locationIndex": 2,
    "locationLabel": "Route 4",
    "hops": 0,
    "rule": "sameSection",
@@ -8564,7 +9412,7 @@
    "splitIndex": 2,
    "splitId": "misty",
    "splitLabel": "Misty Split",
-   "locationRunOrder": 31,
+   "locationRunOrder": 37,
    "locationIndex": 7,
    "locationLabel": "Route 5",
    "hops": 0,
@@ -8577,11 +9425,11 @@
    "mapFolder": "Route6_NorthEntrance_Frlg",
    "mapConstant": "MAP_ROUTE6_NORTH_ENTRANCE",
    "label": "Route 6",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 9,
-   "locationIndex": 9,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 19,
+   "locationIndex": 3,
    "locationLabel": "Route 6",
    "hops": 0,
    "rule": "sameSection",
@@ -8596,7 +9444,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 50,
+   "locationRunOrder": 56,
    "locationIndex": 9,
    "locationLabel": "Route 7",
    "hops": 0,
@@ -8612,7 +9460,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 46,
+   "locationRunOrder": 52,
    "locationIndex": 5,
    "locationLabel": "Route 8",
    "hops": 0,
@@ -8628,7 +9476,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 39,
+   "locationRunOrder": 45,
    "locationIndex": 6,
    "locationLabel": "S.S. Anne",
    "hops": 0,
@@ -8644,7 +9492,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 39,
+   "locationRunOrder": 45,
    "locationIndex": 6,
    "locationLabel": "S.S. Anne",
    "hops": 0,
@@ -8660,7 +9508,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 39,
+   "locationRunOrder": 45,
    "locationIndex": 6,
    "locationLabel": "S.S. Anne",
    "hops": 0,
@@ -8676,7 +9524,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 39,
+   "locationRunOrder": 45,
    "locationIndex": 6,
    "locationLabel": "S.S. Anne",
    "hops": 0,
@@ -8692,7 +9540,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 39,
+   "locationRunOrder": 45,
    "locationIndex": 6,
    "locationLabel": "S.S. Anne",
    "hops": 0,
@@ -8708,7 +9556,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 39,
+   "locationRunOrder": 45,
    "locationIndex": 6,
    "locationLabel": "S.S. Anne",
    "hops": 0,
@@ -8724,7 +9572,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 39,
+   "locationRunOrder": 45,
    "locationIndex": 6,
    "locationLabel": "S.S. Anne",
    "hops": 0,
@@ -8740,7 +9588,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 39,
+   "locationRunOrder": 45,
    "locationIndex": 6,
    "locationLabel": "S.S. Anne",
    "hops": 0,
@@ -8756,7 +9604,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 39,
+   "locationRunOrder": 45,
    "locationIndex": 6,
    "locationLabel": "S.S. Anne",
    "hops": 0,
@@ -8772,7 +9620,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 39,
+   "locationRunOrder": 45,
    "locationIndex": 6,
    "locationLabel": "S.S. Anne",
    "hops": 0,
@@ -8788,7 +9636,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 39,
+   "locationRunOrder": 45,
    "locationIndex": 6,
    "locationLabel": "S.S. Anne",
    "hops": 0,
@@ -8804,14 +9652,14 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 39,
+   "locationRunOrder": 45,
    "locationIndex": 6,
    "locationLabel": "S.S. Anne",
    "hops": 0,
    "rule": "sameSection",
    "via": "SSAnne_Deck_Frlg",
    "confidence": "high",
-   "typicalLevel": 35
+   "typicalLevel": 40
   },
   {
    "mapFolder": "SSAnne_Kitchen_Frlg",
@@ -8820,7 +9668,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 39,
+   "locationRunOrder": 45,
    "locationIndex": 6,
    "locationLabel": "S.S. Anne",
    "hops": 0,
@@ -8836,8 +9684,8 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 64,
-   "locationIndex": 10,
+   "locationRunOrder": 69,
+   "locationIndex": 9,
    "locationLabel": "Safari Zone",
    "hops": 0,
    "rule": "sameSection",
@@ -8852,8 +9700,8 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 64,
-   "locationIndex": 10,
+   "locationRunOrder": 69,
+   "locationIndex": 9,
    "locationLabel": "Safari Zone",
    "hops": 0,
    "rule": "sameSection",
@@ -8868,8 +9716,8 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 64,
-   "locationIndex": 10,
+   "locationRunOrder": 69,
+   "locationIndex": 9,
    "locationLabel": "Safari Zone",
    "hops": 0,
    "rule": "sameSection",
@@ -8884,8 +9732,8 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 64,
-   "locationIndex": 10,
+   "locationRunOrder": 69,
+   "locationIndex": 9,
    "locationLabel": "Safari Zone",
    "hops": 0,
    "rule": "sameSection",
@@ -8900,8 +9748,8 @@
    "splitIndex": 5,
    "splitId": "janine",
    "splitLabel": "Janine Split",
-   "locationRunOrder": 64,
-   "locationIndex": 10,
+   "locationRunOrder": 69,
+   "locationIndex": 9,
    "locationLabel": "Safari Zone",
    "hops": 0,
    "rule": "sameSection",
@@ -8916,8 +9764,8 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 73,
-   "locationIndex": 5,
+   "locationRunOrder": 78,
+   "locationIndex": 4,
    "locationLabel": "Saffron City Dojo",
    "hops": 0,
    "rule": "sameSection",
@@ -8932,8 +9780,8 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 73,
-   "locationIndex": 5,
+   "locationRunOrder": 78,
+   "locationIndex": 4,
    "locationLabel": "Saffron City Dojo",
    "hops": 0,
    "rule": "sameSection",
@@ -8948,8 +9796,8 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 73,
-   "locationIndex": 5,
+   "locationRunOrder": 78,
+   "locationIndex": 4,
    "locationLabel": "Saffron City Dojo",
    "hops": 0,
    "rule": "sameSection",
@@ -8964,8 +9812,8 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 73,
-   "locationIndex": 5,
+   "locationRunOrder": 78,
+   "locationIndex": 4,
    "locationLabel": "Saffron City Dojo",
    "hops": 0,
    "rule": "sameSection",
@@ -8980,8 +9828,8 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 73,
-   "locationIndex": 5,
+   "locationRunOrder": 78,
+   "locationIndex": 4,
    "locationLabel": "Saffron City Dojo",
    "hops": 0,
    "rule": "sameSection",
@@ -8996,8 +9844,8 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 73,
-   "locationIndex": 5,
+   "locationRunOrder": 78,
+   "locationIndex": 4,
    "locationLabel": "Saffron City Dojo",
    "hops": 0,
    "rule": "sameSection",
@@ -9012,8 +9860,8 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 73,
-   "locationIndex": 5,
+   "locationRunOrder": 78,
+   "locationIndex": 4,
    "locationLabel": "Saffron City Dojo",
    "hops": 0,
    "rule": "sameSection",
@@ -9028,8 +9876,8 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 73,
-   "locationIndex": 5,
+   "locationRunOrder": 78,
+   "locationIndex": 4,
    "locationLabel": "Saffron City Dojo",
    "hops": 0,
    "rule": "sameSection",
@@ -9044,8 +9892,8 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 73,
-   "locationIndex": 5,
+   "locationRunOrder": 78,
+   "locationIndex": 4,
    "locationLabel": "Saffron City Dojo",
    "hops": 0,
    "rule": "sameSection",
@@ -9060,8 +9908,8 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 73,
-   "locationIndex": 5,
+   "locationRunOrder": 78,
+   "locationIndex": 4,
    "locationLabel": "Saffron City Dojo",
    "hops": 0,
    "rule": "sameSection",
@@ -9076,8 +9924,8 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 73,
-   "locationIndex": 5,
+   "locationRunOrder": 78,
+   "locationIndex": 4,
    "locationLabel": "Saffron City Dojo",
    "hops": 0,
    "rule": "sameSection",
@@ -9086,139 +9934,110 @@
    "typicalLevel": null
   },
   {
-   "mapFolder": "SevenIsland_Frlg",
-   "mapConstant": "MAP_SEVEN_ISLAND",
-   "label": "Seven Island",
-   "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
-   "locationLabel": "Seven Island",
-   "anchorLabel": "Trainer Tower",
-   "rule": "adjacent",
-   "via": "SevenIsland_TrainerTower_Frlg",
-   "hops": 1,
-   "confidence": "medium",
-   "typicalLevel": 75.0
-  },
-  {
    "mapFolder": "SevenIsland_Harbor_Frlg",
    "mapConstant": "MAP_SEVEN_ISLAND_HARBOR",
    "label": "Seven Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 90,
+   "locationIndex": 5,
    "locationLabel": "Seven Island",
-   "anchorLabel": "Trainer Tower",
+   "hops": 0,
    "rule": "sameSection",
    "via": "SevenIsland_Frlg",
-   "hops": 1,
-   "confidence": "medium",
-   "typicalLevel": null,
-   "note": "another floor of Seven Island, kept with it"
+   "confidence": "high",
+   "typicalLevel": null
   },
   {
    "mapFolder": "SevenIsland_House_Room1_Frlg",
    "mapConstant": "MAP_SEVEN_ISLAND_HOUSE_ROOM1",
    "label": "Seven Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 90,
+   "locationIndex": 5,
    "locationLabel": "Seven Island",
-   "anchorLabel": "Trainer Tower",
+   "hops": 0,
    "rule": "sameSection",
    "via": "SevenIsland_Frlg",
-   "hops": 1,
-   "confidence": "medium",
-   "typicalLevel": null,
-   "note": "another floor of Seven Island, kept with it"
+   "confidence": "high",
+   "typicalLevel": null
   },
   {
    "mapFolder": "SevenIsland_House_Room2_Frlg",
    "mapConstant": "MAP_SEVEN_ISLAND_HOUSE_ROOM2",
    "label": "Seven Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 90,
+   "locationIndex": 5,
    "locationLabel": "Seven Island",
-   "anchorLabel": "Trainer Tower",
+   "hops": 0,
    "rule": "sameSection",
    "via": "SevenIsland_Frlg",
-   "hops": 1,
-   "confidence": "medium",
-   "typicalLevel": null,
-   "note": "another floor of Seven Island, kept with it"
+   "confidence": "high",
+   "typicalLevel": null
   },
   {
    "mapFolder": "SevenIsland_Mart_Frlg",
    "mapConstant": "MAP_SEVEN_ISLAND_MART",
    "label": "Seven Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 90,
+   "locationIndex": 5,
    "locationLabel": "Seven Island",
-   "anchorLabel": "Trainer Tower",
+   "hops": 0,
    "rule": "sameSection",
    "via": "SevenIsland_Frlg",
-   "hops": 1,
-   "confidence": "medium",
-   "typicalLevel": null,
-   "note": "another floor of Seven Island, kept with it"
+   "confidence": "high",
+   "typicalLevel": null
   },
   {
    "mapFolder": "SevenIsland_PokemonCenter_1F_Frlg",
    "mapConstant": "MAP_SEVEN_ISLAND_POKEMON_CENTER_1F",
    "label": "Seven Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 90,
+   "locationIndex": 5,
    "locationLabel": "Seven Island",
-   "anchorLabel": "Trainer Tower",
+   "hops": 0,
    "rule": "sameSection",
    "via": "SevenIsland_Frlg",
-   "hops": 1,
-   "confidence": "medium",
-   "typicalLevel": null,
-   "note": "another floor of Seven Island, kept with it"
+   "confidence": "high",
+   "typicalLevel": null
   },
   {
    "mapFolder": "SevenIsland_PokemonCenter_2F_Frlg",
    "mapConstant": "MAP_SEVEN_ISLAND_POKEMON_CENTER_2F",
    "label": "Seven Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 90,
+   "locationIndex": 5,
    "locationLabel": "Seven Island",
-   "anchorLabel": "Trainer Tower",
+   "hops": 0,
    "rule": "sameSection",
    "via": "SevenIsland_Frlg",
-   "hops": 1,
-   "confidence": "medium",
-   "typicalLevel": null,
-   "note": "another floor of Seven Island, kept with it"
+   "confidence": "high",
+   "typicalLevel": null
   },
   {
    "mapFolder": "SevenIsland_SevaultCanyon_House_Frlg",
    "mapConstant": "MAP_SEVEN_ISLAND_SEVAULT_CANYON_HOUSE",
    "label": "Sevault Canyon",
-   "splitIndex": 7,
+   "splitIndex": 8,
    "splitId": "cynthia",
    "splitLabel": "Cynthia Split",
-   "locationRunOrder": 96,
-   "locationIndex": 17,
+   "locationRunOrder": 103,
+   "locationIndex": 2,
    "locationLabel": "Sevault Canyon",
    "hops": 0,
    "rule": "sameSection",
@@ -9230,11 +10049,11 @@
    "mapFolder": "SevenIsland_SevaultCanyon_TanobyKey_Frlg",
    "mapConstant": "MAP_SEVEN_ISLAND_SEVAULT_CANYON_TANOBY_KEY",
    "label": "Tanoby Key",
-   "splitIndex": 7,
+   "splitIndex": 8,
    "splitId": "cynthia",
    "splitLabel": "Cynthia Split",
-   "locationRunOrder": 96,
-   "locationIndex": 17,
+   "locationRunOrder": 103,
+   "locationIndex": 2,
    "locationLabel": "Tanoby Key",
    "anchorLabel": "Sevault Canyon",
    "rule": "adjacent",
@@ -9250,8 +10069,8 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 72,
-   "locationIndex": 4,
+   "locationRunOrder": 79,
+   "locationIndex": 5,
    "locationLabel": "Silph Co.",
    "hops": 0,
    "rule": "sameSection",
@@ -9266,8 +10085,8 @@
    "splitIndex": 6,
    "splitId": "blaine",
    "splitLabel": "Blaine Split",
-   "locationRunOrder": 72,
-   "locationIndex": 4,
+   "locationRunOrder": 79,
+   "locationIndex": 5,
    "locationLabel": "Silph Co.",
    "hops": 0,
    "rule": "sameSection",
@@ -9280,10 +10099,10 @@
    "mapConstant": "MAP_SIX_ISLAND_DOTTED_HOLE_1F",
    "label": "Dotted Hole",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 86,
-   "locationIndex": 7,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 93,
+   "locationIndex": 8,
    "locationLabel": "Dotted Hole",
    "anchorLabel": "Ruin Valley",
    "rule": "adjacent",
@@ -9297,10 +10116,10 @@
    "mapConstant": "MAP_SIX_ISLAND_DOTTED_HOLE_B1F",
    "label": "Dotted Hole",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 86,
-   "locationIndex": 7,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 93,
+   "locationIndex": 8,
    "locationLabel": "Dotted Hole",
    "anchorLabel": "Ruin Valley",
    "rule": "sameSection",
@@ -9315,10 +10134,10 @@
    "mapConstant": "MAP_SIX_ISLAND_DOTTED_HOLE_B2F",
    "label": "Dotted Hole",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 86,
-   "locationIndex": 7,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 93,
+   "locationIndex": 8,
    "locationLabel": "Dotted Hole",
    "anchorLabel": "Ruin Valley",
    "rule": "sameSection",
@@ -9333,10 +10152,10 @@
    "mapConstant": "MAP_SIX_ISLAND_DOTTED_HOLE_B3F",
    "label": "Dotted Hole",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 86,
-   "locationIndex": 7,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 93,
+   "locationIndex": 8,
    "locationLabel": "Dotted Hole",
    "anchorLabel": "Ruin Valley",
    "rule": "sameSection",
@@ -9351,10 +10170,10 @@
    "mapConstant": "MAP_SIX_ISLAND_DOTTED_HOLE_B4F",
    "label": "Dotted Hole",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 86,
-   "locationIndex": 7,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 93,
+   "locationIndex": 8,
    "locationLabel": "Dotted Hole",
    "anchorLabel": "Ruin Valley",
    "rule": "sameSection",
@@ -9369,10 +10188,10 @@
    "mapConstant": "MAP_SIX_ISLAND_DOTTED_HOLE_SAPPHIRE_ROOM",
    "label": "Dotted Hole",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 86,
-   "locationIndex": 7,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 93,
+   "locationIndex": 8,
    "locationLabel": "Dotted Hole",
    "anchorLabel": "Ruin Valley",
    "rule": "sameSection",
@@ -9387,9 +10206,9 @@
    "mapConstant": "MAP_SIX_ISLAND_HARBOR",
    "label": "Six Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 83,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 89,
    "locationIndex": 4,
    "locationLabel": "Six Island",
    "hops": 0,
@@ -9403,9 +10222,9 @@
    "mapConstant": "MAP_SIX_ISLAND_HOUSE",
    "label": "Six Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 83,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 89,
    "locationIndex": 4,
    "locationLabel": "Six Island",
    "hops": 0,
@@ -9419,9 +10238,9 @@
    "mapConstant": "MAP_SIX_ISLAND_MART",
    "label": "Six Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 83,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 89,
    "locationIndex": 4,
    "locationLabel": "Six Island",
    "hops": 0,
@@ -9435,9 +10254,9 @@
    "mapConstant": "MAP_SIX_ISLAND_POKEMON_CENTER_1F",
    "label": "Six Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 83,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 89,
    "locationIndex": 4,
    "locationLabel": "Six Island",
    "hops": 0,
@@ -9451,9 +10270,9 @@
    "mapConstant": "MAP_SIX_ISLAND_POKEMON_CENTER_2F",
    "label": "Six Island",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 83,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 89,
    "locationIndex": 4,
    "locationLabel": "Six Island",
    "hops": 0,
@@ -9467,10 +10286,10 @@
    "mapConstant": "MAP_SIX_ISLAND_WATER_PATH_HOUSE1",
    "label": "Water Path",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 84,
-   "locationIndex": 5,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 91,
+   "locationIndex": 6,
    "locationLabel": "Water Path",
    "hops": 0,
    "rule": "sameSection",
@@ -9483,10 +10302,10 @@
    "mapConstant": "MAP_SIX_ISLAND_WATER_PATH_HOUSE2",
    "label": "Water Path",
    "splitIndex": 7,
-   "splitId": "cynthia",
-   "splitLabel": "Cynthia Split",
-   "locationRunOrder": 84,
-   "locationIndex": 5,
+   "splitId": "giovanni",
+   "splitLabel": "Giovanni Split",
+   "locationRunOrder": 91,
+   "locationIndex": 6,
    "locationLabel": "Water Path",
    "hops": 0,
    "rule": "sameSection",
@@ -9498,11 +10317,11 @@
    "mapFolder": "ThreeIsland_DunsparceTunnel_Frlg",
    "mapConstant": "MAP_THREE_ISLAND_DUNSPARCE_TUNNEL",
    "label": "Three Isle Path",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 15,
-   "locationIndex": 15,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 25,
+   "locationIndex": 9,
    "locationLabel": "Three Isle Path",
    "anchorLabel": "Three Isle Port",
    "rule": "adjacent",
@@ -9515,11 +10334,11 @@
    "mapFolder": "ThreeIsland_Harbor_Frlg",
    "mapConstant": "MAP_THREE_ISLAND_HARBOR",
    "label": "Three Isle Port",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 15,
-   "locationIndex": 15,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 25,
+   "locationIndex": 9,
    "locationLabel": "Three Isle Port",
    "hops": 0,
    "rule": "sameSection",
@@ -9531,11 +10350,11 @@
    "mapFolder": "ThreeIsland_House1_Frlg",
    "mapConstant": "MAP_THREE_ISLAND_HOUSE1",
    "label": "Three Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 16,
-   "locationIndex": 16,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 26,
+   "locationIndex": 10,
    "locationLabel": "Three Island",
    "hops": 0,
    "rule": "sameSection",
@@ -9547,11 +10366,11 @@
    "mapFolder": "ThreeIsland_House2_Frlg",
    "mapConstant": "MAP_THREE_ISLAND_HOUSE2",
    "label": "Three Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 16,
-   "locationIndex": 16,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 26,
+   "locationIndex": 10,
    "locationLabel": "Three Island",
    "hops": 0,
    "rule": "sameSection",
@@ -9563,11 +10382,11 @@
    "mapFolder": "ThreeIsland_House3_Frlg",
    "mapConstant": "MAP_THREE_ISLAND_HOUSE3",
    "label": "Three Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 16,
-   "locationIndex": 16,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 26,
+   "locationIndex": 10,
    "locationLabel": "Three Island",
    "hops": 0,
    "rule": "sameSection",
@@ -9579,11 +10398,11 @@
    "mapFolder": "ThreeIsland_House4_Frlg",
    "mapConstant": "MAP_THREE_ISLAND_HOUSE4",
    "label": "Three Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 16,
-   "locationIndex": 16,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 26,
+   "locationIndex": 10,
    "locationLabel": "Three Island",
    "hops": 0,
    "rule": "sameSection",
@@ -9595,11 +10414,11 @@
    "mapFolder": "ThreeIsland_House5_Frlg",
    "mapConstant": "MAP_THREE_ISLAND_HOUSE5",
    "label": "Three Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 16,
-   "locationIndex": 16,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 26,
+   "locationIndex": 10,
    "locationLabel": "Three Island",
    "hops": 0,
    "rule": "sameSection",
@@ -9611,11 +10430,11 @@
    "mapFolder": "ThreeIsland_Mart_Frlg",
    "mapConstant": "MAP_THREE_ISLAND_MART",
    "label": "Three Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 16,
-   "locationIndex": 16,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 26,
+   "locationIndex": 10,
    "locationLabel": "Three Island",
    "hops": 0,
    "rule": "sameSection",
@@ -9627,11 +10446,11 @@
    "mapFolder": "ThreeIsland_PokemonCenter_1F_Frlg",
    "mapConstant": "MAP_THREE_ISLAND_POKEMON_CENTER_1F",
    "label": "Three Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 16,
-   "locationIndex": 16,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 26,
+   "locationIndex": 10,
    "locationLabel": "Three Island",
    "hops": 0,
    "rule": "sameSection",
@@ -9643,11 +10462,11 @@
    "mapFolder": "ThreeIsland_PokemonCenter_2F_Frlg",
    "mapConstant": "MAP_THREE_ISLAND_POKEMON_CENTER_2F",
    "label": "Three Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 16,
-   "locationIndex": 16,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 26,
+   "locationIndex": 10,
    "locationLabel": "Three Island",
    "hops": 0,
    "rule": "sameSection",
@@ -9659,11 +10478,11 @@
    "mapFolder": "TrainerTower_1F_Frlg",
    "mapConstant": "MAP_TRAINER_TOWER_1F",
    "label": "Trainer Tower",
-   "splitIndex": 7,
+   "splitIndex": 8,
    "splitId": "cynthia",
    "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "locationRunOrder": 102,
+   "locationIndex": 1,
    "locationLabel": "Trainer Tower",
    "hops": 0,
    "rule": "sameSection",
@@ -9675,11 +10494,11 @@
    "mapFolder": "TrainerTower_2F_Frlg",
    "mapConstant": "MAP_TRAINER_TOWER_2F",
    "label": "Trainer Tower",
-   "splitIndex": 7,
+   "splitIndex": 8,
    "splitId": "cynthia",
    "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "locationRunOrder": 102,
+   "locationIndex": 1,
    "locationLabel": "Trainer Tower",
    "hops": 0,
    "rule": "sameSection",
@@ -9691,11 +10510,11 @@
    "mapFolder": "TrainerTower_3F_Frlg",
    "mapConstant": "MAP_TRAINER_TOWER_3F",
    "label": "Trainer Tower",
-   "splitIndex": 7,
+   "splitIndex": 8,
    "splitId": "cynthia",
    "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "locationRunOrder": 102,
+   "locationIndex": 1,
    "locationLabel": "Trainer Tower",
    "hops": 0,
    "rule": "sameSection",
@@ -9707,11 +10526,11 @@
    "mapFolder": "TrainerTower_4F_Frlg",
    "mapConstant": "MAP_TRAINER_TOWER_4F",
    "label": "Trainer Tower",
-   "splitIndex": 7,
+   "splitIndex": 8,
    "splitId": "cynthia",
    "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "locationRunOrder": 102,
+   "locationIndex": 1,
    "locationLabel": "Trainer Tower",
    "hops": 0,
    "rule": "sameSection",
@@ -9723,11 +10542,11 @@
    "mapFolder": "TrainerTower_5F_Frlg",
    "mapConstant": "MAP_TRAINER_TOWER_5F",
    "label": "Trainer Tower",
-   "splitIndex": 7,
+   "splitIndex": 8,
    "splitId": "cynthia",
    "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "locationRunOrder": 102,
+   "locationIndex": 1,
    "locationLabel": "Trainer Tower",
    "hops": 0,
    "rule": "sameSection",
@@ -9739,11 +10558,11 @@
    "mapFolder": "TrainerTower_6F_Frlg",
    "mapConstant": "MAP_TRAINER_TOWER_6F",
    "label": "Trainer Tower",
-   "splitIndex": 7,
+   "splitIndex": 8,
    "splitId": "cynthia",
    "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "locationRunOrder": 102,
+   "locationIndex": 1,
    "locationLabel": "Trainer Tower",
    "hops": 0,
    "rule": "sameSection",
@@ -9755,11 +10574,11 @@
    "mapFolder": "TrainerTower_7F_Frlg",
    "mapConstant": "MAP_TRAINER_TOWER_7F",
    "label": "Trainer Tower",
-   "splitIndex": 7,
+   "splitIndex": 8,
    "splitId": "cynthia",
    "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "locationRunOrder": 102,
+   "locationIndex": 1,
    "locationLabel": "Trainer Tower",
    "hops": 0,
    "rule": "sameSection",
@@ -9771,11 +10590,11 @@
    "mapFolder": "TrainerTower_8F_Frlg",
    "mapConstant": "MAP_TRAINER_TOWER_8F",
    "label": "Trainer Tower",
-   "splitIndex": 7,
+   "splitIndex": 8,
    "splitId": "cynthia",
    "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "locationRunOrder": 102,
+   "locationIndex": 1,
    "locationLabel": "Trainer Tower",
    "hops": 0,
    "rule": "sameSection",
@@ -9787,11 +10606,11 @@
    "mapFolder": "TrainerTower_Elevator_Frlg",
    "mapConstant": "MAP_TRAINER_TOWER_ELEVATOR",
    "label": "Trainer Tower",
-   "splitIndex": 7,
+   "splitIndex": 8,
    "splitId": "cynthia",
    "splitLabel": "Cynthia Split",
-   "locationRunOrder": 95,
-   "locationIndex": 16,
+   "locationRunOrder": 102,
+   "locationIndex": 1,
    "locationLabel": "Trainer Tower",
    "hops": 0,
    "rule": "sameSection",
@@ -9803,11 +10622,11 @@
    "mapFolder": "TwoIsland_CapeBrink_House_Frlg",
    "mapConstant": "MAP_TWO_ISLAND_CAPE_BRINK_HOUSE",
    "label": "Cape Brink",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 14,
-   "locationIndex": 14,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 24,
+   "locationIndex": 8,
    "locationLabel": "Cape Brink",
    "hops": 0,
    "rule": "sameSection",
@@ -9819,11 +10638,11 @@
    "mapFolder": "TwoIsland_Harbor_Frlg",
    "mapConstant": "MAP_TWO_ISLAND_HARBOR",
    "label": "Two Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 13,
-   "locationIndex": 13,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 23,
+   "locationIndex": 7,
    "locationLabel": "Two Island",
    "hops": 0,
    "rule": "sameSection",
@@ -9835,11 +10654,11 @@
    "mapFolder": "TwoIsland_House_Frlg",
    "mapConstant": "MAP_TWO_ISLAND_HOUSE",
    "label": "Two Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 13,
-   "locationIndex": 13,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 23,
+   "locationIndex": 7,
    "locationLabel": "Two Island",
    "hops": 0,
    "rule": "sameSection",
@@ -9851,11 +10670,11 @@
    "mapFolder": "TwoIsland_JoyfulGameCorner_Frlg",
    "mapConstant": "MAP_TWO_ISLAND_JOYFUL_GAME_CORNER",
    "label": "Two Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 13,
-   "locationIndex": 13,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 23,
+   "locationIndex": 7,
    "locationLabel": "Two Island",
    "hops": 0,
    "rule": "sameSection",
@@ -9867,11 +10686,11 @@
    "mapFolder": "TwoIsland_PokemonCenter_1F_Frlg",
    "mapConstant": "MAP_TWO_ISLAND_POKEMON_CENTER_1F",
    "label": "Two Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 13,
-   "locationIndex": 13,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 23,
+   "locationIndex": 7,
    "locationLabel": "Two Island",
    "hops": 0,
    "rule": "sameSection",
@@ -9883,11 +10702,11 @@
    "mapFolder": "TwoIsland_PokemonCenter_2F_Frlg",
    "mapConstant": "MAP_TWO_ISLAND_POKEMON_CENTER_2F",
    "label": "Two Island",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 13,
-   "locationIndex": 13,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 23,
+   "locationIndex": 7,
    "locationLabel": "Two Island",
    "hops": 0,
    "rule": "sameSection",
@@ -9902,7 +10721,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 49,
+   "locationRunOrder": 55,
    "locationIndex": 8,
    "locationLabel": "Underground Path E-W",
    "hops": 0,
@@ -9918,7 +10737,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 38,
+   "locationRunOrder": 44,
    "locationIndex": 5,
    "locationLabel": "Underground Path N-S",
    "hops": 0,
@@ -9934,7 +10753,7 @@
    "splitIndex": 3,
    "splitId": "jasmine",
    "splitLabel": "Jasmine Split",
-   "locationRunOrder": 38,
+   "locationRunOrder": 44,
    "locationIndex": 5,
    "locationLabel": "Underground Path N-S",
    "hops": 0,
@@ -9950,7 +10769,7 @@
    "splitIndex": 4,
    "splitId": "erika",
    "splitLabel": "Erika Split",
-   "locationRunOrder": 49,
+   "locationRunOrder": 55,
    "locationIndex": 8,
    "locationLabel": "Underground Path E-W",
    "hops": 0,
@@ -9963,11 +10782,11 @@
    "mapFolder": "VermilionCity_Gym_Frlg",
    "mapConstant": "MAP_VERMILION_CITY_GYM",
    "label": "Vermilion City",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 8,
-   "locationIndex": 8,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 18,
+   "locationIndex": 2,
    "locationLabel": "Vermilion City",
    "hops": 0,
    "rule": "sameSection",
@@ -9979,11 +10798,11 @@
    "mapFolder": "VermilionCity_House1_Frlg",
    "mapConstant": "MAP_VERMILION_CITY_HOUSE1",
    "label": "Vermilion City",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 8,
-   "locationIndex": 8,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 18,
+   "locationIndex": 2,
    "locationLabel": "Vermilion City",
    "hops": 0,
    "rule": "sameSection",
@@ -9995,11 +10814,11 @@
    "mapFolder": "VermilionCity_House2_Frlg",
    "mapConstant": "MAP_VERMILION_CITY_HOUSE2",
    "label": "Vermilion City",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 8,
-   "locationIndex": 8,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 18,
+   "locationIndex": 2,
    "locationLabel": "Vermilion City",
    "hops": 0,
    "rule": "sameSection",
@@ -10011,11 +10830,11 @@
    "mapFolder": "VermilionCity_House3_Frlg",
    "mapConstant": "MAP_VERMILION_CITY_HOUSE3",
    "label": "Vermilion City",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 8,
-   "locationIndex": 8,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 18,
+   "locationIndex": 2,
    "locationLabel": "Vermilion City",
    "hops": 0,
    "rule": "sameSection",
@@ -10027,11 +10846,11 @@
    "mapFolder": "VermilionCity_Mart_Frlg",
    "mapConstant": "MAP_VERMILION_CITY_MART",
    "label": "Vermilion City",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 8,
-   "locationIndex": 8,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 18,
+   "locationIndex": 2,
    "locationLabel": "Vermilion City",
    "hops": 0,
    "rule": "sameSection",
@@ -10043,11 +10862,11 @@
    "mapFolder": "VermilionCity_PokemonCenter_1F_Frlg",
    "mapConstant": "MAP_VERMILION_CITY_POKEMON_CENTER_1F",
    "label": "Vermilion City",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 8,
-   "locationIndex": 8,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 18,
+   "locationIndex": 2,
    "locationLabel": "Vermilion City",
    "hops": 0,
    "rule": "sameSection",
@@ -10059,11 +10878,11 @@
    "mapFolder": "VermilionCity_PokemonCenter_2F_Frlg",
    "mapConstant": "MAP_VERMILION_CITY_POKEMON_CENTER_2F",
    "label": "Vermilion City",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 8,
-   "locationIndex": 8,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 18,
+   "locationIndex": 2,
    "locationLabel": "Vermilion City",
    "hops": 0,
    "rule": "sameSection",
@@ -10075,11 +10894,11 @@
    "mapFolder": "VermilionCity_PokemonFanClub_Frlg",
    "mapConstant": "MAP_VERMILION_CITY_POKEMON_FAN_CLUB",
    "label": "Vermilion City",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 8,
-   "locationIndex": 8,
+   "splitIndex": 1,
+   "splitId": "bugsy",
+   "splitLabel": "Bugsy Split",
+   "locationRunOrder": 18,
+   "locationIndex": 2,
    "locationLabel": "Vermilion City",
    "hops": 0,
    "rule": "sameSection",
@@ -10092,10 +10911,10 @@
    "mapConstant": "MAP_VIRIDIAN_CITY_HOUSE",
    "label": "Viridian City",
    "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 3,
-   "locationIndex": 3,
+   "splitId": "brock",
+   "splitLabel": "Brock Split",
+   "locationRunOrder": 2,
+   "locationIndex": 2,
    "locationLabel": "Viridian City",
    "hops": 0,
    "rule": "sameSection",
@@ -10108,10 +10927,10 @@
    "mapConstant": "MAP_VIRIDIAN_CITY_MART",
    "label": "Viridian City",
    "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 3,
-   "locationIndex": 3,
+   "splitId": "brock",
+   "splitLabel": "Brock Split",
+   "locationRunOrder": 2,
+   "locationIndex": 2,
    "locationLabel": "Viridian City",
    "hops": 0,
    "rule": "sameSection",
@@ -10124,10 +10943,10 @@
    "mapConstant": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
    "label": "Viridian City",
    "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 3,
-   "locationIndex": 3,
+   "splitId": "brock",
+   "splitLabel": "Brock Split",
+   "locationRunOrder": 2,
+   "locationIndex": 2,
    "locationLabel": "Viridian City",
    "hops": 0,
    "rule": "sameSection",
@@ -10140,26 +10959,10 @@
    "mapConstant": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_2F",
    "label": "Viridian City",
    "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 3,
-   "locationIndex": 3,
-   "locationLabel": "Viridian City",
-   "hops": 0,
-   "rule": "sameSection",
-   "via": "ViridianCity_Frlg",
-   "confidence": "high",
-   "typicalLevel": null
-  },
-  {
-   "mapFolder": "ViridianCity_School_Frlg",
-   "mapConstant": "MAP_VIRIDIAN_CITY_SCHOOL",
-   "label": "Viridian City",
-   "splitIndex": 0,
-   "splitId": "falkner",
-   "splitLabel": "Falkner Split",
-   "locationRunOrder": 3,
-   "locationIndex": 3,
+   "splitId": "brock",
+   "splitLabel": "Brock Split",
+   "locationRunOrder": 2,
+   "locationIndex": 2,
    "locationLabel": "Viridian City",
    "hops": 0,
    "rule": "sameSection",
@@ -10183,15 +10986,15 @@
   }
  ],
  "counts": {
-  "splits": 10,
-  "locations": 111,
-  "mapsClaimed": 199,
-  "levelCapSites": 24,
-  "encounterMapsFireRed": 134,
-  "unclaimedEncounterMaps": 13,
-  "derivedMaps": 218,
-  "derivedEncounterMaps": 13,
+  "splits": 11,
+  "locations": 119,
+  "mapsClaimed": 206,
+  "levelCapSites": 27,
+  "encounterMapsFireRed": 137,
+  "unclaimedEncounterMaps": 12,
+  "derivedMaps": 217,
+  "derivedEncounterMaps": 12,
   "unplacedEncounterMaps": 0,
-  "deadEncounterTablesSkipped": 6
+  "deadEncounterTablesSkipped": 3
  }
 }

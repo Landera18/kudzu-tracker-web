@@ -1,4 +1,4 @@
-/* Checks for the switch-in predictor's port of GetBestMonIntegrated.
+/* Checks for the switch-in predictor's port of GetBestMonNull (Pokémon Null's switch-in table).
  *
  *   node js/calc_ui/kudzu_ai/kudzu_ai_switch.test.js
  *
@@ -24,76 +24,66 @@ function check(name, got, want) {
     if (!ok) failures++;
 }
 
-console.log("CanSwitchinWin1v1:");
-// (hitsToKOAI, hitsToKOPlayer, isSwitchinFirst, isFreeSwitch)
-check("the player cannot hurt it at all", S._canWin1v1(0, 3, false, true), true);
-check("it cannot hurt the player", S._canWin1v1(3, 0, true, true), false);
-check("neither can hurt the other", S._canWin1v1(0, 0, true, true), false);
-check("free switch, equal hits, moves first", S._canWin1v1(2, 2, true, true), true);
-check("free switch, equal hits, moves second", S._canWin1v1(2, 2, false, true), false);
-check("free switch, takes one more hit than it needs", S._canWin1v1(3, 2, false, true), true);
-check("mid-battle, one extra hit, moves first", S._canWin1v1(3, 2, true, false), true);
-check("mid-battle, one extra hit, moves second", S._canWin1v1(3, 2, false, false), false);
-check("mid-battle, two extra hits, moves second", S._canWin1v1(4, 2, false, false), true);
-check("mid-battle, equal hits, moves first", S._canWin1v1(2, 2, true, false), false);
+console.log("Null's switch-in table (scoreOf):");
+// a = what analyse() reads: hitsAI = your hits to KO it (0: you can't hurt it), bestHits = its fewest hits on you
+// (0: it can't KO you), faster = it moves first with that attack, ohko / ohkoFast = it OHKOs you (moving first)
+function an(o) { return Object.assign({ hitsAI: 3, bestHits: 0, faster: false, ohko: false, ohkoFast: false, bestDamage: 0, special: null }, o); }
+function sc(o, free) { return S._scoreOf(an(o), free !== false).score; }
+check("+5 outspeeds and OHKOs", sc({ ohko: true, ohkoFast: true, bestHits: 1, faster: true }), 5);
+check("+4 OHKOs moving second", sc({ ohko: true, bestHits: 1, hitsAI: 2 }), 4);
+check("+4 OHKOs moving second, even if you OHKO it first (as in Null)", sc({ ohko: true, bestHits: 1, hitsAI: 1 }), 4);
+check("a Support's reason mentions the +2 chance, its score doesn't move", [sc({ support: true, faster: true }), /one time in ten/.test(S._scoreOf(an({ support: true, faster: true }), true).why)], [1, true]);
+check("no Support note at -1", /one time in ten/.test(S._scoreOf(an({ support: true, hitsAI: 1 }), true).why), false);
+check("+3 outspeeds and KOs in no more hits than you need", [sc({ faster: true, bestHits: 2, hitsAI: 2 }), sc({ faster: true, bestHits: 2, hitsAI: 3 })], [3, 3]);
+check("+1 outspeeds but needs more hits than you", sc({ faster: true, bestHits: 3, hitsAI: 2 }), 1);
+check("+2 moves second and KOs in fewer hits", sc({ bestHits: 2, hitsAI: 3 }), 2);
+check("0 moves second and needs as many hits as you", sc({ bestHits: 2, hitsAI: 2 }), 0);
+check("-1 moves second and you OHKO it", sc({ bestHits: 3, hitsAI: 1 }), -1);
+check("you can't hurt it: it wins any race it can start", [sc({ faster: true, bestHits: 5, hitsAI: 0 }), sc({ bestHits: 5, hitsAI: 0 })], [3, 2]);
+check("it can't KO you at all: only its speed counts", [sc({ faster: true, hitsAI: 0 }), sc({ hitsAI: 4 })], [1, 0]);
+check("Imposter Ditto +3, Wynaut / Wobbuffet +2, Palafin (Zero) +4",
+    [sc({ special: { score: 3, why: "" }, hitsAI: 1 }), sc({ special: { score: 2, why: "" } }), sc({ special: { score: 4, why: "" } })], [3, 2, 4]);
+check("mid-battle: -2 when your hit on the way in OHKOs it", sc({ ohko: true, ohkoFast: true, bestHits: 1, faster: true, hitsAI: 1 }, false), 3);
+check("mid-battle: -1 when it moves second and your hit 2HKOs it", sc({ bestHits: 1, ohko: true, hitsAI: 2 }, false), 3);
+check("after a KO there is no switch-in hit", sc({ bestHits: 2, hitsAI: 2, faster: true }), 3);
 
-console.log("category priority and tie-breaks:");
-function cand(o) { return Object.assign({ hitsAI: 2, matchup: 2 }, o); }
-function res(cats, maxDamage) { var c = {}; cats.forEach(function (k) { c[k] = 1; }); return { cats: c, maxDamage: maxDamage || 0 }; }
-var three = [cand({}), cand({}), cand({})];
-check("a trapper outranks a revenge killer",
-    S._pick([res(["revengeFast"]), res(["trapper"]), res(["revengeFast"])], three, true), { index: 1, cat: "trapper" });
-check("revenge killers: the LAST in party order goes out",
-    S._pick([res(["revengeFast"]), res(["revengeFast"]), res(["generic"])], three, true), { index: 1, cat: "revengeFast" });
-check("a fast OHKO outranks a slow one",
-    S._pick([res(["revengeFast"]), res([]), res(["revengeSlow"])], three, true), { index: 0, cat: "revengeFast" });
-check("a slow OHKO outranks a fast 2HKO",
-    S._pick([res(["threatenFast"]), res(["revengeSlow"]), res([])], three, true), { index: 1, cat: "revengeSlow" });
-check("type matchup: the BEST resist, not the last",
-    S._pick([res(["typeMatchup"]), res(["typeMatchup"]), res(["typeMatchup"])],
-        [cand({ matchup: 1 }), cand({ matchup: 0.5 }), cand({ matchup: 1.5 })], true), { index: 1, cat: "typeMatchup" });
-check("type matchup tie: the earliest slot keeps it",
-    S._pick([res(["typeMatchup"]), res(["typeMatchup"])], [cand({ matchup: 1 }), cand({ matchup: 1 })], true), { index: 0, cat: "typeMatchup" });
-check("a resist with a super-effective move outranks a plain resist",
-    S._pick([res(["typeMatchup"]), res(["typeMatchup", "typeEffective"])],
-        [cand({ matchup: 0.5 }), cand({ matchup: 1.5 })], true), { index: 1, cat: "typeEffective" });
-check("best damage: the highest roll",
-    S._pick([res(["damage"], 40), res(["damage"], 90), res(["damage"], 60)], three, true), { index: 1, cat: "damage" });
-check("after a KO, nobody qualifies: the last healthy one",
-    S._pick([res([]), res([]), res([])], three, true), { index: 2, cat: "fallback" });
-check("mid-battle ignores revenge killers entirely",
-    S._pick([res(["revengeFast"]), res(["generic"]), res([])], three, false), { index: 1, cat: "generic" });
-check("mid-battle: the defensive pick is the one that takes the most hits",
-    S._pick([res(["defensive"]), res(["defensive"])], [cand({ hitsAI: 4 }), cand({ hitsAI: 6 })], false), { index: 1, cat: "defensive" });
-check("mid-battle, nobody qualifies: it stays in",
-    S._pick([res(["damage"], 50), res([])], three.slice(0, 2), false), { index: -1, cat: "none" });
+console.log("Support check (IsSupportMoveset):");
+function mv(name, pow, e, fx) { return { present: true, name: name, d: { pow: pow, e: e || "HIT", fx: fx || [] } }; }
+function sup(moves, ability) { return S._isSupport({ ability: ability || "Overgrow", moves: moves }); }
+var growl = mv("Growl", 0, "ATTACK_DOWN"), toxic = mv("Toxic", 0, "NON_VOLATILE_STATUS"), rocks = mv("Stealth Rock", 0, "STEALTH_ROCK");
+check("one weak attack and Growl is not a Support (an early-game mon)", sup([mv("Scratch", 40), growl]), false);
+check("one weak attack and a real support move is", sup([mv("Scratch", 40), toxic]), true);
+check("no attacks and a hazard is", sup([rocks]), true);
+check("two attacks are not, even with a support move", sup([mv("Scratch", 40), mv("Ember", 40), toxic]), false);
+check("an attack above 75 power disqualifies", sup([mv("Flamethrower", 90), toxic]), false);
+check("utility attacks don't count as attacks", sup([mv("Knock Off", 65), mv("Scratch", 40), toxic]), true);
+check("a guaranteed Speed drop doesn't count as an attack", sup([mv("Rock Tomb", 60, "HIT", [["SPD_MINUS_1", 100, false]]), mv("Scratch", 40), toxic]), true);
+check("a 10% Speed drop does", sup([mv("Bubble Beam", 65, "HIT", [["SPD_MINUS_1", 10, false]]), mv("Scratch", 40), toxic]), false);
+check("Imposter is never a Support", sup([toxic], "Imposter"), false);
 
-console.log("one pass over a candidate's moves:");
-function mv(o) {
-    return Object.assign({ status: false, rolls: [0], first: false, firstPri: false, batonPass: false,
-        explosion: false, superEffective: false, endure: false }, o);
+console.log("who comes in (pick):");
+// candidates are in party order; scores come from scoreOf
+function pk(scores, cands, free, optional) {
+    cands = cands || scores.map(function () { return an({}); });
+    return S._pick(cands, scores.map(function (s) { return { score: s, why: "" }; }), free !== false, !!optional).index;
 }
-var first = function () { return 0; };          // always the lowest roll
-var a = { free: true, hitsAI: 3, hitsAIPri: 0, matchup: 2, traps: false, moves: [mv({ rolls: [120, 130], first: true })] };
-check("an OHKO from a faster bench Pokémon is a fast revenge kill",
-    Object.keys(S._categorise(a, 100, first).cats).sort(), ["damage", "generic", "revengeFast", "threatenFast"]);
-a.moves = [mv({ rolls: [50, 55], first: false })];
-check("exactly half the player's HP threatens a 2HKO (odd HP rounds up)",
-    [!!S._categorise(a, 100, first).cats.threatenSlow, !!S._categorise(a, 101, first).cats.threatenSlow], [true, false]);
-a.moves = [mv({ rolls: [80], explosion: true, first: true })];
-check("an Explosion that does not OHKO is not counted as damage at all",
-    Object.keys(S._categorise(a, 100, first).cats).sort(), ["generic"]);
-a.moves = [mv({ rolls: [100], first: true, endure: true })];
-check("Focus Sash / Sturdy on the player turns a one-hit KO into two hits",
-    !!S._categorise({ free: true, hitsAI: 1, hitsAIPri: 0, matchup: 2, traps: false, moves: a.moves }, 100, first).cats.generic, false);
-a = { free: true, hitsAI: 1, hitsAIPri: 0, matchup: 2, traps: false, moves: [mv({ rolls: [30], first: true })] };
-check("a bench Pokémon that dies to one hit is not even a damage pick",
-    Object.keys(S._categorise(a, 100, first).cats), []);
-a = { free: true, hitsAI: 3, hitsAIPri: 1, matchup: 2, traps: false, moves: [mv({ rolls: [60], first: true, firstPri: false })] };
-check("it must also win against the player's best PRIORITY move",
-    !!S._categorise(a, 100, first).cats.generic, false);
-a = { free: true, hitsAI: 3, hitsAIPri: 0, matchup: 2, traps: true, moves: [mv({ status: true, rolls: [0] }), mv({ rolls: [60], first: true })] };
-check("a trapper needs a damaging move that wins the 1v1", !!S._categorise(a, 100, first).cats.trapper, true);
+check("the highest score comes in", pk([1, 5, 3]), 1);
+check("a tie goes to the one furthest down the party", pk([5, 3, 5, 2]), 2);
+check("after a KO with nothing above 0: the most damage without being OHKO'd",
+    pk([0, -1, 0], [an({ bestDamage: 40, hitsAI: 2 }), an({ bestDamage: 90, hitsAI: 1 }), an({ bestDamage: 60, hitsAI: 3 })]), 2);
+check("after a KO with everyone OHKO'd: the most damage of all",
+    pk([-1, -1], [an({ bestDamage: 70, hitsAI: 1 }), an({ bestDamage: 30, hitsAI: 1 })]), 0);
+check("equal damage in the fallback: the one furthest down", pk([0, 0], [an({ bestDamage: 50 }), an({ bestDamage: 50 })]), 1);
+check("a mid-battle switch it may skip: nobody at 0 or more, it stays in", pk([-1, -2], null, false, true), -1);
+check("a mid-battle switch at 0 goes ahead, furthest down first", pk([0, -1, 0], null, false, true), 2);
+check("a forced mid-battle switch takes the best even below 0", pk([-2, -1], null, false, false), 1);
+
+console.log("its hits on you (hitsToKOPlayer):");
+var tackle = { d: { e: "HIT" } }, fang = { d: { e: "FIXED_PERCENT_DAMAGE" } };
+check("no damage, no hits", S._hitsToKOPlayer(0, 100, tackle, false), 0);
+check("hits round up", [S._hitsToKOPlayer(50, 100, tackle, false), S._hitsToKOPlayer(49, 100, tackle, false)], [2, 3]);
+check("Focus Sash / Sturdy turn a one-hit KO into two", S._hitsToKOPlayer(120, 100, tackle, true), 2);
+check("Super Fang and friends never add up to a KO", [S._hitsToKOPlayer(50, 100, fang, false), S._hitsToKOPlayer(100, 100, fang, false)], [100, 1]);
 
 console.log("GetSwitchinWeatherImpact:");
 // 160 max HP, so a sixteenth is 10 and an eighth is 20; positive is damage, negative is healing

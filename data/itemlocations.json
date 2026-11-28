@@ -1125,8 +1125,8 @@
   "mapConstant": "MAP_ROUTE17",
   "mapName": "Route 17",
   "regionMapSection": "MAPSEC_ROUTE_17",
-  "x": 16,
-  "y": 161,
+  "x": 17,
+  "y": 28,
   "elevation": 3,
   "localId": "ROUTE17LANSAT",
   "script": "BerryTreeScript",
@@ -1166,8 +1166,8 @@
   "mapConstant": "MAP_ROUTE17",
   "mapName": "Route 17",
   "regionMapSection": "MAPSEC_ROUTE_17",
-  "x": 8,
-  "y": 161,
+  "x": 19,
+  "y": 28,
   "elevation": 3,
   "localId": null,
   "script": "BerryTreeScript",
@@ -1207,8 +1207,8 @@
   "mapConstant": "MAP_ROUTE17",
   "mapName": "Route 17",
   "regionMapSection": "MAPSEC_ROUTE_17",
-  "x": 16,
-  "y": 163,
+  "x": 15,
+  "y": 28,
   "elevation": 3,
   "localId": "ROUTE17PAYAPA",
   "script": "BerryTreeScript",
@@ -1535,8 +1535,8 @@
   "mapConstant": "MAP_ROUTE2",
   "mapName": "Route 2",
   "regionMapSection": "MAPSEC_ROUTE_2",
-  "x": 18,
-  "y": 3,
+  "x": 2,
+  "y": 60,
   "elevation": 3,
   "localId": "ROUTE2ORAN1",
   "script": "BerryTreeScript",
@@ -1576,8 +1576,8 @@
   "mapConstant": "MAP_ROUTE2",
   "mapName": "Route 2",
   "regionMapSection": "MAPSEC_ROUTE_2",
-  "x": 19,
-  "y": 3,
+  "x": 2,
+  "y": 58,
   "elevation": 3,
   "localId": "ROUTE2CHERI1",
   "script": "BerryTreeScript",
@@ -1617,8 +1617,8 @@
   "mapConstant": "MAP_ROUTE2",
   "mapName": "Route 2",
   "regionMapSection": "MAPSEC_ROUTE_2",
-  "x": 20,
-  "y": 3,
+  "x": 2,
+  "y": 56,
   "elevation": 3,
   "localId": "ROUTE2ORAN2",
   "script": "BerryTreeScript",
@@ -1658,8 +1658,8 @@
   "mapConstant": "MAP_ROUTE2",
   "mapName": "Route 2",
   "regionMapSection": "MAPSEC_ROUTE_2",
-  "x": 21,
-  "y": 3,
+  "x": 2,
+  "y": 62,
   "elevation": 3,
   "localId": "ROUTE2PECHA1",
   "script": "BerryTreeScript",
@@ -4148,14 +4148,9 @@
   "script": "ConsumablesClerk_ConfirmPurchase",
   "yields": null,
   "possibleItems": [
-   "ITEM_EJECT_BUTTON",
-   "ITEM_EJECT_PACK",
    "ITEM_RED_CARD",
-   "ITEM_FOCUS_SASH",
    "ITEM_ADRENALINE_ORB",
    "ITEM_MENTAL_HERB",
-   "ITEM_POWER_HERB",
-   "ITEM_WHITE_HERB",
    "ITEM_ROOM_SERVICE",
    "ITEM_BLUNDER_POLICY",
    "ITEM_THROAT_SPRAY",
@@ -4163,7 +4158,6 @@
    "ITEM_CELL_BATTERY",
    "ITEM_LUMINOUS_MOSS",
    "ITEM_SNOWBALL",
-   "ITEM_AIR_BALLOON",
    "ITEM_LIECHI_BERRY",
    "ITEM_GANLON_BERRY",
    "ITEM_APICOT_BERRY",
@@ -4180,141 +4174,6 @@
   "stock": null,
   "berryTree": null,
   "gate": [
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_EjectButton",
-    "line": 506,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_SEVEN_ISLAND_SEVAULT_CANYON_EJECT_BUTTON"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_EjectPack",
-    "line": 522,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_FIVE_ISLAND_ROCKET_WAREHOUSE_EJECT_PACK"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_RedCard",
-    "line": 538,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_FIVE_ISLAND_LOST_CAVE_ROOM11_RED_CARD"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_FocusSash",
-    "line": 554,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_VICTORY_ROAD_1F_FOCUS_SASH"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_AdrenalineOrb",
-    "line": 570,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_SSANNE_B1F_ROOM3_ADRENALINE_ORB"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_MentalHerb",
-    "line": 586,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_VIRIDIAN_FOREST_MENTAL_HERB"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_PowerHerb",
-    "line": 602,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_THREE_ISLAND_BERRY_FOREST_POWER_HERB"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_WhiteHerb",
-    "line": 618,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_THREE_ISLAND_BERRY_FOREST_WHITE_HERB"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_RoomService",
-    "line": 634,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_POKEMON_MANSION_1F_ROOM_SERVICE"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_BlunderPolicy",
-    "line": 650,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_SILPH_CO_5F_BLUNDER_POLICY"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_ThroatSpray",
-    "line": 666,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_FIVE_ISLAND_LOST_CAVE_ROOM12_THROAT_SPRAY"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_AbsorbBulb",
-    "line": 682,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDDEN_ITEM_TWO_ISLAND_CAPE_BRINK_ABSORB_BULB"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_CellBattery",
-    "line": 698,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_POWER_PLANT_CELL_BATTERY"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_LuminousMoss",
-    "line": 714,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_CERULEAN_CAVE_1F_LUMINOUS_MOSS"
-    ]
-   },
-   {
-    "relation": "notTakenBeforeJump",
-    "script": "CeladonCity_GameCorner_PrizeRoom_Item_Snowball",
-    "line": 730,
-    "op": "goto_if_set",
-    "args": [
-     "FLAG_HIDE_ROCK_TUNNEL_B1F_SNOWBALL"
-    ]
-   },
    {
     "relation": "precedesInScript",
     "script": "ConsumablesClerk_ConfirmPurchase",
@@ -4354,7 +4213,7 @@
   "note": "item is whatever VAR_TEMP_1 holds at runtime (prize counter, vending machine, trade or reward)"
  },
  {
-  "id": "dynamic_gift:CeladonCity_GameCorner_PrizeRoom_Frlg:TMClerk_ConfirmPurchase@80",
+  "id": "dynamic_gift:CeladonCity_GameCorner_PrizeRoom_Frlg:TMClerk_ConfirmPurchase@194",
   "kind": "dynamic_gift",
   "stableId": false,
   "autoCheckable": false,
@@ -4436,7 +4295,7 @@
    {
     "relation": "precedesInScript",
     "script": "TMClerk_ConfirmPurchase",
-    "line": 68,
+    "line": 182,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4446,7 +4305,7 @@
    {
     "relation": "precedesInScript",
     "script": "TMClerk_ConfirmPurchase",
-    "line": 72,
+    "line": 186,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4456,7 +4315,7 @@
    {
     "relation": "precedesInScript",
     "script": "TMClerk_ConfirmPurchase",
-    "line": 76,
+    "line": 190,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4467,12 +4326,12 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.inc",
-   "line": 80
+   "line": 194
   },
   "note": "item is whatever VAR_TEMP_1 holds at runtime (prize counter, vending machine, trade or reward)"
  },
  {
-  "id": "dynamic_gift:CeladonCity_GameCorner_PrizeRoom_Frlg:MegaStoneClerk_ConfirmPurchase@108",
+  "id": "dynamic_gift:CeladonCity_GameCorner_PrizeRoom_Frlg:MegaStoneClerk_ConfirmPurchase@222",
   "kind": "dynamic_gift",
   "stableId": false,
   "autoCheckable": false,
@@ -4504,7 +4363,6 @@
    "ITEM_MANECTITE",
    "ITEM_AGGRONITE",
    "ITEM_EXCADRITE",
-   "ITEM_DRAGALGITE",
    "ITEM_MAWILITE",
    "ITEM_MEDICHAMITE",
    "ITEM_LOPUNNITE",
@@ -4523,7 +4381,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_AbsoliteZ",
-    "line": 2540,
+    "line": 2396,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4533,7 +4391,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_GarchompiteZ",
-    "line": 2556,
+    "line": 2412,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4543,7 +4401,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_LucarioniteZ",
-    "line": 2572,
+    "line": 2428,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4553,7 +4411,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_Lucarionite",
-    "line": 2588,
+    "line": 2444,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4563,7 +4421,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_Baxcalibrite",
-    "line": 2604,
+    "line": 2460,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4573,7 +4431,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_Salamencite",
-    "line": 2620,
+    "line": 2476,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4583,7 +4441,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_Metagrossite",
-    "line": 2636,
+    "line": 2492,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4593,7 +4451,7 @@
    {
     "relation": "precedesInScript",
     "script": "MegaStoneClerk_ConfirmPurchase",
-    "line": 96,
+    "line": 210,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4603,7 +4461,7 @@
    {
     "relation": "precedesInScript",
     "script": "MegaStoneClerk_ConfirmPurchase",
-    "line": 100,
+    "line": 214,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4613,7 +4471,7 @@
    {
     "relation": "precedesInScript",
     "script": "MegaStoneClerk_ConfirmPurchase",
-    "line": 104,
+    "line": 218,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4624,7 +4482,7 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.inc",
-   "line": 108
+   "line": 222
   },
   "note": "item is whatever VAR_TEMP_1 holds at runtime (prize counter, vending machine, trade or reward)"
  },
@@ -4815,46 +4673,6 @@
    "line": 65
   },
   "note": "item is whatever VAR_0x8008 holds at runtime (prize counter, vending machine, trade or reward)"
- },
- {
-  "id": "FLAG_UNLOCKED_ITEM_EXCHANGE_SET2",
-  "kind": "dynamic_gift",
-  "stableId": true,
-  "autoCheckable": true,
-  "flag": "FLAG_UNLOCKED_ITEM_EXCHANGE_SET2",
-  "flagId": 1270,
-  "flagSharedWith": 0,
-  "flagRelation": "setAfterGrant",
-  "item": null,
-  "itemId": null,
-  "itemName": null,
-  "quantity": 1,
-  "coins": null,
-  "renewable": false,
-  "map": "CinnabarIsland_Frlg",
-  "mapConstant": "MAP_CINNABAR_ISLAND",
-  "mapName": "Cinnabar Island",
-  "regionMapSection": "MAPSEC_CINNABAR_ISLAND",
-  "x": null,
-  "y": null,
-  "elevation": null,
-  "localId": null,
-  "script": "CinnabarIsland_EventScript_GiveExchangeGift2",
-  "yields": null,
-  "possibleItems": [
-   "ITEM_CHOICE_SPECS",
-   "ITEM_CHOICE_SCARF",
-   "ITEM_CHOICE_BAND"
-  ],
-  "stock": null,
-  "berryTree": null,
-  "gate": [],
-  "alternateOf": [],
-  "source": {
-   "file": "data/maps/CinnabarIsland_Frlg/scripts.inc",
-   "line": 221
-  },
-  "note": "item is whatever VAR_0x8005 holds at runtime (prize counter, vending machine, trade or reward)"
  },
  {
   "id": "dynamic_gift:CinnabarIsland_PokemonLab_ExperimentRoom_Frlg:CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_RollThirdMemory@114",
@@ -5255,11 +5073,113 @@
   "note": "item is whatever VAR_0x8005 holds at runtime (prize counter, vending machine, trade or reward)"
  },
  {
-  "id": "FLAG_UNLOCKED_ITEM_EXCHANGE_SET1",
+  "id": "dynamic_gift:PokemonTower_2F_Frlg:PokemonTower_2F_EventScript_GiveExchangeGift@78",
+  "kind": "dynamic_gift",
+  "stableId": false,
+  "autoCheckable": false,
+  "flag": null,
+  "flagId": null,
+  "flagSharedWith": 0,
+  "flagRelation": null,
+  "item": null,
+  "itemId": null,
+  "itemName": null,
+  "quantity": 1,
+  "coins": null,
+  "renewable": false,
+  "map": "PokemonTower_2F_Frlg",
+  "mapConstant": "MAP_POKEMON_TOWER_2F",
+  "mapName": "Pokemon Tower 2F",
+  "regionMapSection": "MAPSEC_POKEMON_TOWER",
+  "x": null,
+  "y": null,
+  "elevation": null,
+  "localId": null,
+  "script": "PokemonTower_2F_EventScript_GiveExchangeGift",
+  "yields": null,
+  "possibleItems": [
+   "ITEM_EJECT_PACK",
+   "ITEM_EJECT_BUTTON",
+   "ITEM_FOCUS_SASH"
+  ],
+  "stock": null,
+  "berryTree": null,
+  "gate": [
+   {
+    "relation": "precedesInScript",
+    "script": "PokemonTower_2F_EventScript_GiveExchangeGift",
+    "line": 74,
+    "op": "goto_if_eq",
+    "args": [
+     "VAR_RESULT",
+     "FALSE"
+    ]
+   }
+  ],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/PokemonTower_2F_Frlg/scripts.inc",
+   "line": 78
+  },
+  "note": "item is whatever VAR_0x8005 holds at runtime (prize counter, vending machine, trade or reward)"
+ },
+ {
+  "id": "dynamic_gift:PowerPlant_Frlg:PowerPlant_EventScript_GiveExchangeGift@433",
+  "kind": "dynamic_gift",
+  "stableId": false,
+  "autoCheckable": false,
+  "flag": null,
+  "flagId": null,
+  "flagSharedWith": 0,
+  "flagRelation": null,
+  "item": null,
+  "itemId": null,
+  "itemName": null,
+  "quantity": 1,
+  "coins": null,
+  "renewable": false,
+  "map": "PowerPlant_Frlg",
+  "mapConstant": "MAP_POWER_PLANT",
+  "mapName": "Power Plant",
+  "regionMapSection": "MAPSEC_POWER_PLANT",
+  "x": null,
+  "y": null,
+  "elevation": null,
+  "localId": null,
+  "script": "PowerPlant_EventScript_GiveExchangeGift",
+  "yields": null,
+  "possibleItems": [
+   "ITEM_ROCKY_HELMET",
+   "ITEM_COVERT_CLOAK",
+   "ITEM_CLEAR_AMULET"
+  ],
+  "stock": null,
+  "berryTree": null,
+  "gate": [
+   {
+    "relation": "precedesInScript",
+    "script": "PowerPlant_EventScript_GiveExchangeGift",
+    "line": 427,
+    "op": "goto_if_eq",
+    "args": [
+     "VAR_RESULT",
+     "FALSE"
+    ]
+   }
+  ],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/PowerPlant_Frlg/scripts.inc",
+   "line": 433
+  },
+  "note": "item is whatever VAR_0x8005 holds at runtime (prize counter, vending machine, trade or reward)"
+ },
+ {
+  "id": "FLAG_UNLOCKED_ITEM_EXCHANGE_SET3",
   "kind": "dynamic_gift",
   "stableId": true,
   "autoCheckable": true,
-  "flag": "FLAG_UNLOCKED_ITEM_EXCHANGE_SET1",
+  "flag": "FLAG_UNLOCKED_ITEM_EXCHANGE_SET3",
   "flagId": 1269,
   "flagSharedWith": 0,
   "flagRelation": "setAfterGrant",
@@ -5280,10 +5200,9 @@
   "script": "SilphCo_11F_EventScript_GiveExchangeGift",
   "yields": null,
   "possibleItems": [
-   "ITEM_ASSAULT_VEST",
-   "ITEM_COVERT_CLOAK",
-   "ITEM_CLEAR_AMULET",
-   "ITEM_ROCKY_HELMET"
+   "ITEM_CHOICE_BAND",
+   "ITEM_CHOICE_SCARF",
+   "ITEM_CHOICE_SPECS"
   ],
   "stock": null,
   "berryTree": null,
@@ -5291,9 +5210,47 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/SilphCo_11F_Frlg/scripts.inc",
-   "line": 110
+   "line": 104
   },
   "note": "item is whatever VAR_0x8005 holds at runtime (prize counter, vending machine, trade or reward)"
+ },
+ {
+  "id": "FLAG_GOT_MINT_FROM_FAN_CLUB",
+  "kind": "dynamic_gift",
+  "stableId": true,
+  "autoCheckable": true,
+  "flag": "FLAG_GOT_MINT_FROM_FAN_CLUB",
+  "flagId": 523,
+  "flagSharedWith": 0,
+  "flagRelation": "setBeforeGrant",
+  "item": null,
+  "itemId": null,
+  "itemName": null,
+  "quantity": 1,
+  "coins": null,
+  "renewable": false,
+  "map": "VermilionCity_PokemonFanClub_Frlg",
+  "mapConstant": "MAP_VERMILION_CITY_POKEMON_FAN_CLUB",
+  "mapName": "Vermilion City Pokemon Fan Club",
+  "regionMapSection": "MAPSEC_VERMILION_CITY",
+  "x": null,
+  "y": null,
+  "elevation": null,
+  "localId": null,
+  "script": "VermilionCity_PokemonFanClub_EventScript_ChairmanStory",
+  "yields": null,
+  "possibleItems": [
+   "ITEM_LONELY_MINT"
+  ],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/VermilionCity_PokemonFanClub_Frlg/scripts.inc",
+   "line": 35
+  },
+  "note": "item is whatever VAR_0x8008 holds at runtime (prize counter, vending machine, trade or reward)"
  },
  {
   "id": "FLAG_GOT_TM_FACADE_FROM_CONDOMINIUMS",
@@ -5399,7 +5356,7 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/CeladonCity_Gym_Frlg/scripts.inc",
-   "line": 33
+   "line": 37
   },
   "note": null
  },
@@ -5579,7 +5536,7 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/CeruleanCity_Gym_Frlg/scripts.inc",
-   "line": 29
+   "line": 32
   },
   "note": null
  },
@@ -5651,7 +5608,7 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc",
-   "line": 74
+   "line": 78
   },
   "note": null
  },
@@ -6155,7 +6112,7 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/FuchsiaCity_Gym_Frlg/scripts.inc",
-   "line": 28
+   "line": 32
   },
   "note": null
  },
@@ -6228,6 +6185,42 @@
   "source": {
    "file": "data/maps/LavenderTown_VolunteerPokemonHouse_Frlg/scripts.inc",
    "line": 14
+  },
+  "note": null
+ },
+ {
+  "id": "FLAG_DEFEATED_PETREL_LAVENDERWOODS",
+  "kind": "gift",
+  "stableId": true,
+  "autoCheckable": true,
+  "flag": "FLAG_DEFEATED_PETREL_LAVENDERWOODS",
+  "flagId": 1225,
+  "flagSharedWith": 0,
+  "flagRelation": "setBeforeGrant",
+  "item": "ITEM_MALAMARITE",
+  "itemId": 848,
+  "itemName": "Malamarite",
+  "quantity": 1,
+  "coins": null,
+  "renewable": false,
+  "map": "LavenderWoods1",
+  "mapConstant": "MAP_LAVENDER_WOODS1",
+  "mapName": "Lavender Woods 1",
+  "regionMapSection": "MAPSEC_LAVENDER_WOODS",
+  "x": null,
+  "y": null,
+  "elevation": null,
+  "localId": null,
+  "script": "LavenderWoods1_EventScript_PetrelBattle",
+  "yields": null,
+  "possibleItems": [],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/LavenderWoods1/scripts.inc",
+   "line": 275
   },
   "note": null
  },
@@ -6661,7 +6654,7 @@
   "berryTree": null,
   "gate": [],
   "alternateOf": [
-   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@818"
+   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@817"
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
@@ -6699,7 +6692,7 @@
   "berryTree": null,
   "gate": [],
   "alternateOf": [
-   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@819"
+   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@818"
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
@@ -6737,7 +6730,7 @@
   "berryTree": null,
   "gate": [],
   "alternateOf": [
-   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@820"
+   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@819"
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
@@ -6775,7 +6768,7 @@
   "berryTree": null,
   "gate": [],
   "alternateOf": [
-   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@821"
+   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@820"
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
@@ -6813,7 +6806,7 @@
   "berryTree": null,
   "gate": [],
   "alternateOf": [
-   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@822"
+   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@821"
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
@@ -6851,7 +6844,7 @@
   "berryTree": null,
   "gate": [],
   "alternateOf": [
-   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@824"
+   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@823"
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
@@ -6889,7 +6882,7 @@
   "berryTree": null,
   "gate": [],
   "alternateOf": [
-   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@828"
+   "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@827"
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
@@ -6898,7 +6891,7 @@
   "note": null
  },
  {
-  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@818",
+  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@817",
   "kind": "gift",
   "stableId": false,
   "autoCheckable": true,
@@ -6931,12 +6924,12 @@
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
-   "line": 818
+   "line": 817
   },
   "note": null
  },
  {
-  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@819",
+  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@818",
   "kind": "gift",
   "stableId": false,
   "autoCheckable": true,
@@ -6969,12 +6962,12 @@
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
-   "line": 819
+   "line": 818
   },
   "note": null
  },
  {
-  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@820",
+  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@819",
   "kind": "gift",
   "stableId": false,
   "autoCheckable": true,
@@ -7007,12 +7000,12 @@
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
-   "line": 820
+   "line": 819
   },
   "note": null
  },
  {
-  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@821",
+  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@820",
   "kind": "gift",
   "stableId": false,
   "autoCheckable": true,
@@ -7045,12 +7038,12 @@
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
-   "line": 821
+   "line": 820
   },
   "note": null
  },
  {
-  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@822",
+  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@821",
   "kind": "gift",
   "stableId": false,
   "autoCheckable": true,
@@ -7083,12 +7076,12 @@
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
-   "line": 822
+   "line": 821
   },
   "note": null
  },
  {
-  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@824",
+  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@823",
   "kind": "gift",
   "stableId": false,
   "autoCheckable": true,
@@ -7121,12 +7114,12 @@
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
-   "line": 824
+   "line": 823
   },
   "note": null
  },
  {
-  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@828",
+  "id": "gift:PalletTown_ProfessorOaksLab_Frlg:PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene@827",
   "kind": "gift",
   "stableId": false,
   "autoCheckable": true,
@@ -7159,7 +7152,7 @@
   ],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
-   "line": 828
+   "line": 827
   },
   "note": null
  },
@@ -7195,7 +7188,7 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc",
-   "line": 1107
+   "line": 1105
   },
   "note": null
  },
@@ -7231,7 +7224,43 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/PewterCity_Frlg/scripts.inc",
-   "line": 659
+   "line": 254
+  },
+  "note": null
+ },
+ {
+  "id": "FLAG_TEMP_12",
+  "kind": "gift",
+  "stableId": true,
+  "autoCheckable": true,
+  "flag": "FLAG_TEMP_12",
+  "flagId": 18,
+  "flagSharedWith": 0,
+  "flagRelation": "setAfterGrant",
+  "item": "ITEM_BERRY_JUICE",
+  "itemId": 53,
+  "itemName": "Berry Juice",
+  "quantity": 2,
+  "coins": null,
+  "renewable": false,
+  "map": "PewterCity_Frlg",
+  "mapConstant": "MAP_PEWTER_CITY",
+  "mapName": "Pewter City",
+  "regionMapSection": "MAPSEC_PEWTER_CITY",
+  "x": null,
+  "y": null,
+  "elevation": null,
+  "localId": null,
+  "script": "PewterCity_EventScript_LassThanksForPaul",
+  "yields": null,
+  "possibleItems": [],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/PewterCity_Frlg/scripts.inc",
+   "line": 638
   },
   "note": null
  },
@@ -7267,7 +7296,7 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/PewterCity_Gym_Frlg/scripts.inc",
-   "line": 30
+   "line": 34
   },
   "note": null
  },
@@ -7352,9 +7381,9 @@
   "flagId": 1261,
   "flagSharedWith": 0,
   "flagRelation": "setAfterGrant",
-  "item": "ITEM_METRONOME",
-  "itemId": 483,
-  "itemName": "Metronome",
+  "item": "ITEM_SILK_SCARF",
+  "itemId": 425,
+  "itemName": "Silk Scarf",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -7568,10 +7597,10 @@
   "flagId": 1220,
   "flagSharedWith": 0,
   "flagRelation": "setAfterGrant",
-  "item": "ITEM_TM_HIDDEN_POWER",
-  "itemId": 591,
-  "itemName": "TM10",
-  "quantity": 1,
+  "item": "ITEM_QUICK_BALL",
+  "itemId": 12,
+  "itemName": "Quick Ball",
+  "quantity": 20,
   "coins": null,
   "renewable": false,
   "map": "Route11_EastEntrance_2F_Frlg",
@@ -7879,7 +7908,7 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/Route2_EastBuilding_Frlg/scripts.inc",
-   "line": 26
+   "line": 24
   },
   "note": null
  },
@@ -8347,7 +8376,7 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/SilphCo_11F_Frlg/scripts.inc",
-   "line": 558
+   "line": 552
   },
   "note": null
  },
@@ -8468,9 +8497,9 @@
   "flagId": 1198,
   "flagSharedWith": 0,
   "flagRelation": "setBeforeGrant",
-  "item": "ITEM_MALAMARITE",
-  "itemId": 848,
-  "itemName": "Malamarite",
+  "item": "ITEM_TYRANITARITE",
+  "itemId": 312,
+  "itemName": "Tyranitarite",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -8540,10 +8569,10 @@
   "flagId": 675,
   "flagSharedWith": 0,
   "flagRelation": "setAfterGrant",
-  "item": "ITEM_BERRY_JUICE",
-  "itemId": 53,
-  "itemName": "Berry Juice",
-  "quantity": 32,
+  "item": "ITEM_SUN_STONE",
+  "itemId": 216,
+  "itemName": "Sun Stone",
+  "quantity": 1,
   "coins": null,
   "renewable": false,
   "map": "ThreeIsland_BerryForest_Frlg",
@@ -8635,7 +8664,7 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/TrainerTower_Roof_Frlg/scripts.inc",
-   "line": 36
+   "line": 38
   },
   "note": null
  },
@@ -8712,11 +8741,11 @@
   "note": null
  },
  {
-  "id": "gift:TwoIsleGrove_Gym_Frlg:TwoIsleGrove_Gym_EventScript_GiveTMIronHead@48",
+  "id": "gift:TwoIsleGrove_Gym_Frlg:TwoIsleGrove_Gym_EventScript_GiveTMIronHead@58",
   "kind": "gift",
   "stableId": false,
   "autoCheckable": true,
-  "flag": "FLAG_GOT_TM24_FROM_SURGE",
+  "flag": "FLAG_GOT_TM_IRON_HEAD_FROM_JASMINE",
   "flagId": 561,
   "flagSharedWith": 1,
   "flagRelation": "setAfterGrant",
@@ -8743,7 +8772,7 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/TwoIsleGrove_Gym_Frlg/scripts.inc",
-   "line": 48
+   "line": 58
   },
   "note": null
  },
@@ -8752,7 +8781,7 @@
   "kind": "gift",
   "stableId": false,
   "autoCheckable": true,
-  "flag": "FLAG_GOT_TM24_FROM_SURGE",
+  "flag": "FLAG_GOT_TM_IRON_HEAD_FROM_JASMINE",
   "flagId": 561,
   "flagSharedWith": 1,
   "flagRelation": "setAfterGrant",
@@ -8856,42 +8885,6 @@
   "note": null
  },
  {
-  "id": "FLAG_GOT_MINT_FROM_FAN_CLUB",
-  "kind": "gift",
-  "stableId": true,
-  "autoCheckable": true,
-  "flag": "FLAG_GOT_MINT_FROM_FAN_CLUB",
-  "flagId": 523,
-  "flagSharedWith": 0,
-  "flagRelation": "setBeforeGrant",
-  "item": "ITEM_SILK_SCARF",
-  "itemId": 425,
-  "itemName": "Silk Scarf",
-  "quantity": 1,
-  "coins": null,
-  "renewable": false,
-  "map": "VermilionCity_PokemonFanClub_Frlg",
-  "mapConstant": "MAP_VERMILION_CITY_POKEMON_FAN_CLUB",
-  "mapName": "Vermilion City Pokemon Fan Club",
-  "regionMapSection": "MAPSEC_VERMILION_CITY",
-  "x": null,
-  "y": null,
-  "elevation": null,
-  "localId": null,
-  "script": "VermilionCity_PokemonFanClub_EventScript_ChairmanStory",
-  "yields": null,
-  "possibleItems": [],
-  "stock": null,
-  "berryTree": null,
-  "gate": [],
-  "alternateOf": [],
-  "source": {
-   "file": "data/maps/VermilionCity_PokemonFanClub_Frlg/scripts.inc",
-   "line": 27
-  },
-  "note": null
- },
- {
   "id": "FLAG_GOT_STICKY_BARB_FROM_VIRIDIAN",
   "kind": "gift",
   "stableId": true,
@@ -8923,22 +8916,22 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/ViridianCity_Frlg/scripts.inc",
-   "line": 364
+   "line": 363
   },
   "note": null
  },
  {
-  "id": "FLAG_GOT_TM40_FROM_FALKNER",
+  "id": "FLAG_GOT_TM76_FROM_BUGSY",
   "kind": "gift",
   "stableId": true,
   "autoCheckable": true,
-  "flag": "FLAG_GOT_TM40_FROM_FALKNER",
+  "flag": "FLAG_GOT_TM76_FROM_BUGSY",
   "flagId": 1215,
   "flagSharedWith": 0,
   "flagRelation": "setAfterGrant",
-  "item": "ITEM_TM40",
-  "itemId": 621,
-  "itemName": "TM40",
+  "item": "ITEM_TM76",
+  "itemId": 657,
+  "itemName": "TM76",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -8950,7 +8943,7 @@
   "y": null,
   "elevation": null,
   "localId": null,
-  "script": "ViridianCity_Gym_EventScript_GiveTM40",
+  "script": "ViridianCity_Gym_EventScript_GiveTM76",
   "yields": null,
   "possibleItems": [],
   "stock": null,
@@ -8959,7 +8952,223 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/ViridianCity_Gym_Frlg/scripts.inc",
-   "line": 89
+   "line": 95
+  },
+  "note": null
+ },
+ {
+  "id": "gift:ViridianCity_School_Frlg:ViridianCity_School_EventScript_TryTeacherBerries@31",
+  "kind": "gift",
+  "stableId": false,
+  "autoCheckable": true,
+  "flag": "FLAG_RECEIVED_SCHOOL_BERRIES",
+  "flagId": 195,
+  "flagSharedWith": 5,
+  "flagRelation": "setAfterGrant",
+  "item": "ITEM_CHESTO_BERRY",
+  "itemId": 515,
+  "itemName": "Chesto Berry",
+  "quantity": 12,
+  "coins": null,
+  "renewable": false,
+  "map": "ViridianCity_School_Frlg",
+  "mapConstant": "MAP_VIRIDIAN_CITY_SCHOOL",
+  "mapName": "Viridian City School",
+  "regionMapSection": "MAPSEC_VIRIDIAN_CITY",
+  "x": null,
+  "y": null,
+  "elevation": null,
+  "localId": null,
+  "script": "ViridianCity_School_EventScript_TryTeacherBerries",
+  "yields": null,
+  "possibleItems": [],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/ViridianCity_School_Frlg/scripts.inc",
+   "line": 31
+  },
+  "note": null
+ },
+ {
+  "id": "gift:ViridianCity_School_Frlg:ViridianCity_School_EventScript_TryTeacherBerries@33",
+  "kind": "gift",
+  "stableId": false,
+  "autoCheckable": true,
+  "flag": "FLAG_RECEIVED_SCHOOL_BERRIES",
+  "flagId": 195,
+  "flagSharedWith": 5,
+  "flagRelation": "setAfterGrant",
+  "item": "ITEM_PECHA_BERRY",
+  "itemId": 516,
+  "itemName": "Pecha Berry",
+  "quantity": 12,
+  "coins": null,
+  "renewable": false,
+  "map": "ViridianCity_School_Frlg",
+  "mapConstant": "MAP_VIRIDIAN_CITY_SCHOOL",
+  "mapName": "Viridian City School",
+  "regionMapSection": "MAPSEC_VIRIDIAN_CITY",
+  "x": null,
+  "y": null,
+  "elevation": null,
+  "localId": null,
+  "script": "ViridianCity_School_EventScript_TryTeacherBerries",
+  "yields": null,
+  "possibleItems": [],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/ViridianCity_School_Frlg/scripts.inc",
+   "line": 33
+  },
+  "note": null
+ },
+ {
+  "id": "gift:ViridianCity_School_Frlg:ViridianCity_School_EventScript_TryTeacherBerries@35",
+  "kind": "gift",
+  "stableId": false,
+  "autoCheckable": true,
+  "flag": "FLAG_RECEIVED_SCHOOL_BERRIES",
+  "flagId": 195,
+  "flagSharedWith": 5,
+  "flagRelation": "setAfterGrant",
+  "item": "ITEM_CHERI_BERRY",
+  "itemId": 514,
+  "itemName": "Cheri Berry",
+  "quantity": 12,
+  "coins": null,
+  "renewable": false,
+  "map": "ViridianCity_School_Frlg",
+  "mapConstant": "MAP_VIRIDIAN_CITY_SCHOOL",
+  "mapName": "Viridian City School",
+  "regionMapSection": "MAPSEC_VIRIDIAN_CITY",
+  "x": null,
+  "y": null,
+  "elevation": null,
+  "localId": null,
+  "script": "ViridianCity_School_EventScript_TryTeacherBerries",
+  "yields": null,
+  "possibleItems": [],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/ViridianCity_School_Frlg/scripts.inc",
+   "line": 35
+  },
+  "note": null
+ },
+ {
+  "id": "gift:ViridianCity_School_Frlg:ViridianCity_School_EventScript_TryTeacherBerries@37",
+  "kind": "gift",
+  "stableId": false,
+  "autoCheckable": true,
+  "flag": "FLAG_RECEIVED_SCHOOL_BERRIES",
+  "flagId": 195,
+  "flagSharedWith": 5,
+  "flagRelation": "setAfterGrant",
+  "item": "ITEM_RAWST_BERRY",
+  "itemId": 517,
+  "itemName": "Rawst Berry",
+  "quantity": 12,
+  "coins": null,
+  "renewable": false,
+  "map": "ViridianCity_School_Frlg",
+  "mapConstant": "MAP_VIRIDIAN_CITY_SCHOOL",
+  "mapName": "Viridian City School",
+  "regionMapSection": "MAPSEC_VIRIDIAN_CITY",
+  "x": null,
+  "y": null,
+  "elevation": null,
+  "localId": null,
+  "script": "ViridianCity_School_EventScript_TryTeacherBerries",
+  "yields": null,
+  "possibleItems": [],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/ViridianCity_School_Frlg/scripts.inc",
+   "line": 37
+  },
+  "note": null
+ },
+ {
+  "id": "gift:ViridianCity_School_Frlg:ViridianCity_School_EventScript_TryTeacherBerries@39",
+  "kind": "gift",
+  "stableId": false,
+  "autoCheckable": true,
+  "flag": "FLAG_RECEIVED_SCHOOL_BERRIES",
+  "flagId": 195,
+  "flagSharedWith": 5,
+  "flagRelation": "setAfterGrant",
+  "item": "ITEM_ASPEAR_BERRY",
+  "itemId": 518,
+  "itemName": "Aspear Berry",
+  "quantity": 12,
+  "coins": null,
+  "renewable": false,
+  "map": "ViridianCity_School_Frlg",
+  "mapConstant": "MAP_VIRIDIAN_CITY_SCHOOL",
+  "mapName": "Viridian City School",
+  "regionMapSection": "MAPSEC_VIRIDIAN_CITY",
+  "x": null,
+  "y": null,
+  "elevation": null,
+  "localId": null,
+  "script": "ViridianCity_School_EventScript_TryTeacherBerries",
+  "yields": null,
+  "possibleItems": [],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/ViridianCity_School_Frlg/scripts.inc",
+   "line": 39
+  },
+  "note": null
+ },
+ {
+  "id": "gift:ViridianCity_School_Frlg:ViridianCity_School_EventScript_TryTeacherBerries@41",
+  "kind": "gift",
+  "stableId": false,
+  "autoCheckable": true,
+  "flag": "FLAG_RECEIVED_SCHOOL_BERRIES",
+  "flagId": 195,
+  "flagSharedWith": 5,
+  "flagRelation": "setAfterGrant",
+  "item": "ITEM_ORAN_BERRY",
+  "itemId": 520,
+  "itemName": "Oran Berry",
+  "quantity": 12,
+  "coins": null,
+  "renewable": false,
+  "map": "ViridianCity_School_Frlg",
+  "mapConstant": "MAP_VIRIDIAN_CITY_SCHOOL",
+  "mapName": "Viridian City School",
+  "regionMapSection": "MAPSEC_VIRIDIAN_CITY",
+  "x": null,
+  "y": null,
+  "elevation": null,
+  "localId": null,
+  "script": "ViridianCity_School_EventScript_TryTeacherBerries",
+  "yields": null,
+  "possibleItems": [],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/ViridianCity_School_Frlg/scripts.inc",
+   "line": 41
   },
   "note": null
  },
@@ -9728,9 +9937,9 @@
   "flagId": 501,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_EJECT_PACK",
-  "itemId": 509,
-  "itemName": "Eject Pack",
+  "item": "ITEM_BOTTLE_CAP",
+  "itemId": 133,
+  "itemName": "Bottle Cap",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -10916,9 +11125,9 @@
   "flagId": 477,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_CHIMECHITE",
-  "itemId": 860,
-  "itemName": "Chimechite",
+  "item": "ITEM_DRAGALGITE",
+  "itemId": 850,
+  "itemName": "Dragalgite",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -11050,6 +11259,78 @@
    "line": null
   },
   "note": "item ball with a bespoke script rather than the common one"
+ },
+ {
+  "id": "FLAG_ITEM_PEWTER_GROVE_CHARCOAL",
+  "kind": "ground",
+  "stableId": true,
+  "autoCheckable": true,
+  "flag": "FLAG_ITEM_PEWTER_GROVE_CHARCOAL",
+  "flagId": 192,
+  "flagSharedWith": 0,
+  "flagRelation": "objectHideFlag",
+  "item": "ITEM_CHARCOAL",
+  "itemId": 426,
+  "itemName": "Charcoal",
+  "quantity": 1,
+  "coins": null,
+  "renewable": false,
+  "map": "PewterGrove",
+  "mapConstant": "MAP_PEWTER_GROVE",
+  "mapName": "Pewter Grove",
+  "regionMapSection": "MAPSEC_PEWTER_GROVE",
+  "x": 0,
+  "y": 11,
+  "elevation": 0,
+  "localId": "QUARRY_CHARCOAL",
+  "script": "Common_EventScript_FindItem",
+  "yields": null,
+  "possibleItems": [],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/PewterGrove/map.json",
+   "line": null
+  },
+  "note": null
+ },
+ {
+  "id": "FLAG_ITEM_PEWTER_QUARRY_B1F_TM10",
+  "kind": "ground",
+  "stableId": true,
+  "autoCheckable": true,
+  "flag": "FLAG_ITEM_PEWTER_QUARRY_B1F_TM10",
+  "flagId": 191,
+  "flagSharedWith": 0,
+  "flagRelation": "objectHideFlag",
+  "item": "ITEM_TM10",
+  "itemId": 591,
+  "itemName": "TM10",
+  "quantity": 1,
+  "coins": null,
+  "renewable": false,
+  "map": "PewterQuarryFrlgB1F",
+  "mapConstant": "MAP_PEWTER_QUARRY_FRLG_B1F",
+  "mapName": "Pewter Quarry Frlg B 1F",
+  "regionMapSection": "MAPSEC_PEWTER_QUARRY",
+  "x": 7,
+  "y": 3,
+  "elevation": 0,
+  "localId": null,
+  "script": "Common_EventScript_FindItem",
+  "yields": null,
+  "possibleItems": [],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/PewterQuarryFrlgB1F/map.json",
+   "line": null
+  },
+  "note": null
  },
  {
   "id": "FLAG_HIDE_POKEMON_MANSION_1F_ESCAPE_ROPE",
@@ -12752,9 +13033,9 @@
   "flagId": 462,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_BINDING_BAND",
-  "itemId": 500,
-  "itemName": "Binding Band",
+  "item": "ITEM_LOADED_DICE",
+  "itemId": 762,
+  "itemName": "Loaded Dice",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -13176,6 +13457,78 @@
   "note": null
  },
  {
+  "id": "FLAG_ITEM_ROUTE17_TM_TAILWIND",
+  "kind": "ground",
+  "stableId": true,
+  "autoCheckable": true,
+  "flag": "FLAG_ITEM_ROUTE17_TM_TAILWIND",
+  "flagId": 193,
+  "flagSharedWith": 0,
+  "flagRelation": "objectHideFlag",
+  "item": "ITEM_TM_TAILWIND",
+  "itemId": 660,
+  "itemName": "TM79",
+  "quantity": 1,
+  "coins": null,
+  "renewable": false,
+  "map": "Route17_Frlg",
+  "mapConstant": "MAP_ROUTE17",
+  "mapName": "Route 17",
+  "regionMapSection": "MAPSEC_ROUTE_17",
+  "x": 18,
+  "y": 17,
+  "elevation": 3,
+  "localId": "LOCALID_TAILWINDTM",
+  "script": "Common_EventScript_FindItem",
+  "yields": null,
+  "possibleItems": [],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/Route17_Frlg/map.json",
+   "line": null
+  },
+  "note": null
+ },
+ {
+  "id": "FLAG_ITEM_ROUTE19_TM_FLIP_TURN",
+  "kind": "ground",
+  "stableId": true,
+  "autoCheckable": true,
+  "flag": "FLAG_ITEM_ROUTE19_TM_FLIP_TURN",
+  "flagId": 194,
+  "flagSharedWith": 0,
+  "flagRelation": "objectHideFlag",
+  "item": "ITEM_TM_FLIP_TURN",
+  "itemId": 661,
+  "itemName": "TM80",
+  "quantity": 1,
+  "coins": null,
+  "renewable": false,
+  "map": "Route19_Frlg",
+  "mapConstant": "MAP_ROUTE19",
+  "mapName": "Route 19",
+  "regionMapSection": "MAPSEC_ROUTE_19",
+  "x": 15,
+  "y": 9,
+  "elevation": 0,
+  "localId": "LOCALID_FLIPTURN",
+  "script": "Common_EventScript_FindItem",
+  "yields": null,
+  "possibleItems": [],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/Route19_Frlg/map.json",
+   "line": null
+  },
+  "note": null
+ },
+ {
   "id": "FLAG_ROUTE20_RAICHUY",
   "kind": "ground",
   "stableId": true,
@@ -13536,17 +13889,17 @@
   "note": null
  },
  {
-  "id": "FLAG_HIDE_ROUTE2_PARALYZE_HEAL",
+  "id": "FLAG_HIDE_ROUTE2_ETHER",
   "kind": "ground",
   "stableId": true,
   "autoCheckable": true,
-  "flag": "FLAG_HIDE_ROUTE2_PARALYZE_HEAL",
-  "flagId": 341,
+  "flag": "FLAG_HIDE_ROUTE2_ETHER",
+  "flagId": 340,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_TM25",
-  "itemId": 606,
-  "itemName": "TM25",
+  "item": "ITEM_MIRACLE_SEED",
+  "itemId": 429,
+  "itemName": "Miracle Seed",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -13555,7 +13908,7 @@
   "mapName": "Route 2",
   "regionMapSection": "MAPSEC_ROUTE_2",
   "x": 2,
-  "y": 11,
+  "y": 3,
   "elevation": 3,
   "localId": null,
   "script": "Common_EventScript_FindItem",
@@ -13572,17 +13925,17 @@
   "note": null
  },
  {
-  "id": "FLAG_HIDE_ROUTE2_ETHER",
+  "id": "FLAG_HIDE_ROUTE2_PARALYZE_HEAL",
   "kind": "ground",
   "stableId": true,
   "autoCheckable": true,
-  "flag": "FLAG_HIDE_ROUTE2_ETHER",
-  "flagId": 340,
+  "flag": "FLAG_HIDE_ROUTE2_PARALYZE_HEAL",
+  "flagId": 341,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_RING_TARGET",
-  "itemId": 499,
-  "itemName": "Ring Target",
+  "item": "ITEM_TM43",
+  "itemId": 624,
+  "itemName": "TM43",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -13590,8 +13943,8 @@
   "mapConstant": "MAP_ROUTE2",
   "mapName": "Route 2",
   "regionMapSection": "MAPSEC_ROUTE_2",
-  "x": 14,
-  "y": 4,
+  "x": 2,
+  "y": 53,
   "elevation": 3,
   "localId": null,
   "script": "Common_EventScript_FindItem",
@@ -13796,9 +14149,9 @@
   "flagId": 182,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_TM43",
-  "itemId": 624,
-  "itemName": "TM43",
+  "item": "ITEM_TM25",
+  "itemId": 606,
+  "itemName": "TM25",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -14768,9 +15121,9 @@
   "flagId": 487,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_EJECT_BUTTON",
-  "itemId": 501,
-  "itemName": "Eject Button",
+  "item": "ITEM_BOTTLE_CAP",
+  "itemId": 133,
+  "itemName": "Bottle Cap",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -15884,9 +16237,9 @@
   "flagId": 492,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_POWER_HERB",
-  "itemId": 480,
-  "itemName": "Power Herb",
+  "item": "ITEM_BOTTLE_CAP",
+  "itemId": 133,
+  "itemName": "Bottle Cap",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -15920,9 +16273,9 @@
   "flagId": 491,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_WHITE_HERB",
-  "itemId": 460,
-  "itemName": "White Herb",
+  "item": "ITEM_BOTTLE_CAP",
+  "itemId": 133,
+  "itemName": "Bottle Cap",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -16172,9 +16525,9 @@
   "flagId": 426,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_FOCUS_SASH",
-  "itemId": 481,
-  "itemName": "Focus Sash",
+  "item": "ITEM_BOTTLE_CAP",
+  "itemId": 133,
+  "itemName": "Bottle Cap",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -16290,8 +16643,8 @@
   "mapConstant": "MAP_VICTORY_ROAD_2F",
   "mapName": "Victory Road 2F",
   "regionMapSection": "MAPSEC_KANTO_VICTORY_ROAD",
-  "x": 39,
-  "y": 6,
+  "x": 36,
+  "y": 7,
   "elevation": 3,
   "localId": null,
   "script": "Common_EventScript_FindItem",
@@ -16326,8 +16679,8 @@
   "mapConstant": "MAP_VICTORY_ROAD_2F",
   "mapName": "Victory Road 2F",
   "regionMapSection": "MAPSEC_KANTO_VICTORY_ROAD",
-  "x": 48,
-  "y": 10,
+  "x": 44,
+  "y": 8,
   "elevation": 3,
   "localId": null,
   "script": "Common_EventScript_FindItem",
@@ -16460,9 +16813,9 @@
   "flagId": 342,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_LOADED_DICE",
-  "itemId": 762,
-  "itemName": "Loaded Dice",
+  "item": "ITEM_BINDING_BAND",
+  "itemId": 500,
+  "itemName": "Binding Band",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -16532,9 +16885,9 @@
   "flagId": 343,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_BIG_ROOT",
-  "itemId": 491,
-  "itemName": "Big Root",
+  "item": "ITEM_SITRUS_BERRY",
+  "itemId": 523,
+  "itemName": "Sitrus Berry",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -16568,9 +16921,9 @@
   "flagId": 446,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_MENTAL_HERB",
-  "itemId": 464,
-  "itemName": "Mental Herb",
+  "item": "ITEM_MYSTIC_WATER",
+  "itemId": 427,
+  "itemName": "Mystic Water",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -17468,9 +17821,9 @@
   "flagId": 1107,
   "flagSharedWith": 0,
   "flagRelation": "hiddenItemFlag",
-  "item": "ITEM_CHARCOAL",
-  "itemId": 426,
-  "itemName": "Charcoal",
+  "item": "ITEM_SOFT_SAND",
+  "itemId": 433,
+  "itemName": "Soft Sand",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -17504,9 +17857,9 @@
   "flagId": 1106,
   "flagSharedWith": 0,
   "flagRelation": "hiddenItemFlag",
-  "item": "ITEM_MIRACLE_SEED",
-  "itemId": 429,
-  "itemName": "Miracle Seed",
+  "item": "ITEM_RING_TARGET",
+  "itemId": 499,
+  "itemName": "Ring Target",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -17576,9 +17929,9 @@
   "flagId": 1109,
   "flagSharedWith": 0,
   "flagRelation": "hiddenItemFlag",
-  "item": "ITEM_MYSTIC_WATER",
-  "itemId": 427,
-  "itemName": "Mystic Water",
+  "item": "ITEM_MENTAL_HERB",
+  "itemId": 464,
+  "itemName": "Mental Herb",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -17648,9 +18001,9 @@
   "flagId": 1104,
   "flagSharedWith": 0,
   "flagRelation": "hiddenItemFlag",
-  "item": "ITEM_STARDUST",
-  "itemId": 143,
-  "itemName": "Stardust",
+  "item": "ITEM_BIG_ROOT",
+  "itemId": 491,
+  "itemName": "Big Root",
   "quantity": 1,
   "coins": null,
   "renewable": false,
@@ -22049,7 +22402,7 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/IndigoPlateau_PokemonCenter_1F_Frlg/scripts.inc",
-   "line": 43
+   "line": 92
   },
   "note": "shop stock: unlimited purchases while the player has money; nothing here is a one-off pickup"
  },
@@ -22190,16 +22543,105 @@
   "possibleItems": [],
   "stock": [
    {
+    "item": "ITEM_POKE_BALL",
+    "itemId": 1,
+    "itemName": "Poké Ball",
+    "price": 50
+   },
+   {
     "item": "ITEM_GREAT_BALL",
     "itemId": 2,
     "itemName": "Great Ball",
     "price": 100
    },
    {
-    "item": "ITEM_HYPER_POTION",
-    "itemId": 30,
-    "itemName": "Hyper Potion",
-    "price": 200
+    "item": "ITEM_POTION",
+    "itemId": 28,
+    "itemName": "Potion",
+    "price": 50
+   },
+   {
+    "item": "ITEM_SUPER_POTION",
+    "itemId": 29,
+    "itemName": "Super Potion",
+    "price": 100
+   },
+   {
+    "item": "ITEM_FULL_HEAL",
+    "itemId": 48,
+    "itemName": "Full Heal",
+    "price": 50
+   }
+  ],
+  "berryTree": null,
+  "gate": [
+   {
+    "relation": "precedesInScript",
+    "script": "PewterCity_Mart_EventScript_Clerk",
+    "line": 17,
+    "op": "goto_if_set",
+    "args": [
+     "FLAG_DEFEATED_BUGSY"
+    ]
+   }
+  ],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/PewterCity_Mart_Frlg/scripts.inc",
+   "line": 18
+  },
+  "note": "shop stock: unlimited purchases while the player has money; nothing here is a one-off pickup"
+ },
+ {
+  "id": "mart:PewterCity_Mart_Frlg:PewterCity_Mart_ItemsWithStones",
+  "kind": "mart",
+  "stableId": true,
+  "autoCheckable": false,
+  "flag": null,
+  "flagId": null,
+  "flagSharedWith": 0,
+  "flagRelation": null,
+  "item": null,
+  "itemId": null,
+  "itemName": null,
+  "quantity": null,
+  "coins": null,
+  "renewable": true,
+  "map": "PewterCity_Mart_Frlg",
+  "mapConstant": "MAP_PEWTER_CITY_MART",
+  "mapName": "Pewter City Mart",
+  "regionMapSection": "MAPSEC_PEWTER_CITY",
+  "x": null,
+  "y": null,
+  "elevation": null,
+  "localId": null,
+  "script": "PewterCity_Mart_EventScript_ClerkWithStones",
+  "yields": null,
+  "possibleItems": [],
+  "stock": [
+   {
+    "item": "ITEM_POKE_BALL",
+    "itemId": 1,
+    "itemName": "Poké Ball",
+    "price": 50
+   },
+   {
+    "item": "ITEM_GREAT_BALL",
+    "itemId": 2,
+    "itemName": "Great Ball",
+    "price": 100
+   },
+   {
+    "item": "ITEM_POTION",
+    "itemId": 28,
+    "itemName": "Potion",
+    "price": 50
+   },
+   {
+    "item": "ITEM_SUPER_POTION",
+    "itemId": 29,
+    "itemName": "Super Potion",
+    "price": 100
    },
    {
     "item": "ITEM_FULL_HEAL",
@@ -22227,11 +22669,21 @@
    }
   ],
   "berryTree": null,
-  "gate": [],
+  "gate": [
+   {
+    "relation": "jumpsToThisScript",
+    "script": "PewterCity_Mart_EventScript_Clerk",
+    "line": 17,
+    "op": "goto_if_set",
+    "args": [
+     "FLAG_DEFEATED_BUGSY"
+    ]
+   }
+  ],
   "alternateOf": [],
   "source": {
    "file": "data/maps/PewterCity_Mart_Frlg/scripts.inc",
-   "line": 17
+   "line": 26
   },
   "note": "shop stock: unlimited purchases while the player has money; nothing here is a one-off pickup"
  },
@@ -23677,7 +24129,7 @@
   "note": "no setflag in this script: obtained-state is carried by a scene var or by removing the object, not by a flag"
  },
  {
-  "id": "unflagged_gift:PewterCity_Frlg:PewterCity_EventScript_AideGiveRunningShoes@723",
+  "id": "unflagged_gift:PewterCity_Frlg:PewterCity_EventScript_AideGiveRunningShoes@324",
   "kind": "unflagged_gift",
   "stableId": false,
   "autoCheckable": false,
@@ -23706,80 +24158,40 @@
   "berryTree": null,
   "gate": [
    {
+    "relation": "notTakenBeforeJump",
+    "script": "PewterCity_EventScript_AideGymExit",
+    "line": 282,
+    "op": "goto_if_ne",
+    "args": [
+     "VAR_TEMP_2",
+     "15"
+    ]
+   },
+   {
+    "relation": "notTakenBeforeJump",
+    "script": "PewterCity_EventScript_AideGymExit",
+    "line": 283,
+    "op": "goto_if_ne",
+    "args": [
+     "VAR_TEMP_3",
+     "17"
+    ]
+   },
+   {
     "relation": "precedesInScript",
     "script": "PewterCity_EventScript_AideGiveRunningShoes",
-    "line": 707,
+    "line": 320,
     "op": "call_if_eq",
     "args": [
      "VAR_TEMP_1",
      "1"
-    ]
-   },
-   {
-    "relation": "precedesInScript",
-    "script": "PewterCity_EventScript_AideGiveRunningShoes",
-    "line": 708,
-    "op": "call_if_eq",
-    "args": [
-     "VAR_TEMP_1",
-     "2"
-    ]
-   },
-   {
-    "relation": "precedesInScript",
-    "script": "PewterCity_EventScript_AideGiveRunningShoes",
-    "line": 709,
-    "op": "call_if_eq",
-    "args": [
-     "VAR_TEMP_1",
-     "3"
-    ]
-   },
-   {
-    "relation": "precedesInScript",
-    "script": "PewterCity_EventScript_AideGiveRunningShoes",
-    "line": 717,
-    "op": "call_if_eq",
-    "args": [
-     "VAR_TEMP_1",
-     "0"
-    ]
-   },
-   {
-    "relation": "precedesInScript",
-    "script": "PewterCity_EventScript_AideGiveRunningShoes",
-    "line": 718,
-    "op": "call_if_eq",
-    "args": [
-     "VAR_TEMP_1",
-     "1"
-    ]
-   },
-   {
-    "relation": "precedesInScript",
-    "script": "PewterCity_EventScript_AideGiveRunningShoes",
-    "line": 719,
-    "op": "call_if_eq",
-    "args": [
-     "VAR_TEMP_1",
-     "2"
-    ]
-   },
-   {
-    "relation": "precedesInScript",
-    "script": "PewterCity_EventScript_AideGiveRunningShoes",
-    "line": 720,
-    "op": "call_if_eq",
-    "args": [
-     "VAR_TEMP_1",
-     "3"
     ]
    }
   ],
   "alternateOf": [],
   "source": {
    "file": "data/maps/PewterCity_Frlg/scripts.inc",
-   "line": 723
+   "line": 324
   },
   "note": "no setflag in this script: obtained-state is carried by a scene var or by removing the object, not by a flag"
  },
@@ -23871,7 +24283,7 @@
   "note": "no setflag in this script: obtained-state is carried by a scene var or by removing the object, not by a flag"
  },
  {
-  "id": "unflagged_gift:ViridianCity_Frlg:ViridianCity_EventScript_DoTutorialBattle@227",
+  "id": "unflagged_gift:ViridianCity_Frlg:ViridianCity_EventScript_DoTutorialBattle@226",
   "kind": "unflagged_gift",
   "stableId": false,
   "autoCheckable": false,
@@ -23902,7 +24314,54 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/ViridianCity_Frlg/scripts.inc",
-   "line": 227
+   "line": 226
+  },
+  "note": "no setflag in this script: obtained-state is carried by a scene var or by removing the object, not by a flag"
+ },
+ {
+  "id": "unflagged_gift:ViridianCity_Frlg:ViridianCity_EventScript_GiveScouterItem@399",
+  "kind": "unflagged_gift",
+  "stableId": false,
+  "autoCheckable": false,
+  "flag": null,
+  "flagId": null,
+  "flagSharedWith": 0,
+  "flagRelation": null,
+  "item": "ITEM_TRAINER_SCOUTER",
+  "itemId": 725,
+  "itemName": "Trainer Scouter",
+  "quantity": 1,
+  "coins": null,
+  "renewable": false,
+  "map": "ViridianCity_Frlg",
+  "mapConstant": "MAP_VIRIDIAN_CITY",
+  "mapName": "Viridian City",
+  "regionMapSection": "MAPSEC_VIRIDIAN_CITY",
+  "x": null,
+  "y": null,
+  "elevation": null,
+  "localId": null,
+  "script": "ViridianCity_EventScript_GiveScouterItem",
+  "yields": null,
+  "possibleItems": [],
+  "stock": null,
+  "berryTree": null,
+  "gate": [
+   {
+    "relation": "jumpsToThisScript",
+    "script": "ViridianCity_EventScript_GiveScouter",
+    "line": 394,
+    "op": "call_if_eq",
+    "args": [
+     "VAR_RESULT",
+     "FALSE"
+    ]
+   }
+  ],
+  "alternateOf": [],
+  "source": {
+   "file": "data/maps/ViridianCity_Frlg/scripts.inc",
+   "line": 399
   },
   "note": "no setflag in this script: obtained-state is carried by a scene var or by removing the object, not by a flag"
  },

@@ -930,7 +930,7 @@
    "list": "IndigoPlateau_PokemonCenter_1F_Items",
    "script": "IndigoPlateau_PokemonCenter_1F_EventScript_Clerk",
    "file": "data/maps/IndigoPlateau_PokemonCenter_1F_Frlg/scripts.inc",
-   "line": 43,
+   "line": 92,
    "stage": 1,
    "items": [
     {
@@ -1099,9 +1099,16 @@
    "list": "PewterCity_Mart_Items",
    "script": "PewterCity_Mart_EventScript_Clerk",
    "file": "data/maps/PewterCity_Mart_Frlg/scripts.inc",
-   "line": 17,
+   "line": 18,
    "stage": 1,
    "items": [
+    {
+     "constant": "ITEM_POKE_BALL",
+     "listed": "ITEM_POKE_BALL",
+     "name": "Poké Ball",
+     "price": 50,
+     "pocket": "POCKET_POKE_BALLS"
+    },
     {
      "constant": "ITEM_GREAT_BALL",
      "listed": "ITEM_GREAT_BALL",
@@ -1110,10 +1117,75 @@
      "pocket": "POCKET_POKE_BALLS"
     },
     {
-     "constant": "ITEM_HYPER_POTION",
-     "listed": "ITEM_HYPER_POTION",
-     "name": "Hyper Potion",
-     "price": 200,
+     "constant": "ITEM_POTION",
+     "listed": "ITEM_POTION",
+     "name": "Potion",
+     "price": 50,
+     "pocket": "POCKET_ITEMS"
+    },
+    {
+     "constant": "ITEM_SUPER_POTION",
+     "listed": "ITEM_SUPER_POTION",
+     "name": "Super Potion",
+     "price": 100,
+     "pocket": "POCKET_ITEMS"
+    },
+    {
+     "constant": "ITEM_FULL_HEAL",
+     "listed": "ITEM_FULL_HEAL",
+     "name": "Full Heal",
+     "price": 50,
+     "pocket": "POCKET_ITEMS"
+    }
+   ],
+   "after": [],
+   "requires": [],
+   "until": [
+    {
+     "flag": "FLAG_DEFEATED_BUGSY",
+     "set": true
+    }
+   ],
+   "stageFlags": [],
+   "when": "until Bugsy is beaten",
+   "stages": 2,
+   "conditional": true,
+   "kind": "stage"
+  },
+  {
+   "map": "PewterCity_Mart_Frlg",
+   "list": "PewterCity_Mart_ItemsWithStones",
+   "script": "PewterCity_Mart_EventScript_ClerkWithStones",
+   "file": "data/maps/PewterCity_Mart_Frlg/scripts.inc",
+   "line": 26,
+   "stage": 2,
+   "items": [
+    {
+     "constant": "ITEM_POKE_BALL",
+     "listed": "ITEM_POKE_BALL",
+     "name": "Poké Ball",
+     "price": 50,
+     "pocket": "POCKET_POKE_BALLS"
+    },
+    {
+     "constant": "ITEM_GREAT_BALL",
+     "listed": "ITEM_GREAT_BALL",
+     "name": "Great Ball",
+     "price": 100,
+     "pocket": "POCKET_POKE_BALLS"
+    },
+    {
+     "constant": "ITEM_POTION",
+     "listed": "ITEM_POTION",
+     "name": "Potion",
+     "price": 50,
+     "pocket": "POCKET_ITEMS"
+    },
+    {
+     "constant": "ITEM_SUPER_POTION",
+     "listed": "ITEM_SUPER_POTION",
+     "name": "Super Potion",
+     "price": 100,
      "pocket": "POCKET_ITEMS"
     },
     {
@@ -1145,14 +1217,19 @@
      "pocket": "POCKET_ITEMS"
     }
    ],
-   "after": [],
+   "after": [
+    {
+     "flag": "FLAG_DEFEATED_BUGSY",
+     "set": true
+    }
+   ],
    "requires": [],
    "until": [],
    "stageFlags": [],
-   "when": null,
-   "stages": 1,
-   "conditional": false,
-   "kind": "single"
+   "when": "after Bugsy is beaten",
+   "stages": 2,
+   "conditional": true,
+   "kind": "stage"
   },
   {
    "map": "Route10_PokemonCenter_1F_Frlg",
@@ -2101,6 +2178,6 @@
   }
  ],
  "mapCount": 19,
- "listCount": 25,
+ "listCount": 26,
  "note": "Every `pokemart` list in a map script. `when` is read from the branches around the list; the raw conditions are in after / requires / until."
 }

@@ -1,99 +1,53 @@
 /* Kudzu AI switch-in predictor.
  *
- * Which Pokémon the trainer sends out next, as the ROM decides it. Every Kudzu
- * trainer carries AI_FLAG_SMART_TRAINER, which includes AI_FLAG_SMART_MON_CHOICES,
- * so in singles the choice is GetBestMonIntegrated (src/battle_ai_switch.c). This
- * is a port of that function, not a heuristic of its own:
+ * Which Pokémon the trainer sends out next, as the ROM decides it. Every Kudzu trainer carries
+ * AI_FLAG_SMART_TRAINER (AI_FLAG_SMART_MON_CHOICES), so in singles the choice is GetBestMonNull
+ * (src/battle_ai_switch.c): Pokémon Null's switch-in table, ported here line for line.
  *
- *   for every healthy bench Pokémon the AI works out
- *     - how many hits the player's best move needs to KO it (median roll, after
- *       entry hazards, with Leftovers / Black Sludge / status / weather ticking
- *       and Focus Sash / Sturdy / a healing berry counted),
- *     - the same for the player's best PRIORITY move,
- *     - for each of its own moves: the damage, the hits to KO the player, who
- *       moves first, and so whether it "wins the 1v1" - which it must do against
- *       both the best move and the best priority move,
- *   sorts candidates into categories, and takes the first category that has
- *   anyone in it:
+ *   Every healthy bench Pokémon gets one score, and the highest comes in:
+ *     +5  outspeeds you and OHKOs (a priority move counts as outspeeding; so does yours: if your priority
+ *         move OHKOs it, it does not outspeed you unless its own move has more priority)
+ *     +4  OHKOs you moving second, even if you would OHKO it first
+ *     +3  outspeeds you and KOs in no more hits than you need to KO it
+ *     +2  moves second and KOs in fewer hits than you need
+ *     +1  outspeeds you
+ *      0  otherwise
+ *     -1  moves second and you OHKO it
+ *     Imposter Ditto +3, Wynaut / Wobbuffet +2, Palafin (Zero) +4, as in Null.
+ *     A Support Pokémon that isn't at -1 gets +2 10% of the time. The prediction shows the usual 90% result and
+ *     says so in the reason; Support = IsSupportMoveset (src/battle_ai_util.c), see isSupport below.
+ *   "If it switches out" (mid-battle) it takes your hit on the way in: -2 if that OHKOs it, -1 if it moves
+ *   second and that 2HKOs it, and it only switches to a score of 0 or more.
+ *   After a KO with nothing above 0 it sends the one that does the most damage without being OHKO'd.
+ *   Ties go to the Pokémon FURTHEST DOWN the party (Kudzu's boss teams are built for that: the ace sits in
+ *   slot 2). The party strip lists the bench in that order, so the first one listed wins a tie.
  *
- *     after a KO    trapper > fast OHKO > slow OHKO > fast 2HKO > slow 2HKO >
- *                   resists + super-effective move > resists > Baton Pass >
- *                   wins the 1v1 > deals any damage
- *     mid-battle    trapper > resists + SE move > resists > takes 4+ hits >
- *                   Baton Pass > wins the 1v1
+ *   Your hits on it: your best move's median roll, after entry hazards, with Leftovers / Black Sludge /
+ *   status / weather ticking and Focus Sash / Sturdy / a healing berry counted. Its hits on you: its own
+ *   median roll too, so the pick is always one name. Explosion-type moves, Final Gambit, OHKO moves and a
+ *   move that still has to charge don't count as its attacks here, as they don't count as KOs when it picks
+ *   a move.
  *
- *   Within a category the LAST one in party order is sent, except the type
- *   matchup, defensive and damage categories, which send the best one. With
- *   nobody in any category the last healthy Pokémon goes out.
+ * A Mega Stone holder is weighed as its BASE form, because that is what the ROM does (see benchFrom): the
+ * Mega copy the data export adds for the calculator is never a candidate.
  *
- * It is a percentage rather than a name because Kudzu's AI rolls a random damage
- * roll for each of its own attacks (AI_GetDamage, the Run & Bun behaviour), so
- * "can it OHKO" is a coin-flip whenever the range straddles the player's HP. The
- * rolls are sampled with a fixed seed: the same board always shows the same
- * numbers.
- *
- * A Mega Stone holder is weighed as its BASE form, because that is what the ROM
- * does (see benchFrom): the Mega copy the data export adds for the calculator is
- * never a candidate.
- *
- * Not modelled: Wish / Healing Wish / Lunar Dance arriving with the switch-in
- * (healInfo), Truant, doubles (the ROM falls back to a simpler routine there),
- * AI_FLAG_ACE_POKEMON / RANDOMIZE_SWITCHIN, which no Kudzu trainer sets, and a
- * Pokémon that has ALREADY Mega Evolved this battle and then switched out - its
- * party slot holds the Mega species until the battle ends, so the ROM would weigh
- * it as the Mega, and this still weighs the base form.
+ * Not modelled: Wish / Healing Wish / Lunar Dance arriving with the switch-in (healInfo), Truant, doubles
+ * (the ROM uses its older routine there), AI_FLAG_ACE_POKEMON, which no Kudzu trainer sets, and a Pokémon
+ * that has ALREADY Mega Evolved this battle and then switched out - its party slot holds the Mega species
+ * until the battle ends, so the ROM would weigh it as the Mega, and this still weighs the base form.
  */
 (function (root) {
     "use strict";
-    var SAMPLES = 1500;
     var STORAGE_KEY = "kudzuAiSwitch";
+    var HITS_TO_KO_NEVER = 100; // battle_ai_main.h: a move that can't add up to a KO by repeating it (Super Fang, ...)
     var H = null;
     var state = { mode: "ko", open: true, last: null };
-
-    var CATEGORY_LABEL = {
-        trapper: "traps you and wins", revengeFast: "outspeeds and OHKOs", revengeSlow: "OHKOs (moves second)",
-        threatenFast: "outspeeds and 2HKOs", threatenSlow: "2HKOs (moves second)",
-        typeEffective: "resists you, has a super-effective move", typeMatchup: "resists you",
-        defensive: "takes 4+ hits", batonPass: "Baton Pass", generic: "wins the 1v1",
-        damage: "best damage left", fallback: "last one left in party order", none: "would not switch"
-    };
-    var ORDER_KO = ["trapper", "revengeFast", "revengeSlow", "threatenFast", "threatenSlow", "typeEffective", "typeMatchup", "batonPass", "generic", "damage"];
-    var ORDER_MID = ["trapper", "typeEffective", "typeMatchup", "defensive", "batonPass", "generic"];
-    // Categories where the ROM tracks a best candidate instead of taking the last in party order.
-    var BEST_OF = { typeEffective: 1, typeMatchup: 1, defensive: 1, damage: 1 };
 
     function isKudzu() { return typeof TITLE !== "undefined" && TITLE === "Kudzu" && typeof backup_data !== "undefined" && backup_data && backup_data.ai; }
     function load() {
         try { var s = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); if (s.mode) state.mode = s.mode; if (s.open === false) state.open = false; } catch (e) { /* ignore */ }
     }
     function save() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ mode: state.mode, open: state.open })); } catch (e) { /* ignore */ } }
-
-    // mulberry32: small, fast, and good enough to pick 1-of-16 a few thousand times
-    function rng(seed) {
-        var a = seed >>> 0;
-        return function () {
-            a = (a + 0x6D2B79F5) >>> 0;
-            var t = a;
-            t = Math.imul(t ^ (t >>> 15), t | 1);
-            t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-            return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-        };
-    }
-
-    // ------------------------------------------------------------------
-    // GetBattlerTypeMatchup: the player's own TYPES against the candidate, summed over the two
-    // attacking types (one type counts twice). 2.0 is neutral; an immunity counts as 0.1.
-    function typeMatchup(pl, cand, field) {
-        function one(atkType) {
-            var v = 1, seen = {};
-            cand.types.forEach(function (dt) { if (seen[dt]) return; seen[dt] = 1; v *= H.chartMult(atkType, dt, field); });
-            return v === 0 ? 0.1 : v;
-        }
-        var t1 = pl.types[0], t2 = pl.types[1] || pl.types[0];
-        var e1 = one(t1);
-        var e2 = t2 !== t1 ? one(t2) : e1;
-        return e1 + e2;
-    }
 
     // GetSwitchinHazardsDamage
     function hazardDamage(b, field) {
@@ -187,103 +141,136 @@
         if (!moldBreaker && b.ability === "Disguise" && /^Mimikyu/.test(b.name || "") && !/Busted/.test(b.name || "")) hits++;
         return hits;
     }
-    // CanSwitchinWin1v1
-    function canWin1v1(hitsToKOAI, hitsToKOPlayer, first, free) {
-        if (hitsToKOAI === 0 && hitsToKOPlayer > 0) return true;
-        if (hitsToKOPlayer === 0 && hitsToKOAI > 0) return false;
-        if (hitsToKOPlayer === 0 && hitsToKOAI === 0) return false;
-        if (free && (hitsToKOAI > hitsToKOPlayer || (hitsToKOAI === hitsToKOPlayer && first))) return true;
-        return hitsToKOAI > hitsToKOPlayer + 1 || (hitsToKOAI === hitsToKOPlayer + 1 && first);
+    // A move that still has to charge this turn (IsTwoTurnNotSemiInvulnerableMove)
+    function mustCharge(cand, m, field) {
+        var e = H.eff(m);
+        if (e !== "SOLAR_BEAM" && e !== "TWO_TURNS_ATTACK") return false;
+        if (H.hold(cand) === "POWER_HERB") return false;
+        var cw = m.d && m.d.chargeWeather;
+        if (cw === "SUN" && (H.weatherIs(field, H.SUN) || cand.ability === "Mega Sol")) return false;
+        if (cw === "RAIN" && H.weatherIs(field, H.RAIN)) return false;
+        return true;
     }
-    // AI_CanSwitchinAbilityTrapOpponent
-    function abilityTraps(ability, pl, field, playerLastMon) {
-        if (H.canBattlerEscape(pl)) return false;
-        if (playerLastMon) return false;
-        if (ability === "Shadow Tag") return pl.ability !== "Shadow Tag";
-        if (ability === "Arena Trap") return H.isGrounded(pl, field);
-        if (ability === "Magnet Pull") return H.hasType(pl, "Steel");
-        return false;
+    // Its hits to KO the player with one move on the median roll (GetSwitchinHitsToKOPlayer). 0 = no damage.
+    function hitsToKOPlayer(dmg, plHp, m, endure) {
+        if (!dmg) return 0;
+        var hits = Math.ceil(plHp / dmg);
+        if (hits > 1 && !H.canMoveRepeatToKO(m)) return HITS_TO_KO_NEVER; // Super Fang and friends never add up to a KO
+        if (hits === 1 && endure) hits = 2;                               // Focus Sash / Sturdy on the player
+        return hits;
     }
 
     // ------------------------------------------------------------------
-    // One candidate: everything that does not depend on the AI's damage rolls, plus the rolls.
-    function analyse(ctx, free, playerLastMon) {
+    // One candidate: the numbers Null's table reads.
+    function analyse(ctx, species) {
         var cand = ctx.ai, pl = ctx.pl, field = ctx.field;
         // GetMaxDamagePlayerCouldDealToSwitchin / ...Priority... (AI_DEFENDING: the median roll)
         var best = null, bestDmg = 0, bestPri = null, bestPriDmg = 0;
         pl.moves.forEach(function (m) {
             if (!m.present || H.isStatus(m) || H.eff(m) === "FOCUS_PUNCH") return;
             var d = m.sim.med || 0;
+            // Super Fang and friends can't add up to a KO (CanMoveRepeatToKO); switchinHitsToKO repeats this damage
+            if (!H.canMoveRepeatToKO(m) && d < cand.hp) d = 0;
             if (d > bestDmg) { bestDmg = d; best = m; }
             if (H.movePriority(pl, m, field) > 0 && d > bestPriDmg) { bestPriDmg = d; bestPri = m; }
         });
         var hitsAI = switchinHitsToKO(bestDmg, cand, pl, field);
         var hitsAIPri = switchinHitsToKO(bestPriDmg, cand, pl, field);
-        var matchup = typeMatchup(pl, cand, field);
-        var traps = abilityTraps(cand.ability, pl, field, playerLastMon) || (cand.ability === "Trace" && abilityTraps(pl.ability, pl, field, playerLastMon));
-        var moves = cand.moves.filter(function (m) { return m.present; }).map(function (m) {
-            var status = H.isStatus(m);
-            var rolls = (m.sim.rolls && m.sim.rolls.length) ? m.sim.rolls : [m.sim.med || 0];
-            if (m.effv === 0 || m.blocked) rolls = [0];
-            return {
-                m: m, name: m.name, status: status, rolls: rolls,
-                first: H.whoStrikesFirst(cand, pl, m, best, true, field) === 1,
-                firstPri: H.whoStrikesFirst(cand, pl, m, bestPri, true, field) === 1,
-                batonPass: H.eff(m) === "BATON_PASS", explosion: H.isExplosion(m),
-                superEffective: !status && m.effv >= 2,
-                endure: H.canEndureHit(cand, pl, m)
-            };
+        // Your priority move that OHKOs it goes first, unless its own move has more priority
+        function movesFirst(m) {
+            if (H.whoStrikesFirst(cand, pl, m, best, true, field) !== 1) return false;
+            return !(hitsAIPri === 1 && H.whoStrikesFirst(cand, pl, m, bestPri, true, field) !== 1);
+        }
+        // Its attacks: fewest hits wins, and on equal hits one that moves first
+        var bestHits = 0, bestFirst = false, ohko = false, ohkoFast = false, bestDamage = 0;
+        cand.moves.forEach(function (m) {
+            if (!m.present || H.isStatus(m)) return;
+            if (H.isExplosion(m) || H.eff(m) === "FINAL_GAMBIT" || H.eff(m) === "OHKO" || mustCharge(cand, m, field)) return;
+            var dmg = (m.effv === 0 || m.blocked) ? 0 : (m.sim.med || 0);
+            var hits = hitsToKOPlayer(dmg, pl.hp, m, H.canEndureHit(cand, pl, m));
+            if (dmg > bestDamage) bestDamage = dmg;
+            if (hits === 0 || hits >= HITS_TO_KO_NEVER) return;
+            var first = movesFirst(m);
+            if (hits === 1) { ohko = true; if (first) ohkoFast = true; }
+            if (!bestHits || hits < bestHits || (hits === bestHits && first && !bestFirst)) { bestHits = hits; bestFirst = first; }
         });
-        return { ctx: ctx, hitsAI: hitsAI, hitsAIPri: hitsAIPri, matchup: matchup, traps: traps, moves: moves,
-                 bestPlayerMove: best ? best.name : null, bestPlayerDmg: bestDmg, free: free };
+        var faster = bestHits ? bestFirst : movesFirst(null);
+        var special = null;
+        if (species === "Ditto" && cand.ability === "Imposter") special = { score: 3, why: "Imposter Ditto" };
+        else if (species === "Wynaut" || species === "Wobbuffet") special = { score: 2, why: species };
+        else if (species === "Palafin" && cand.ability === "Zero to Hero") special = { score: 4, why: "Palafin (Zero)" };
+        return { ctx: ctx, hitsAI: hitsAI, bestPlayerMove: best ? best.name : null, bestHits: bestHits, faster: faster,
+                 ohko: ohko, ohkoFast: ohkoFast, bestDamage: bestDamage, special: special, support: isSupport(cand) };
     }
 
-    // One pass of the ROM's loop over a candidate, for one set of rolls. Returns the categories it
-    // lands in and the numbers the "best of" categories compare.
-    function categorise(a, plHp, rand) {
-        var out = { cats: {}, maxDamage: 0 };
-        var free = a.free, hitsAI = a.hitsAI;
-        for (var i = 0; i < a.moves.length; i++) {
-            var mv = a.moves[i];
-            var dmg = mv.rolls.length === 1 ? mv.rolls[0] : mv.rolls[Math.floor(rand() * mv.rolls.length)];
-            var hitsPl = dmg === 0 ? 0 : Math.ceil(plHp / dmg);
-            if (hitsPl === 1 && mv.endure) hitsPl = 2;
-            var win = canWin1v1(hitsAI, hitsPl, mv.first, free) && canWin1v1(a.hitsAIPri, hitsPl, mv.firstPri, free);
-            if (mv.batonPass && ((mv.first && hitsAI > 1) || hitsAI > 2)) out.cats.batonPass = 1;
-            if (a.matchup < 2 && win) out.cats.typeMatchup = 1;
-            if (hitsAI > 3 && win) out.cats.defensive = 1;
-            if (win) out.cats.generic = 1;
-            if (mv.status) continue;
-            if (a.matchup < 2 && mv.superEffective && win) out.cats.typeEffective = 1;
-            if (mv.explosion && dmg < plHp) continue;
-            if (dmg > 0 && ((free && hitsAI > 1) || hitsAI > 2)) { out.cats.damage = 1; if (dmg > out.maxDamage) out.maxDamage = dmg; }
-            if (dmg >= plHp && win) out.cats[mv.first ? "revengeFast" : "revengeSlow"] = 1;
-            if (dmg >= Math.floor(plHp / 2) + (plHp % 2) && win) out.cats[mv.first ? "threatenFast" : "threatenSlow"] = 1;
-            if (a.traps && win) out.cats.trapper = 1;
-        }
-        return out;
+    // IsSupportMoveset (src/battle_ai_util.c): at most one attack, none above 75 power, and a move that does a
+    // support job. Utility attacks and guaranteed Speed-drop attacks don't count as attacks.
+    var SUPPORT_UTILITY = ["Fake Out", "Feint", "Upper Hand", "Endeavor", "Super Fang", "Dragon Tail", "Circle Throw",
+        "Knock Off", "Foul Play", "Future Sight", "Bug Bite", "Pollen Puff"];
+    var SUPPORT_ROLE = ["SPIKES", "TOXIC_SPIKES", "STEALTH_ROCK", "STICKY_WEB", "REFLECT", "LIGHT_SCREEN", "AURORA_VEIL",
+        "SAFEGUARD", "MIST", "TAILWIND", "TRICK_ROOM", "WISH", "HEAL_BELL", "RESTORE_HP", "SOFTBOILED", "ROOST", "MORNING_SUN",
+        "SYNTHESIS", "MOONLIGHT", "REST", "LIFE_DEW", "SHORE_UP", "STRENGTH_SAP", "PAIN_SPLIT", "NON_VOLATILE_STATUS", "YAWN",
+        "LEECH_SEED", "TAUNT", "ENCORE", "HAZE", "ROAR", "MEMENTO", "HEALING_WISH", "PARTING_SHOT", "BATON_PASS", "SHED_TAIL",
+        "WEATHER", "WEATHER_AND_SWITCH", "GRASSY_TERRAIN", "ELECTRIC_TERRAIN", "MISTY_TERRAIN", "PSYCHIC_TERRAIN", "CONFUSE",
+        "SWAGGER", "FLATTER", "PERISH_SONG", "MEAN_LOOK", "DESTINY_BOND", "TRICK", "HEAL_PULSE", "DEFOG", "FOLLOW_ME",
+        "HELPING_HAND", "SUBSTITUTE"];
+    function isSupport(mon) {
+        if (mon.ability === "Imposter") return false;
+        var attacks = 0, hasRole = false, tooStrong = false;
+        mon.moves.forEach(function (m) {
+            if (!m.present) return;
+            var pow = H.power(m);
+            if (!pow) { if (SUPPORT_ROLE.indexOf(H.eff(m)) !== -1) hasRole = true; return; }
+            if (SUPPORT_UTILITY.indexOf(m.name) !== -1) return;
+            var speedControl = H.fx(m).some(function (f) {
+                return (f[0] === "SPD_MINUS_1" || f[0] === "SPD_MINUS_2") && !f[2] && (f[1] === 0 || f[1] >= 100);
+            });
+            if (speedControl) return;
+            if ((m.name === "Surf" || m.name === "Dive") && mon.ability === "Gulp Missile") return;
+            if (pow > 75) tooStrong = true;
+            attacks++;
+        });
+        return !tooStrong && attacks <= 1 && hasRole;
     }
 
-    function pick(results, cands, free) {
-        var order = free ? ORDER_KO : ORDER_MID;
-        for (var c = 0; c < order.length; c++) {
-            var cat = order[c], inCat = [];
-            for (var i = 0; i < cands.length; i++) if (results[i].cats[cat]) inCat.push(i);
-            if (!inCat.length) continue;
-            if (!BEST_OF[cat]) return { index: inCat[inCat.length - 1], cat: cat };   // last in party order
-            var bestI = inCat[0];
-            for (var k = 1; k < inCat.length; k++) {
-                var j = inCat[k];
-                // strict comparisons, so the earliest party slot keeps a tie - as in the ROM
-                if (cat === "damage" ? results[j].maxDamage > results[bestI].maxDamage
-                    : cat === "defensive" ? cands[j].hitsAI > cands[bestI].hitsAI
-                    : cands[j].matchup < cands[bestI].matchup) bestI = j;
-            }
-            return { index: bestI, cat: cat };
+    // Null's table (GetNullSwitchinScore). free = after a KO; otherwise it takes the player's hit on the way in.
+    function scoreOf(a, free) {
+        var s, why;
+        if (a.ohko) {
+            if (a.ohkoFast) { s = 5; why = "outspeeds and OHKOs"; }
+            else { s = 4; why = "OHKOs, moving second"; }
         }
-        if (!free) return { index: -1, cat: "none" };
-        // GetValidSwitchinCandidate: the last valid Pokémon in party order
-        return { index: cands.length - 1, cat: "fallback" };
+        else if (a.bestHits && a.faster && (a.hitsAI === 0 || a.bestHits <= a.hitsAI)) { s = 3; why = "outspeeds, KOs first"; }
+        else if (a.bestHits && !a.faster && (a.hitsAI === 0 || a.bestHits < a.hitsAI)) { s = 2; why = "KOs first, moving second"; }
+        else if (a.faster) { s = 1; why = "outspeeds"; }
+        else if (a.hitsAI === 1) { s = -1; why = "moves second, OHKO'd"; }
+        else { s = 0; why = "no edge"; }
+        if (a.special) { s = a.special.score; why = a.special.why; }
+        if (a.support && s !== -1) why += "; Support: +2 one time in ten";
+        if (!free) {
+            if (a.hitsAI === 1) { s -= 2; why += "; OHKO'd coming in"; }
+            else if (!a.faster && a.hitsAI === 2) { s -= 1; why += "; 2HKO'd coming in"; }
+        }
+        return { score: s, why: why };
+    }
+
+    // Which one comes in. cands are in party order, so the last of equals is the one furthest down the party.
+    // free: after a KO. optional: a mid-battle switch it may skip (it only switches to a score of 0 or more).
+    function pick(cands, scores, free, optional) {
+        var best = -Infinity, i, pool = [], reason = "score";
+        for (i = 0; i < scores.length; i++) if (scores[i].score > best) best = scores[i].score;
+        if (!scores.length || (optional && best < 0)) return { index: -1, reason: "none" };
+        for (i = 0; i < scores.length; i++) if (scores[i].score === best) pool.push(i);
+        if (free && best <= 0) {
+            // Nothing above 0 after a KO: the one that does the most damage without being OHKO'd
+            var safe = [], maxDmg = -1;
+            for (i = 0; i < cands.length; i++) if (cands[i].hitsAI !== 1) safe.push(i);
+            if (!safe.length) for (i = 0; i < cands.length; i++) safe.push(i);
+            safe.forEach(function (j) { if (cands[j].bestDamage > maxDmg) maxDmg = cands[j].bestDamage; });
+            pool = safe.filter(function (j) { return cands[j].bestDamage === maxDmg; });
+            reason = "damage";
+        }
+        return { index: pool[pool.length - 1], reason: reason };
     }
 
     // ------------------------------------------------------------------
@@ -390,40 +377,31 @@
             catch (e) { console.error("[Kudzu AI switch]", b.setId, e); return; }
             var ctx = root.KudzuAIUI.buildModel(results, o);
             if (!ctx) return;
-            var a = analyse(ctx, free, !!o.playerLastMon);
+            var a = analyse(ctx, b.species);
             a.bench = b;
             cands.push(a);
         });
         if (!cands.length) return { mode: mode, candidates: [], reason: "could not calculate the bench" };
 
-        var plHp = cands[0].ctx.pl.hp;
-        var wins = cands.map(function () { return { n: 0, cats: {} }; });
-        var none = 0;
-        var deterministic = cands.every(function (a) { return a.moves.every(function (m) { return m.rolls.length === 1; }); });
-        var n = deterministic ? 1 : SAMPLES;
-        var rand = rng(0x4B55445A);       // "KUDZ": the same board always gives the same numbers
-        for (var s = 0; s < n; s++) {
-            var res = cands.map(function (a) { return categorise(a, plHp, rand); });
-            var p = pick(res, cands, free);
-            if (p.index < 0) { none++; continue; }
-            wins[p.index].n++;
-            wins[p.index].cats[p.cat] = (wins[p.index].cats[p.cat] || 0) + 1;
-        }
+        // "If it switches out" is a switch it may skip: it only switches to a score of 0 or more
+        var scores = cands.map(function (a) { return scoreOf(a, free); });
+        var p = pick(cands, scores, free, !free);
         var out = cands.map(function (a, i) {
-            var catList = Object.keys(wins[i].cats).sort(function (x, y) { return wins[i].cats[y] - wins[i].cats[x]; });
+            var chosen = i === p.index;
+            var why = scores[i].why;
+            if (chosen && p.reason === "damage") why = "most damage without being OHKO'd (nothing scores above 0)";
             return {
                 setId: a.bench.setId, species: a.bench.species, slot: a.bench.subIndex + 1,
-                chance: wins[i].n / n,
-                why: catList.map(function (c) { return { cat: c, label: CATEGORY_LABEL[c], share: wins[i].cats[c] / n }; }),
-                hitsToKOIt: a.hitsAI, playerBestMove: a.bestPlayerMove, typeMatchup: a.matchup, traps: a.traps
+                score: scores[i].score, chance: chosen ? 1 : 0, why: [{ label: why }],
+                hitsToKOIt: a.hitsAI, playerBestMove: a.bestPlayerMove
             };
         });
-        return { mode: mode, candidates: out, stays: none / n, samples: n, player: p1.name, playerHp: plHp, formCopies: roster.formCopies };
+        return { mode: mode, candidates: out, stays: p.index < 0 ? 1 : 0, player: p1.name, playerHp: cands[0].ctx.pl.hp, formCopies: roster.formCopies };
     }
 
     // ------------------------------------------------------------------
     function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
-    function pct(v) { var p = Math.round(v * 1000) / 10; return (p === 100 || p === 0 ? p.toFixed(0) : p.toFixed(1)) + "%"; }
+    function score(s) { return (s > 0 ? "+" : "") + s; }
 
     function ensureDom() {
         if ($("#kz-switch-panel").length) return;
@@ -468,35 +446,32 @@
         }
         if (!r) { body.empty(); note.text(""); headline.empty(); return; }
         if (!r.candidates.length) { body.html('<div class="kz-switch-empty">' + esc(r.reason || "nothing to predict") + "</div>"); note.text(""); headline.empty(); return; }
-        var sorted = r.candidates.slice().sort(function (a, b) { return b.chance - a.chance || a.slot - b.slot; });
-        var top = sorted[0];
-        var likely = sorted.filter(function (c) { return c.chance >= 0.05; }).slice(0, 3);
+        // The pick first, then by score; equal scores in tie order (furthest down the party first), as the strip lists them
+        var sorted = r.candidates.slice().sort(function (a, b) { return b.chance - a.chance || b.score - a.score || b.slot - a.slot; });
+        var top = sorted[0].chance > 0 ? sorted[0] : null;
         headline.html('<span class="kz-ai-next-label">' + (r.mode === "mid" ? "Switches to" : "Next in") + "</span> "
-            + (likely.length ? likely.map(function (c, i) {
-                return '<span class="kz-ai-next-mon' + (i === 0 ? " top" : "") + '">' + esc(c.species) + " " + pct(c.chance) + "</span>";
-            }).join(" ") : '<span class="kz-ai-next-mon">stays in</span>')
-            + (top.why.length ? ' <span class="kz-ai-next-why">' + esc(top.why[0].label) + "</span>" : ""));
-        note.text("vs " + r.player + " at " + r.playerHp + " HP" + (r.samples > 1 ? " · AI damage rolls sampled" : ""));
-        // Badges on the party strip, so the answer is where the eye already is.
+            + (top ? '<span class="kz-ai-next-mon top">' + esc(top.species) + " " + score(top.score) + '</span> <span class="kz-ai-next-why">' + esc(top.why[0].label) + "</span>"
+                : '<span class="kz-ai-next-mon">stays in</span>'));
+        note.text("vs " + r.player + " at " + r.playerHp + " HP · median damage");
+        // Each bench Pokémon's score on the party strip, so the answer is where the eye already is.
         r.candidates.forEach(function (c) {
             var img = $(".trainer-pok-list.opposing .trainer-pok").filter(function () { return $(this).attr("data-id") === c.setId; }).first();
             if (!img.length) return;
             var box = img.closest(".trainer-pok-container");
-            if (c.chance > 0) box.append('<span class="kz-switch-badge' + (c === top ? " top" : "") + '">' + pct(c.chance) + "</span>");
-            if (c === top && c.chance > 0) box.addClass("kz-switch-likely");
+            box.append('<span class="kz-switch-badge' + (c === top ? " top" : "") + '">' + score(c.score) + "</span>");
+            if (c === top) box.addClass("kz-switch-likely");
         });
         if (!state.open) { body.empty(); return; }
         var html = "";
         sorted.forEach(function (c) {
-            var why = c.why.length ? c.why.map(function (w) { return esc(w.label) + (c.why.length > 1 ? " " + pct(w.share) : ""); }).join(" · ") : "—";
-            html += '<div class="kz-switch-row' + (c === top && c.chance > 0 ? " top" : "") + (c.chance === 0 ? " zero" : "") + '" data-id="' + esc(c.setId) + '" title="Click to load it as the opponent">'
-                + '<span class="kz-switch-pct">' + pct(c.chance) + "</span>"
-                + '<span class="kz-switch-name">' + esc(c.species) + ' <small>slot ' + c.slot + "</small></span>"
-                + '<span class="kz-switch-why">' + why + "</span>"
+            html += '<div class="kz-switch-row' + (c === top ? " top" : " zero") + '" data-id="' + esc(c.setId) + '" title="Click to load it as the opponent">'
+                + '<span class="kz-switch-pct">' + score(c.score) + "</span>"
+                + '<span class="kz-switch-name">' + esc(c.species) + (c === top ? " <small>comes in</small>" : "") + "</span>"
+                + '<span class="kz-switch-why">' + esc(c.why[0].label) + "</span>"
                 + '<span class="kz-switch-meta">' + (c.hitsToKOIt === 0 ? "you cannot hurt it" : "you KO it in " + c.hitsToKOIt + (c.playerBestMove ? " (" + esc(c.playerBestMove) + ")" : ""))
-                + (c.traps ? " · traps" : "") + "</span></div>";
+                + "</span></div>";
         });
-        if (r.stays > 0) html += '<div class="kz-switch-row zero"><span class="kz-switch-pct">' + pct(r.stays) + '</span><span class="kz-switch-name">stays in</span><span class="kz-switch-why">nobody on the bench is a good enough switch</span><span class="kz-switch-meta"></span></div>';
+        if (r.stays > 0) html += '<div class="kz-switch-row top"><span class="kz-switch-pct"></span><span class="kz-switch-name">stays in</span><span class="kz-switch-why">nobody on the bench scores 0 or more</span><span class="kz-switch-meta"></span></div>';
         // The party strip shows a seventh icon that this list does not; say why, once.
         (r.formCopies || []).forEach(function (f) {
             html += '<div class="kz-switch-foot">' + esc(f.species) + " is not a candidate: on the bench the AI weighs "
@@ -529,8 +504,8 @@
     root.KudzuAISwitch = {
         refresh: refresh, queueRefresh: queueRefresh, predict: predict, last: function () { return state.last; },
         // exposed for the test harness
-        _canWin1v1: canWin1v1, _switchinHitsToKO: switchinHitsToKO, _typeMatchup: typeMatchup, _pick: pick, _categorise: categorise,
-        _bench: benchFrom,
+        _scoreOf: scoreOf, _pick: pick, _isSupport: function (mon) { if (!H) H = root.KudzuAIEngineCore; return isSupport(mon); }, _hitsToKOPlayer: function (dmg, plHp, m, endure) { if (!H) H = root.KudzuAIEngineCore; return hitsToKOPlayer(dmg, plHp, m, endure); },
+        _switchinHitsToKO: switchinHitsToKO, _bench: benchFrom,
         _weatherImpact: function (b, field) { if (!H) H = root.KudzuAIEngineCore; return weatherImpact(b, field); }
     };
 })(typeof window !== "undefined" ? window : this);

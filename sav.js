@@ -168,6 +168,15 @@ function parseBoxMon(buf, base, L, ML) {
     abilityNum: S3.abilityNum ? m(S3.abilityNum) : null,
     metLevel: m(S3.metLevel),
     metLocation: m(S3.metLocation),
+    metGame: S3.metGame ? m(S3.metGame) : null,
+    otGender: S3.otGender ? m(S3.otGender) : null,
+    fateful: S3.modernFatefulEncounter ? !!m(S3.modernFatefulEncounter) : false,
+    pokerus: S3.pokerus ? m(S3.pokerus) : 0,
+    markings: pick(F.markings, rd8(v, base + F.markings.offset)),
+    compressedStatus: pick(F.compressedStatus, rd8(v, base + F.compressedStatus.offset)),
+    // GET_SHINY_VALUE < SHINY_ODDS, flipped by the modifier (MON_DATA_IS_SHINY).
+    isShiny: ((((otId >>> 16) ^ (otId & 0xFFFF) ^ (personality >>> 16) ^ (personality & 0xFFFF)) >>> 0) < 8)
+      !== !!((rd16(v, base + F.hpLost.offset) >>> F.shinyModifier.bits[0]) & 1),
   };
 }
 
@@ -188,6 +197,7 @@ function parsePartyMon(buf, base, L, ML) {
     spDefense: rd16(v, base + P.spDefense.offset),
   };
   box.status = rd32(v, base + P.status.offset);
+  box.mail = P.mail ? rd8(v, base + P.mail.offset) : null;
   return box;
 }
 
@@ -362,6 +372,7 @@ function readBag(sb1, B) {
   return {
     offset: B.offset,
     keyAgreed,
+    key: keyAgreed ? key : null,
     emptySlots: total,
     slots: raw.map((s) => ({
       pocket: s.pocket, member: s.member, itemId: s.itemId,
@@ -470,6 +481,14 @@ function parseSav(bytes, L, ML) {
   // Party.
   const B1 = L.saveBlock1;
   const v1 = new DataView(sb1);
+  // money, coins and registeredItemSelect sit directly before pcItems in
+  // SaveBlock1, and both money and coins are XORed with the encryption key.
+  if (L.bag && L.bag.pcItems) {
+    const key = v2.getUint32(B2.encryptionKey ?? 0xAC, true);
+    const at = L.bag.pcItems.offset - 8;
+    trainer.money = (v1.getUint32(at, true) ^ key) >>> 0;
+    trainer.coins = (v1.getUint16(at + 4, true) ^ key) & 0xFFFF;
+  }
   const cap = findLevelCap(sb1);
   const flags = cap ? readFlags(sb1, cap.varsOffset, L.flags) : null;
   const partyCount = Math.min(v1.getUint8(B1.playerPartyCount), B1.partySize);
@@ -524,6 +543,35 @@ function parseSav(bytes, L, ML) {
     levelCap: cap,
     flags,
     bag: readBag(sb1, L.bag),
+    challenge: readChallenge(v2, flags, L.challenge, cm, term),
+    romVersion: L.hackVersion && L.hackVersion.saveOffsetVerified
+      ? v2.getUint16(L.hackVersion.saveOffset, true) : null,
     warnings,
+  };
+}
+
+/**
+ * The Elite Four Challenge block in SaveBlock2, or null for a normal save.
+ *
+ * Only a save with FLAG_CHALLENGE_MODE set is a challenge: the block sits in
+ * SaveBlock2's spare tail, so an ordinary save holds zeros or leftovers there,
+ * never something to trust. Without readable flags nothing is claimed either.
+ */
+function readChallenge(v2, flags, C, charmap, terminator) {
+  if (!C || !C.block || !flags || !flags.isSet(C.flag)) return null;
+  const B = C.block;
+  const code = [];
+  for (let i = 0; i < B.seedCodeBytes; i += 1) code.push(v2.getUint8(B.seedCode + i));
+  const e4 = {};
+  for (const [who, n] of Object.entries(C.eliteFourFlags || {})) e4[who] = !!flags.isSet(n);
+  return {
+    seedHash: v2.getUint32(B.seedHash, true),
+    seedCode: decodeName(code, charmap, terminator),
+    seedCodeBytes: code.slice(0, code.indexOf(terminator) < 0 ? code.length : code.indexOf(terminator)),
+    genVersion: v2.getUint16(B.genVersion, true),
+    attempts: v2.getUint16(B.attempts, true),
+    whiteouts: v2.getUint16(B.whiteouts, true),
+    introShown: !!flags.isSet(C.introFlag),
+    eliteFour: e4,     // beaten in the current League attempt
   };
 }

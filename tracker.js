@@ -98,6 +98,8 @@ function newRun() {
     deaths: [],
     defeated: {},          // TRAINER_CONSTANT -> {source, at}; see progress.js
     progress: {},          // what the last save read said; see progress.js
+    saveOwner: null,       // the trainer whose save this run follows; see progress.js
+    savePath: null,        // the .sav file this run follows; see progress.js
   };
 }
 let RUN = newRun();
@@ -225,11 +227,42 @@ function renderAll() {
   }
 }
 
+// Ids the hack renamed after runs were already saved with the old ones (2026-11-07:
+// Falkner's split and gym became Bugsy's, and three Viridian Forest trainers were
+// renamed). Mapped on load so an old run keeps its split stamps and beaten bosses.
+const LEGACY_SPLIT_IDS = { falkner: 'bugsy' };
+const LEGACY_TRAINER_IDS = {
+  TRAINER_LEADER_FALKNER: 'TRAINER_LEADER_BUGSY',
+  TRAINER_BUG_CATCHER_RICK: 'TRAINER_AROMA_LADY_TULIP',
+  TRAINER_BUG_CATCHER_ANTHONY: 'TRAINER_PICNICKER_ANTOINETTE',
+  TRAINER_BUG_CATCHER_CHARLIE: 'TRAINER_CAMPER_CHARLIE',
+};
+
+function migrateRunIds(run) {
+  const split = (v) => (typeof v === 'string' && LEGACY_SPLIT_IDS[v]) || v;
+  if (run.rules) run.rules.splitId = split(run.rules.splitId);
+  if (run.progress) run.progress.derivedSplitId = split(run.progress.derivedSplitId);
+  for (const rec of Object.values(run.encounters || {})) {
+    if (!rec || typeof rec !== 'object') continue;
+    for (const k of ['splitId', 'diedInSplit', 'caughtInSplit']) if (k in rec) rec[k] = split(rec[k]);
+  }
+  const defeated = run.defeated;
+  if (defeated && typeof defeated === 'object' && !Array.isArray(defeated)) {
+    for (const [oldId, newId] of Object.entries(LEGACY_TRAINER_IDS)) {
+      if (oldId in defeated) {
+        defeated[newId] ||= defeated[oldId];
+        delete defeated[oldId];
+      }
+    }
+  }
+}
+
 function adoptRun(doc) {
   RUN = Object.assign(newRun(), doc);
   RUN.rules = Object.assign(newRun().rules, doc.rules || {});
   if (!RUN.defeated || Array.isArray(RUN.defeated)) RUN.defeated = {};
   RUN.progress ||= {};
+  migrateRunIds(RUN);
   if (typeof buildAreas === 'function' && D.encounters) buildAreas();   // the unit rule may differ
 }
 
@@ -333,7 +366,7 @@ function buildAreas() {
 
   // splits.json `parts`: a location that does not own a map can take pieces of
   // it - Kindle Road's land and Surf tables in the Janine split while its
-  // fishing and Rock Smash stay with Kindle Road in the Falkner split, either
+  // fishing and Rock Smash stay with Kindle Road in the Bugsy split, either
   // Snorlax in the Janine split. The piece that stays with the owner keeps the
   // map's plain id, so a record made before the split existed stays where it
   // was; a moved piece is `<id>:<methods>` unless it took the whole table.
@@ -512,7 +545,7 @@ const isDupe = (sp, claimed) => (
  * The cap in force, and where the number came from.
  *
  * A split's entry cap is not the cap for most of that split: VAR_LEVEL_CAP is
- * raised mid-split too - Falkner's alone goes 0 -> 18 -> 24 -> 30 -> 33 - so
+ * raised mid-split too - Bugsy's alone goes 0 -> 18 -> 24 -> 30 -> 33 - so
  * the split boundary is the coarsest possible reading of it and is wrong for
  * most of a run. The save carries the live value, so it wins whenever there is
  * one.

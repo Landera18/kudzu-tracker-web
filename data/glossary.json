@@ -82,7 +82,9 @@
    "layers": null,
    "sourceNote": "Grassy Terrain Temporary (5 turns)",
    "text": "Grounded Pokémon recover 1/16 of their max HP each turn, Grass-type moves used by grounded Pokémon are 30% stronger, and Earthquake, Bulldoze and Magnitude do half damage to grounded Pokémon.",
-   "trainers": []
+   "trainers": [
+    "TRAINER_AROMA_LADY_NIKKI"
+   ]
   },
   {
    "enum": "STARTING_STATUS_PSYCHIC_TERRAIN",
@@ -97,7 +99,9 @@
    "text": "Grounded Pokémon can't be hit by priority moves, and Psychic-type moves used by grounded Pokémon are 30% stronger.",
    "trainers": [
     "TRAINER_PSYCHIC_VINCENT",
-    "TRAINER_SILPH_CO_11F_SABRINA"
+    "TRAINER_SILPH_CO_11F_SABRINA",
+    "TRAINER_FIVE_ISLAND_MEADOW_ROCKET_GRUNT_2",
+    "TRAINER_FIVE_ISLAND_MEADOW_ROCKET_GRUNT_3"
    ]
   },
   {
@@ -127,6 +131,7 @@
    "trainers": [
     "TRAINER_BURGLAR_LEWIS",
     "TRAINER_SCIENTIST_IVAN",
+    "TRAINER_RUIN_MANIAC_CARTER",
     "TRAINER_TEAM_ROCKET_ARCHER_MANSION"
    ]
   },
@@ -154,7 +159,9 @@
    "layers": null,
    "sourceNote": "Magic Room (Permanent)",
    "text": "Held items do nothing.",
-   "trainers": []
+   "trainers": [
+    "TRAINER_BURGLAR_ARNIE"
+   ]
   },
   {
    "enum": "STARTING_STATUS_MAGIC_ROOM_TEMPORARY",
@@ -181,7 +188,6 @@
    "sourceNote": "Wonder Room (Permanent)",
    "text": "Every Pokémon's Defense and Sp. Def are swapped.",
    "trainers": [
-    "TRAINER_BURGLAR_ARNIE",
     "TRAINER_SCIENTIST_TED",
     "TRAINER_YOUNGSTER_JOHNSON"
    ]
@@ -239,8 +245,7 @@
    "trainers": [
     "TRAINER_COOLTRAINER_JONAH",
     "TRAINER_BEAUTY_DALIA",
-    "TRAINER_PICNICKER_MARCY",
-    "TRAINER_PALACE_MAVEN_SPENSER"
+    "TRAINER_PICNICKER_MARCY"
    ]
   },
   {
@@ -744,7 +749,9 @@
    "layers": null,
    "sourceNote": "Sharp Steel Player",
    "text": "Like Stealth Rock, but Steel type: a Pokémon switching in on that side loses max HP by how well Steel hits it.",
-   "trainers": []
+   "trainers": [
+    "TRAINER_FILTHY_CHEATER"
+   ]
   },
   {
    "enum": "STARTING_STATUS_SHARP_STEEL_OPPONENT",
@@ -891,8 +898,8 @@
      "text": "Pokémon never gain EVs, from battles or anything else. Stats come from level, base stats, IVs and nature only."
     },
     {
-     "term": "Held items are never lost",
-     "text": "An item only goes away if it was actually used up in battle - a Berry eaten, a Focus Sash triggered, an item thrown with Fling, an Air Balloon popped. Anything merely taken away comes back after the battle: Knock Off, Trick and Switcheroo, Pickpocket and Magician, Corrosive Gas, Incinerate. Thief and Covet are plain attacks here and steal nothing."
+     "term": "Held items after battle",
+     "text": "Every held item that is not a Berry is back after the battle, even if it was used up, knocked off or swapped away (Gen 9 rules). A Berry that is gone, eaten or knocked off, stays gone. Gems, Weakness Policy, Blunder Policy, Booster Energy, Throat Spray, Cell Battery, Luminous Moss and Snowball are single-use: once one is gone it never comes back. Thief and Covet are plain attacks here and steal nothing."
     },
     {
      "term": "Tera Blast is a better Hidden Power",
@@ -905,6 +912,18 @@
     {
      "term": "Weather abilities",
      "text": "Weather set by an ability (Drizzle, Drought, Sand Stream, Snow Warning) lasts the whole battle rather than five turns."
+    },
+    {
+     "term": "Leaf Guard and Magma Armor",
+     "text": "Both also block critical hits, like Battle Armor and Shell Armor, on top of their usual effects. Mold Breaker gets through."
+    },
+    {
+     "term": "Confusion berries",
+     "text": "Figy, Wiki, Mago, Aguav and Iapapa Berries restore half of max HP once the holder is at 1/4 HP or below (Gen 7 rules). They still confuse a Pokémon that dislikes the flavor."
+    },
+    {
+     "term": "Micle Berry",
+     "text": "Raises the accuracy of the holder's next move by 1.5x instead of 1.2x (2x with Ripen)."
     },
     {
      "term": "No Sleep Clause",
@@ -946,16 +965,36 @@
      "text": "Status moves have their own rules, and most of them reach the same +6 as the best attack when they are useful - so a Pokémon with a good status move and a good attack can go either way. Setup moves are judged by whether it can safely set up against what you have out."
     },
     {
+     "term": "More PP for low-PP moves",
+     "text": "Moves you get 3 PP or less of (setup moves like Swords Dance, Encore, King's Shield and the like) have 8 PP on an opposing trainer's Pokémon. Revival Blessing keeps its 1 PP."
+    },
+    {
+     "term": "When it heals",
+     "text": "Recover, Roost, Slack Off and the like. It never heals at full HP, while badly poisoned (unless the move is Rest) or into an attack that does at least as much as the heal. Faster than you: it heals if you could knock it out now but not after healing; otherwise always at 40% HP or less, half the time below 66%. Slower: always below 50%, three times in four below 70%, and above that only when the heal lets it take one more hit."
+    },
+    {
      "term": "Knockouts",
-     "text": "It goes for the kill: an attack that knocks out your Pokémon always counts as its best attack. It also assumes a critical hit when its crit rate is at stage 3 or higher."
+     "text": "It goes for the kill: an attack that knocks out your Pokémon always counts as its best attack, except Explosion-type moves, Final Gambit, one-hit KO moves like Sheer Cold and a Sucker Punch it just used (below). When it has a knockout this turn it takes it instead of any status move: Trick Room, Tailwind, hazards, setup and Baton Pass all wait. It also assumes a critical hit when its crit rate is at stage 3 or higher."
+    },
+    {
+     "term": "Explosion, Memento and Final Gambit",
+     "text": "It never picks these just because they would knock you out. Explosion, Self-Destruct, Misty Explosion and Memento depend on its own HP: rarely above two-thirds, often below one-third, and always below 10%. Final Gambit is favoured when it is faster and has at least as much HP as your Pokémon. None of them on its last Pokémon while you still have others."
+    },
+    {
+     "term": "Sucker Punch and Thunderclap",
+     "text": "It uses them like any other attack, but right after using one it treats it as unusable 2 times out of 3, and its next strongest attack gets the bonus instead."
+    },
+    {
+     "term": "Meteor Beam and Electro Shot",
+     "text": "When they fire straight away (Power Herb, or rain for Electro Shot) it prefers them over its strongest attack. When they would need a charging turn it doesn't use them."
     },
     {
      "term": "Who comes in after a KO",
-     "text": "It checks every Pokémon left in its party against yours, in this order of preference: one that can trap yours; one that outspeeds and knocks yours out and wins the one-on-one; one that knocks yours out but is slower; one that 2-hits yours (faster first, then slower); one that resists your best attack and hits yours super-effectively; one that only resists; one that gains from healing waiting for it; a Baton Pass user; any that wins the one-on-one; and finally the one that does the most damage without being knocked out in one hit. When several Pokémon fit the matchup rules or the damage rule it takes the best of them; for the other rules it takes the one furthest down its party. A Pokémon switched in after a KO gets a free turn, so \"wins the one-on-one\" counts that."
+     "text": "It scores every Pokémon left in its party against yours and sends the highest. +5: it outspeeds yours and knocks it out in one hit (a priority move counts as outspeeding). +4: it knocks yours out in one hit moving second, even if you could knock it out first. +3: it outspeeds and knocks yours out in no more hits than you need to knock it out. +2: it moves second and knocks yours out in fewer hits. +1: it outspeeds. 0: none of these. -1: it moves second and you knock it out in one hit. Imposter Ditto counts as +3, Wynaut and Wobbuffet as +2, Palafin as +4. A Support Pokémon (one attack at most, none above 75 power, and a move that does a support job) gets +2 one time in ten, unless it is at -1. A tie goes to the one furthest down its party, and the calc lists its bench in that order, so the first one listed wins. If nothing scores above 0, the one that does the most damage without being knocked out in one hit comes in. Damage here is its average roll, so apart from the Support bonus the same board always gives the same pick."
     },
     {
      "term": "When it switches out",
-     "text": "Mid-battle it switches out when staying in is bad: all its moves are useless against yours, it is walled, badly statused, locked into a bad Choice move or an Encore, its attacking stats have been dropped, or it has a Pokémon that is immune to or absorbs the move you are likely to use. It won't switch into entry hazards that would knock the incoming Pokémon out."
+     "text": "Mid-battle it switches out when staying in is bad: all its moves are useless against yours, it is walled, badly statused, locked into a bad Choice move or an Encore, its attacking stats have been dropped, or it has a Pokémon that is immune to or absorbs the move you are likely to use. It won't switch into entry hazards that would knock the incoming Pokémon out. It only switches to a Pokémon that scores 0 or more on the after-a-KO table, counting your hit on the way in: -2 if that hit knocks it out, -1 if it is slower and you only need two hits."
     },
     {
      "term": "Tera",

@@ -14,11 +14,11 @@ html.web #tabs button[data-tab="sandbox"] { display: none !important; }
   flex-wrap: wrap;
   padding: 6px 16px;
   font-size: 13px;
-  background: #3e3320;
-  color: #f0d9a8;
-  border-bottom: 1px solid #5a4a2a;
+  background: var(--warn-bg);
+  color: var(--warn-ink);
+  border-bottom: 1px solid var(--warn-line);
 }
-#web-update { background: #1f3a2a; color: #bfe8cc; border-bottom-color: #2f5a40; }
+#web-update { background: var(--ok-bg); color: var(--ok-ink); border-bottom-color: var(--ok-line); }
 #web-reconnect[hidden] { display: none; }
 #web-reconnect .btn,
 #web-update .btn { padding: 3px 10px; }

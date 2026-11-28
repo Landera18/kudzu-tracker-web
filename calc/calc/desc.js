@@ -251,6 +251,14 @@ function getKOChance(gen, attacker, defender, move, field, damageObj, err, norma
         (0, util_1.error)(err, 'damage[damage.length - 1] === 0.');
         return { chance: 0, n: 0, text: '' };
     }
+    // Super Fang, Nature's Madness, Ruination and Guardian of Alola take a share of the HP that is left, Endeavor
+    // brings the target down to the user's HP, and Final Gambit is used once: repeating them never adds up to a KO
+    // (this used to say "guaranteed 3HKO" for Super Fang)
+    if (move.named('Super Fang', "Nature's Madness", 'Ruination', 'Guardian of Alola', 'Endeavor', 'Final Gambit')) {
+        if (damage[0] >= defender.curHP())
+            return { chance: 1, n: 1, text: 'guaranteed OHKO' };
+        return { chance: 0, n: 0, text: '' };
+    }
     if (move.timesUsed === undefined)
         move.timesUsed = 1;
     if (move.timesUsedWithMetronome === undefined)

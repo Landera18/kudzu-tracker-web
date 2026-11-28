@@ -5,16 +5,16 @@
   "picBases": 141,
   "pairedBases": 48,
   "basesInBothStyles": 10,
-  "trainers": 552,
-  "trainersWithOverworld": 231,
-  "stylable": 60,
-  "agreeing": 59,
-  "singleSpriteOnly": 171,
+  "trainers": 565,
+  "trainersWithOverworld": 239,
+  "stylable": 67,
+  "agreeing": 66,
+  "singleSpriteOnly": 172,
   "mismatched": 1,
-  "swappable": 58,
+  "swappable": 65,
   "byStyle": {
-   "rse": 14,
-   "frlg": 217
+   "rse": 23,
+   "frlg": 216
   }
  },
  "pairs": [
@@ -111,6 +111,19 @@
    "bothStyles": true,
    "styles": [
     "frlg",
+    "rse"
+   ]
+  },
+  {
+   "base": "BUGSY",
+   "overworld": {
+    "rse": "OBJ_EVENT_GFX_BUGSY"
+   },
+   "pic": {
+    "rse": "TRAINER_PIC_FRONT_BUGSY"
+   },
+   "bothStyles": false,
+   "styles": [
     "rse"
    ]
   },
@@ -228,19 +241,6 @@
    },
    "pic": {
     "rse": "TRAINER_PIC_FRONT_EXPERT_M"
-   },
-   "bothStyles": false,
-   "styles": [
-    "rse"
-   ]
-  },
-  {
-   "base": "FALKNER",
-   "overworld": {
-    "rse": "OBJ_EVENT_GFX_FALKNER"
-   },
-   "pic": {
-    "rse": "TRAINER_PIC_FRONT_FALKNER"
    },
    "bothStyles": false,
    "styles": [
@@ -697,6 +697,33 @@
    "overworld": [],
    "agrees": null,
    "canSwap": false
+  },
+  {
+   "trainer": "TRAINER_AROMA_LADY_TULIP",
+   "pic": "TRAINER_PIC_FRONT_AROMA_LADY_FRLG",
+   "picBase": "AROMALADY",
+   "picStyle": "frlg",
+   "overworld": [
+    {
+     "map": "ViridianForest_Frlg",
+     "localId": null,
+     "script": "ViridianForest_EventScript_Tulip",
+     "graphicsId": "OBJ_EVENT_GFX_WOMAN_2_FRLG",
+     "base": "WOMAN2",
+     "style": "frlg",
+     "hasBothStyles": true
+    }
+   ],
+   "agrees": true,
+   "canSwap": true,
+   "stylable": true,
+   "swapTo": {
+    "style": "rse",
+    "pic": "TRAINER_PIC_FRONT_AROMA_LADY",
+    "overworld": {
+     "OBJ_EVENT_GFX_WOMAN_2_FRLG": "OBJ_EVENT_GFX_WOMAN_2"
+    }
+   }
   },
   {
    "trainer": "TRAINER_AROMA_LADY_VIOLET",
@@ -1204,9 +1231,9 @@
   },
   {
    "trainer": "TRAINER_BLACK_BELT_AARON",
-   "pic": "TRAINER_PIC_FRONT_BLACK_BELT_FRLG",
+   "pic": "TRAINER_PIC_FRONT_BLACK_BELT",
    "picBase": "BLACKBELT",
-   "picStyle": "frlg",
+   "picStyle": "rse",
    "overworld": [
     {
      "map": "SaffronCity_Dojo_Frlg",
@@ -1267,9 +1294,9 @@
   },
   {
    "trainer": "TRAINER_BLACK_BELT_HIDEKI",
-   "pic": "TRAINER_PIC_FRONT_BLACK_BELT_FRLG",
+   "pic": "TRAINER_PIC_FRONT_BLACK_BELT",
    "picBase": "BLACKBELT",
-   "picStyle": "frlg",
+   "picStyle": "rse",
    "overworld": [
     {
      "map": "SaffronCity_Dojo_Frlg",
@@ -1449,33 +1476,6 @@
    "swapTo": null
   },
   {
-   "trainer": "TRAINER_BUG_CATCHER_ANTHONY",
-   "pic": "TRAINER_PIC_FRONT_BUG_CATCHER_FRLG",
-   "picBase": "BUGCATCHER",
-   "picStyle": "frlg",
-   "overworld": [
-    {
-     "map": "ViridianForest_Frlg",
-     "localId": null,
-     "script": "ViridianForest_EventScript_Anthony",
-     "graphicsId": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
-     "base": "BUGCATCHER",
-     "style": "frlg",
-     "hasBothStyles": true
-    }
-   ],
-   "agrees": true,
-   "canSwap": true,
-   "stylable": true,
-   "swapTo": {
-    "style": "rse",
-    "pic": "TRAINER_PIC_FRONT_BUG_CATCHER",
-    "overworld": {
-     "OBJ_EVENT_GFX_BUG_CATCHER_FRLG": "OBJ_EVENT_GFX_BUG_CATCHER"
-    }
-   }
-  },
-  {
    "trainer": "TRAINER_BUG_CATCHER_BRENT",
    "pic": "TRAINER_PIC_FRONT_BUG_CATCHER_FRLG",
    "picBase": "BUGCATCHER",
@@ -1492,33 +1492,6 @@
    "overworld": [],
    "agrees": null,
    "canSwap": false
-  },
-  {
-   "trainer": "TRAINER_BUG_CATCHER_CHARLIE",
-   "pic": "TRAINER_PIC_FRONT_BUG_CATCHER",
-   "picBase": "BUGCATCHER",
-   "picStyle": "rse",
-   "overworld": [
-    {
-     "map": "ViridianForest_Frlg",
-     "localId": null,
-     "script": "ViridianForest_EventScript_Charlie",
-     "graphicsId": "OBJ_EVENT_GFX_BUG_CATCHER",
-     "base": "BUGCATCHER",
-     "style": "rse",
-     "hasBothStyles": true
-    }
-   ],
-   "agrees": true,
-   "canSwap": true,
-   "stylable": true,
-   "swapTo": {
-    "style": "frlg",
-    "pic": "TRAINER_PIC_FRONT_BUG_CATCHER_FRLG",
-    "overworld": {
-     "OBJ_EVENT_GFX_BUG_CATCHER": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG"
-    }
-   }
   },
   {
    "trainer": "TRAINER_BUG_CATCHER_COLTON",
@@ -1638,33 +1611,6 @@
      "map": "MtMoon_1F_Frlg",
      "localId": null,
      "script": "MtMoon_1F_EventScript_Kent",
-     "graphicsId": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
-     "base": "BUGCATCHER",
-     "style": "frlg",
-     "hasBothStyles": true
-    }
-   ],
-   "agrees": true,
-   "canSwap": true,
-   "stylable": true,
-   "swapTo": {
-    "style": "rse",
-    "pic": "TRAINER_PIC_FRONT_BUG_CATCHER",
-    "overworld": {
-     "OBJ_EVENT_GFX_BUG_CATCHER_FRLG": "OBJ_EVENT_GFX_BUG_CATCHER"
-    }
-   }
-  },
-  {
-   "trainer": "TRAINER_BUG_CATCHER_RICK",
-   "pic": "TRAINER_PIC_FRONT_BUG_CATCHER_FRLG",
-   "picBase": "BUGCATCHER",
-   "picStyle": "frlg",
-   "overworld": [
-    {
-     "map": "ViridianForest_Frlg",
-     "localId": null,
-     "script": "ViridianForest_EventScript_Rick",
      "graphicsId": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
      "base": "BUGCATCHER",
      "style": "frlg",
@@ -1897,6 +1843,33 @@
    "overworld": [],
    "agrees": null,
    "canSwap": false
+  },
+  {
+   "trainer": "TRAINER_CAMPER_CHARLIE",
+   "pic": "TRAINER_PIC_FRONT_CAMPER_FRLG",
+   "picBase": "CAMPER",
+   "picStyle": "frlg",
+   "overworld": [
+    {
+     "map": "ViridianForest_Frlg",
+     "localId": null,
+     "script": "ViridianForest_EventScript_Charlie",
+     "graphicsId": "OBJ_EVENT_GFX_CAMPER_FRLG",
+     "base": "CAMPER",
+     "style": "frlg",
+     "hasBothStyles": true
+    }
+   ],
+   "agrees": true,
+   "canSwap": true,
+   "stylable": true,
+   "swapTo": {
+    "style": "rse",
+    "pic": "TRAINER_PIC_FRONT_CAMPER",
+    "overworld": {
+     "OBJ_EVENT_GFX_CAMPER_FRLG": "OBJ_EVENT_GFX_CAMPER"
+    }
+   }
   },
   {
    "trainer": "TRAINER_CAMPER_CHRIS",
@@ -2758,24 +2731,30 @@
   },
   {
    "trainer": "TRAINER_COOLTRAINER_SAMUEL",
-   "pic": "TRAINER_PIC_FRONT_COOLTRAINER_M_FRLG",
-   "picBase": "COOLTRAINERM",
-   "picStyle": "frlg",
+   "pic": "TRAINER_PIC_FRONT_YOUNGSTER",
+   "picBase": "YOUNGSTER",
+   "picStyle": "rse",
    "overworld": [
     {
      "map": "ViridianCity_Gym_Frlg",
      "localId": null,
      "script": "ViridianCity_Gym_EventScript_Samuel",
-     "graphicsId": "OBJ_EVENT_GFX_MAN_5",
-     "base": "MAN5",
+     "graphicsId": "OBJ_EVENT_GFX_YOUNGSTER",
+     "base": "YOUNGSTER",
      "style": "rse",
-     "hasBothStyles": false
+     "hasBothStyles": true
     }
    ],
-   "agrees": null,
-   "canSwap": false,
-   "stylable": false,
-   "swapTo": null
+   "agrees": true,
+   "canSwap": true,
+   "stylable": true,
+   "swapTo": {
+    "style": "frlg",
+    "pic": "TRAINER_PIC_FRONT_YOUNGSTER_FRLG",
+    "overworld": {
+     "OBJ_EVENT_GFX_YOUNGSTER": "OBJ_EVENT_GFX_YOUNGSTER_FRLG"
+    }
+   }
   },
   {
    "trainer": "TRAINER_COOLTRAINER_SHANNON",
@@ -2788,37 +2767,43 @@
   },
   {
    "trainer": "TRAINER_COOLTRAINER_WARREN",
-   "pic": "TRAINER_PIC_FRONT_COOLTRAINER_M_FRLG",
-   "picBase": "COOLTRAINERM",
+   "pic": "TRAINER_PIC_FRONT_BUG_CATCHER_FRLG",
+   "picBase": "BUGCATCHER",
    "picStyle": "frlg",
    "overworld": [
     {
      "map": "ViridianCity_Gym_Frlg",
      "localId": null,
      "script": "ViridianCity_Gym_EventScript_Warren",
-     "graphicsId": "OBJ_EVENT_GFX_COOLTRAINER_M",
-     "base": "COOLTRAINERM",
-     "style": "rse",
-     "hasBothStyles": false
+     "graphicsId": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
+     "base": "BUGCATCHER",
+     "style": "frlg",
+     "hasBothStyles": true
     }
    ],
-   "agrees": null,
-   "canSwap": false,
-   "stylable": false,
-   "swapTo": null
+   "agrees": true,
+   "canSwap": true,
+   "stylable": true,
+   "swapTo": {
+    "style": "rse",
+    "pic": "TRAINER_PIC_FRONT_BUG_CATCHER",
+    "overworld": {
+     "OBJ_EVENT_GFX_BUG_CATCHER_FRLG": "OBJ_EVENT_GFX_BUG_CATCHER"
+    }
+   }
   },
   {
    "trainer": "TRAINER_COOLTRAINER_YUJI",
-   "pic": "TRAINER_PIC_FRONT_BIRD_KEEPER_FRLG",
-   "picBase": "BIRDKEEPER",
+   "pic": "TRAINER_PIC_FRONT_SUPER_NERD_FRLG",
+   "picBase": "SUPERNERD",
    "picStyle": "frlg",
    "overworld": [
     {
      "map": "ViridianCity_Gym_Frlg",
      "localId": null,
      "script": "ViridianCity_Gym_EventScript_Yuji",
-     "graphicsId": "OBJ_EVENT_GFX_COOLTRAINER_M",
-     "base": "COOLTRAINERM",
+     "graphicsId": "OBJ_EVENT_GFX_SUPER_NERD",
+     "base": "SUPERNERD",
      "style": "rse",
      "hasBothStyles": false
     }
@@ -2888,6 +2873,27 @@
      "script": "MtEmber_Exterior_EventScript_Jocelyn",
      "graphicsId": "OBJ_EVENT_GFX_BATTLE_GIRL",
      "base": "BATTLEGIRL",
+     "style": "rse",
+     "hasBothStyles": false
+    }
+   ],
+   "agrees": null,
+   "canSwap": false,
+   "stylable": false,
+   "swapTo": null
+  },
+  {
+   "trainer": "TRAINER_CRUSH_GIRL_MIA",
+   "pic": "TRAINER_PIC_FRONT_BATTLE_GIRL",
+   "picBase": "BATTLEGIRL",
+   "picStyle": "rse",
+   "overworld": [
+    {
+     "map": "ViridianForest_Frlg",
+     "localId": "LOCALID_MIA",
+     "script": "ViridianForest_EventScript_Mia",
+     "graphicsId": "OBJ_EVENT_GFX_GIRL_3",
+     "base": "GIRL3",
      "style": "rse",
      "hasBothStyles": false
     }
@@ -3312,6 +3318,27 @@
    "canSwap": false
   },
   {
+   "trainer": "TRAINER_FISHERMAN_WADE",
+   "pic": "TRAINER_PIC_FRONT_FISHERMAN_FRLG",
+   "picBase": "FISHERMAN",
+   "picStyle": "frlg",
+   "overworld": [
+    {
+     "map": "PewterGrove",
+     "localId": "willtakeoverbraxtonsteam",
+     "script": "PewterGrove_EventScript_Wade",
+     "graphicsId": "OBJ_EVENT_GFX_FISHER",
+     "base": "FISHER",
+     "style": "rse",
+     "hasBothStyles": false
+    }
+   ],
+   "agrees": null,
+   "canSwap": false,
+   "stylable": false,
+   "swapTo": null
+  },
+  {
    "trainer": "TRAINER_FIVE_ISLAND_MEADOW_ROCKET_GRUNT_1",
    "pic": "TRAINER_PIC_FRONT_ROCKET_GRUNT_M_FRLG",
    "picBase": "ROCKETGRUNTM",
@@ -3550,9 +3577,9 @@
   },
   {
    "trainer": "TRAINER_GENTLEMAN_RJ",
-   "pic": "TRAINER_PIC_FRONT_GENTLEMAN_FRLG",
+   "pic": "TRAINER_PIC_FRONT_GENTLEMAN",
    "picBase": "GENTLEMAN",
-   "picStyle": "frlg",
+   "picStyle": "rse",
    "overworld": [
     {
      "map": "VictoryRoad_2F_Frlg",
@@ -3564,14 +3591,14 @@
      "hasBothStyles": true
     }
    ],
-   "agrees": false,
+   "agrees": true,
    "canSwap": true,
    "stylable": true,
    "swapTo": {
-    "style": "rse",
-    "pic": "TRAINER_PIC_FRONT_GENTLEMAN",
+    "style": "frlg",
+    "pic": "TRAINER_PIC_FRONT_GENTLEMAN_FRLG",
     "overworld": {
-     "OBJ_EVENT_GFX_GENTLEMAN": "OBJ_EVENT_GFX_GENTLEMAN"
+     "OBJ_EVENT_GFX_GENTLEMAN": "OBJ_EVENT_GFX_GENTLEMAN_FRLG"
     }
    }
   },
@@ -4092,6 +4119,33 @@
    }
   },
   {
+   "trainer": "TRAINER_HIKER_MARCEL",
+   "pic": "TRAINER_PIC_FRONT_HIKER_FRLG",
+   "picBase": "HIKER",
+   "picStyle": "frlg",
+   "overworld": [
+    {
+     "map": "PewterQuarryFrlg",
+     "localId": null,
+     "script": "PewterQuarryFrlg_EventScript_Marcel",
+     "graphicsId": "OBJ_EVENT_GFX_HIKER_FRLG",
+     "base": "HIKER",
+     "style": "frlg",
+     "hasBothStyles": true
+    }
+   ],
+   "agrees": true,
+   "canSwap": true,
+   "stylable": true,
+   "swapTo": {
+    "style": "rse",
+    "pic": "TRAINER_PIC_FRONT_HIKER",
+    "overworld": {
+     "OBJ_EVENT_GFX_HIKER_FRLG": "OBJ_EVENT_GFX_HIKER"
+    }
+   }
+  },
+  {
    "trainer": "TRAINER_HIKER_MARCOS",
    "pic": "TRAINER_PIC_FRONT_HIKER",
    "picBase": "HIKER",
@@ -4563,6 +4617,15 @@
    }
   },
   {
+   "trainer": "TRAINER_LASS_ELISE",
+   "pic": "TRAINER_PIC_FRONT_LASS",
+   "picBase": "LASS",
+   "picStyle": "rse",
+   "overworld": [],
+   "agrees": null,
+   "canSwap": false
+  },
+  {
    "trainer": "TRAINER_LASS_HALEY",
    "pic": "TRAINER_PIC_FRONT_LASS",
    "picBase": "LASS",
@@ -4581,6 +4644,33 @@
      "map": "MtMoon_1F_Frlg",
      "localId": null,
      "script": "MtMoon_1F_EventScript_Iris",
+     "graphicsId": "OBJ_EVENT_GFX_LASS_FRLG",
+     "base": "LASS",
+     "style": "frlg",
+     "hasBothStyles": true
+    }
+   ],
+   "agrees": true,
+   "canSwap": true,
+   "stylable": true,
+   "swapTo": {
+    "style": "rse",
+    "pic": "TRAINER_PIC_FRONT_LASS",
+    "overworld": {
+     "OBJ_EVENT_GFX_LASS_FRLG": "OBJ_EVENT_GFX_LASS"
+    }
+   }
+  },
+  {
+   "trainer": "TRAINER_LASS_IVY",
+   "pic": "TRAINER_PIC_FRONT_LASS_FRLG",
+   "picBase": "LASS",
+   "picStyle": "frlg",
+   "overworld": [
+    {
+     "map": "Route2_Frlg",
+     "localId": null,
+     "script": "Route2_EventScript_Ivy",
      "graphicsId": "OBJ_EVENT_GFX_LASS_FRLG",
      "base": "LASS",
      "style": "frlg",
@@ -4866,6 +4956,27 @@
    "swapTo": null
   },
   {
+   "trainer": "TRAINER_LEADER_BUGSY",
+   "pic": "TRAINER_PIC_FRONT_BUGSY",
+   "picBase": "BUGSY",
+   "picStyle": "rse",
+   "overworld": [
+    {
+     "map": "ViridianCity_Gym_Frlg",
+     "localId": "LOCALID_VIRIDIAN_GIOVANNI",
+     "script": "ViridianCity_Gym_EventScript_Bugsy",
+     "graphicsId": "OBJ_EVENT_GFX_BUGSY",
+     "base": "BUGSY",
+     "style": "rse",
+     "hasBothStyles": false
+    }
+   ],
+   "agrees": null,
+   "canSwap": false,
+   "stylable": false,
+   "swapTo": null
+  },
+  {
    "trainer": "TRAINER_LEADER_ERIKA",
    "pic": "TRAINER_PIC_FRONT_LEADER_ERIKA_FRLG",
    "picBase": "LEADERERIKA",
@@ -4885,15 +4996,6 @@
    "canSwap": false,
    "stylable": false,
    "swapTo": null
-  },
-  {
-   "trainer": "TRAINER_LEADER_FALKNER",
-   "pic": "TRAINER_PIC_FRONT_FALKNER",
-   "picBase": "FALKNER",
-   "picStyle": "rse",
-   "overworld": [],
-   "agrees": null,
-   "canSwap": false
   },
   {
    "trainer": "TRAINER_LEADER_GIOVANNI",
@@ -5343,6 +5445,36 @@
    "canSwap": false
   },
   {
+   "trainer": "TRAINER_PEWTER_QUARRY_ROCKET_GRUNT",
+   "pic": "TRAINER_PIC_FRONT_ROCKET_GRUNT_F_FRLG",
+   "picBase": "ROCKETGRUNTF",
+   "picStyle": "frlg",
+   "overworld": [
+    {
+     "map": "PewterQuarryFrlgB1F",
+     "localId": "SLOWPOKE",
+     "script": "PewterQuarryFrlgB1F_EventScript_Slowpoke",
+     "graphicsId": "OBJ_EVENT_GFX_SPECIES(SLOWPOKE)",
+     "base": "SPECIESSLOWPOKE",
+     "style": "rse",
+     "hasBothStyles": false
+    },
+    {
+     "map": "PewterQuarryFrlgB1F",
+     "localId": "LOCALID_QUARRY_GRUNT",
+     "script": "PewterQuarryFrlgB1F_EventScript_RocketGrunt",
+     "graphicsId": "OBJ_EVENT_GFX_ROCKET_F",
+     "base": "ROCKETF",
+     "style": "rse",
+     "hasBothStyles": false
+    }
+   ],
+   "agrees": null,
+   "canSwap": false,
+   "stylable": false,
+   "swapTo": null
+  },
+  {
    "trainer": "TRAINER_PICNICKER_ALICIA",
    "pic": "TRAINER_PIC_FRONT_PICNICKER_FRLG",
    "picBase": "PICNICKER",
@@ -5356,6 +5488,15 @@
    "pic": "TRAINER_PIC_FRONT_PICNICKER_FRLG",
    "picBase": "PICNICKER",
    "picStyle": "frlg",
+   "overworld": [],
+   "agrees": null,
+   "canSwap": false
+  },
+  {
+   "trainer": "TRAINER_PICNICKER_ANTOINETTE",
+   "pic": "TRAINER_PIC_FRONT_PICNICKER",
+   "picBase": "PICNICKER",
+   "picStyle": "rse",
    "overworld": [],
    "agrees": null,
    "canSwap": false
@@ -6016,9 +6157,9 @@
   },
   {
    "trainer": "TRAINER_PSYCHIC_SOFIA",
-   "pic": "TRAINER_PIC_FRONT_PSYCHIC_F_FRLG",
-   "picBase": "PSYCHICF",
-   "picStyle": "frlg",
+   "pic": "TRAINER_PIC_FRONT_HEX_MANIAC",
+   "picBase": "HEXMANIAC",
+   "picStyle": "rse",
    "overworld": [
     {
      "map": "RockTunnel_B1F_Frlg",
@@ -6099,6 +6240,33 @@
    "trainer": "TRAINER_RIVAL_CERULEAN_SQUIRTLE",
    "pic": "TRAINER_PIC_FRONT_RIVAL_EARLY_FRLG",
    "picBase": "RIVALEARLY",
+   "picStyle": "frlg",
+   "overworld": [],
+   "agrees": null,
+   "canSwap": false
+  },
+  {
+   "trainer": "TRAINER_RIVAL_FOUR_ISLAND_BULBASAUR",
+   "pic": "TRAINER_PIC_FRONT_RIVAL_LATE_FRLG",
+   "picBase": "RIVALLATE",
+   "picStyle": "frlg",
+   "overworld": [],
+   "agrees": null,
+   "canSwap": false
+  },
+  {
+   "trainer": "TRAINER_RIVAL_FOUR_ISLAND_CHARMANDER",
+   "pic": "TRAINER_PIC_FRONT_RIVAL_LATE_FRLG",
+   "picBase": "RIVALLATE",
+   "picStyle": "frlg",
+   "overworld": [],
+   "agrees": null,
+   "canSwap": false
+  },
+  {
+   "trainer": "TRAINER_RIVAL_FOUR_ISLAND_SQUIRTLE",
+   "pic": "TRAINER_PIC_FRONT_RIVAL_LATE_FRLG",
+   "picBase": "RIVALLATE",
    "picStyle": "frlg",
    "overworld": [],
    "agrees": null,
@@ -6490,6 +6658,15 @@
   },
   {
    "trainer": "TRAINER_RUIN_MANIAC_BRANDON",
+   "pic": "TRAINER_PIC_FRONT_RUIN_MANIAC_FRLG",
+   "picBase": "RUINMANIAC",
+   "picStyle": "frlg",
+   "overworld": [],
+   "agrees": null,
+   "canSwap": false
+  },
+  {
+   "trainer": "TRAINER_RUIN_MANIAC_CARTER",
    "pic": "TRAINER_PIC_FRONT_RUIN_MANIAC_FRLG",
    "picBase": "RUINMANIAC",
    "picStyle": "frlg",
@@ -8140,24 +8317,30 @@
   },
   {
    "trainer": "TRAINER_TAMER_JASON",
-   "pic": "TRAINER_PIC_FRONT_BIRD_KEEPER_FRLG",
-   "picBase": "BIRDKEEPER",
-   "picStyle": "frlg",
+   "pic": "TRAINER_PIC_FRONT_YOUNGSTER",
+   "picBase": "YOUNGSTER",
+   "picStyle": "rse",
    "overworld": [
     {
      "map": "ViridianCity_Gym_Frlg",
      "localId": null,
      "script": "ViridianCity_Gym_EventScript_Jason",
-     "graphicsId": "OBJ_EVENT_GFX_MAN_5",
-     "base": "MAN5",
+     "graphicsId": "OBJ_EVENT_GFX_YOUNGSTER",
+     "base": "YOUNGSTER",
      "style": "rse",
-     "hasBothStyles": false
+     "hasBothStyles": true
     }
    ],
-   "agrees": null,
-   "canSwap": false,
-   "stylable": false,
-   "swapTo": null
+   "agrees": true,
+   "canSwap": true,
+   "stylable": true,
+   "swapTo": {
+    "style": "frlg",
+    "pic": "TRAINER_PIC_FRONT_YOUNGSTER_FRLG",
+    "overworld": {
+     "OBJ_EVENT_GFX_YOUNGSTER": "OBJ_EVENT_GFX_YOUNGSTER_FRLG"
+    }
+   }
   },
   {
    "trainer": "TRAINER_TAMER_JOHN",
@@ -8607,6 +8790,43 @@
    "canSwap": false
   },
   {
+   "trainer": "TRAINER_YOUNGSTER_AMARI",
+   "pic": "TRAINER_PIC_FRONT_YOUNGSTER_FRLG",
+   "picBase": "YOUNGSTER",
+   "picStyle": "frlg",
+   "overworld": [
+    {
+     "map": "ViridianCity_School_Frlg",
+     "localId": "LOCALID_YOUNGSTER_AMARI",
+     "script": "ViridianCity_School_EventScript_Amari",
+     "graphicsId": "OBJ_EVENT_GFX_YOUNGSTER_FRLG",
+     "base": "YOUNGSTER",
+     "style": "frlg",
+     "hasBothStyles": true
+    },
+    {
+     "map": "ViridianCity_School_Frlg",
+     "localId": "LOCALID_YOUNGSTER_JON",
+     "script": "ViridianCity_School_EventScript_Jon",
+     "graphicsId": "OBJ_EVENT_GFX_YOUNGSTER",
+     "base": "YOUNGSTER",
+     "style": "rse",
+     "hasBothStyles": true
+    }
+   ],
+   "agrees": false,
+   "canSwap": true,
+   "stylable": true,
+   "swapTo": {
+    "style": "rse",
+    "pic": "TRAINER_PIC_FRONT_YOUNGSTER",
+    "overworld": {
+     "OBJ_EVENT_GFX_YOUNGSTER_FRLG": "OBJ_EVENT_GFX_YOUNGSTER",
+     "OBJ_EVENT_GFX_YOUNGSTER": "OBJ_EVENT_GFX_YOUNGSTER"
+    }
+   }
+  },
+  {
    "trainer": "TRAINER_YOUNGSTER_BEN",
    "pic": "TRAINER_PIC_FRONT_YOUNGSTER_FRLG",
    "picBase": "YOUNGSTER",
@@ -8742,6 +8962,33 @@
    }
   },
   {
+   "trainer": "TRAINER_YOUNGSTER_JON",
+   "pic": "TRAINER_PIC_FRONT_YOUNGSTER",
+   "picBase": "YOUNGSTER",
+   "picStyle": "rse",
+   "overworld": [
+    {
+     "map": "ViridianCity_School_Frlg",
+     "localId": "LOCALID_LASS_ELISE",
+     "script": "ViridianCity_School_EventScript_Elise",
+     "graphicsId": "OBJ_EVENT_GFX_LASS",
+     "base": "LASS",
+     "style": "rse",
+     "hasBothStyles": true
+    }
+   ],
+   "agrees": true,
+   "canSwap": true,
+   "stylable": true,
+   "swapTo": {
+    "style": "frlg",
+    "pic": "TRAINER_PIC_FRONT_YOUNGSTER_FRLG",
+    "overworld": {
+     "OBJ_EVENT_GFX_LASS": "OBJ_EVENT_GFX_LASS_FRLG"
+    }
+   }
+  },
+  {
    "trainer": "TRAINER_YOUNGSTER_JOSH",
    "pic": "TRAINER_PIC_FRONT_YOUNGSTER_FRLG",
    "picBase": "YOUNGSTER",
@@ -8832,6 +9079,33 @@
    }
   },
   {
+   "trainer": "TRAINER_YOUNGSTER_XAVIER",
+   "pic": "TRAINER_PIC_FRONT_YOUNGSTER",
+   "picBase": "YOUNGSTER",
+   "picStyle": "rse",
+   "overworld": [
+    {
+     "map": "PewterQuarryFrlg",
+     "localId": null,
+     "script": "PewterQuarryFrlg_EventScript_Xavier",
+     "graphicsId": "OBJ_EVENT_GFX_YOUNGSTER",
+     "base": "YOUNGSTER",
+     "style": "rse",
+     "hasBothStyles": true
+    }
+   ],
+   "agrees": true,
+   "canSwap": true,
+   "stylable": true,
+   "swapTo": {
+    "style": "frlg",
+    "pic": "TRAINER_PIC_FRONT_YOUNGSTER_FRLG",
+    "overworld": {
+     "OBJ_EVENT_GFX_YOUNGSTER": "OBJ_EVENT_GFX_YOUNGSTER_FRLG"
+    }
+   }
+  },
+  {
    "trainer": "TRAINER_YOUNGSTER_YASU",
    "pic": "TRAINER_PIC_FRONT_YOUNGSTER",
    "picBase": "YOUNGSTER",
@@ -8870,16 +9144,25 @@
  ],
  "mismatches": [
   {
-   "trainer": "TRAINER_GENTLEMAN_RJ",
-   "pic": "TRAINER_PIC_FRONT_GENTLEMAN_FRLG",
+   "trainer": "TRAINER_YOUNGSTER_AMARI",
+   "pic": "TRAINER_PIC_FRONT_YOUNGSTER_FRLG",
    "picStyle": "frlg",
    "overworld": [
     {
-     "map": "VictoryRoad_2F_Frlg",
-     "localId": null,
-     "script": "VictoryRoad_2F_EventScript_Gregory",
-     "graphicsId": "OBJ_EVENT_GFX_GENTLEMAN",
-     "base": "GENTLEMAN",
+     "map": "ViridianCity_School_Frlg",
+     "localId": "LOCALID_YOUNGSTER_AMARI",
+     "script": "ViridianCity_School_EventScript_Amari",
+     "graphicsId": "OBJ_EVENT_GFX_YOUNGSTER_FRLG",
+     "base": "YOUNGSTER",
+     "style": "frlg",
+     "hasBothStyles": true
+    },
+    {
+     "map": "ViridianCity_School_Frlg",
+     "localId": "LOCALID_YOUNGSTER_JON",
+     "script": "ViridianCity_School_EventScript_Jon",
+     "graphicsId": "OBJ_EVENT_GFX_YOUNGSTER",
+     "base": "YOUNGSTER",
      "style": "rse",
      "hasBothStyles": true
     }

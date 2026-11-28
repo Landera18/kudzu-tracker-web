@@ -33,7 +33,7 @@
  *   - TryToFaint: slower priority move gets +5 if it is the highest-damage
  *     move, +11 otherwise; Eject Button slower gets +11
  *   - Eelevate counts as a Moxie-type ability (+1 on KO)
- *   - SUCKER_PUNCH_CHANCE 50, ENABLE_RECOVERY_THRESHOLD 50, no switch
+ *   - SUCKER_PUNCH_REPEAT_AVOID_CHANCE 66 (Null), ENABLE_RECOVERY_THRESHOLD 50, no switch
  *     prediction, no move prediction (predicted move = player's last move)
  *
  * Doubles are not modelled; the caller shows a warning and this scores the
@@ -52,7 +52,7 @@
         NO_DAMAGE_OR_FAILS: -20
     };
     var CFG = {
-        SUCKER_PUNCH_CHANCE: 50, SHOULD_RECOVER_CHANCE: 50, ENABLE_RECOVERY_THRESHOLD: 50,
+        SUCKER_PUNCH_REPEAT_AVOID_CHANCE: 66, SHOULD_RECOVER_CHANCE: 50, ENABLE_RECOVERY_THRESHOLD: 50,
         FINAL_GAMBIT_CHANCE: 50, LOW_ACCURACY_THRESHOLD: 75, SHOULD_PIVOT_BREAK_SASH_CHANCE: 50,
         EXPLOSION_LOWER: 10, EXPLOSION_HIGHER: 90, EXPLOSION_MIN: 0, EXPLOSION_MAX: 90,
         STATUS_MOVE_FOCUS_PUNCH_CHANCE: 0, BOOST_INTO_HAZE_CHANCE: 0
@@ -291,8 +291,27 @@
         }
         return false;
     }
+    // CanMoveRepeatToKO: Super Fang and friends take a share of the HP that is left, Endeavor brings the target down
+    // to the user's HP, Final Gambit is used once; repeating them never adds up to a KO (HITS_TO_KO_NEVER = 100)
+    var HITS_TO_KO_NEVER = 100;
+    function canMoveRepeatToKO(m) { return !has(["FIXED_PERCENT_DAMAGE", "ENDEAVOR", "FINAL_GAMBIT"], eff(m)); }
+    // IsFixedDamageMove: damage that ignores the type matchup apart from immunities
+    function isFixedDamageMove(m) { return has(["LEVEL_DAMAGE", "FIXED_HP_DAMAGE", "FIXED_PERCENT_DAMAGE", "PSYWAVE", "ENDEAVOR", "FINAL_GAMBIT", "OHKO"], eff(m)); }
+    // HasPhazingMove: Roar, Whirlwind, Dragon Tail, Circle Throw
+    function hasPhazingMove(b) { return hasMoveEffect(b, "ROAR") || hasMoveEffect(b, "HIT_SWITCH_TARGET"); }
+    // GetBestNoOfHitsToKO (AI_ATTACKING): the fewest hits any of the AI's attacks needs, 100 when none can
+    function bestHitsToKO(ctx) {
+        var least = HITS_TO_KO_NEVER;
+        movesOf(ctx.ai).forEach(function (m) {
+            if (isStatus(m.np || m)) return;
+            var h = hitsToKOBattler(ctx.ai, ctx.pl, m, true);
+            if (h !== 0 && h < least) least = h;
+        });
+        return least;
+    }
     function hitsToKOBattler(atk, def, m, considerEndure) {
         var h = hitsToKO(dmgOf(m), def.hp);
+        if (h > 1 && !canMoveRepeatToKO(m)) return HITS_TO_KO_NEVER;
         if (considerEndure && h === 1 && canEndureHit(atk, def, m)) h += 1;
         return h;
     }
@@ -312,6 +331,7 @@
         movesOf(ctx.pl).forEach(function (m) {
             var d = dmgOf(m);
             if (d === 0) return;
+            if (!canMoveRepeatToKO(m) && d < hpCheck) return; // Super Fang and friends only count when one use is enough
             var h = Math.floor(hpCheck / (d + 1)) + 1;
             if (h < least) least = h;
         });
@@ -328,7 +348,7 @@
     function canIndexMoveFaintTarget(ctx, m) { return dmgOf(m) >= ctx.pl.hp && !canEndureHit(ctx.ai, ctx.pl, m); }
     function canAIFaintTarget(ctx, numHits) {
         return movesOf(ctx.ai).some(function (m) {
-            var d = dmgOf(m) * (numHits || 1);
+            var d = canMoveRepeatToKO(m) ? dmgOf(m) * (numHits || 1) : dmgOf(m); // Super Fang and friends don't add up
             if (ctx.pl.hp <= d) {
                 if (numHits > 1) return true;
                 if (!canEndureHit(ctx.ai, ctx.pl, m)) return true;
@@ -750,7 +770,7 @@
         var pl = ctx.pl, score = 6;
         if (aiIsFaster(ctx, null, null, false)) score -= 20;
         else if (rng.pct(80, "speed setup")) score += 1;
-        if (hasMoveEffect(pl, "HAZE") || hasMoveNamed(pl, "Clear Smog") || hasMoveEffect(pl, "TOPSY_TURVY") || hasMoveEffect(pl, "ROAR") || hasMoveEffect(pl, "HIT_SWITCH_TARGET")) score -= 20;
+        if (hasMoveEffect(pl, "HAZE") || hasMoveNamed(pl, "Clear Smog") || hasMoveNamed(pl, "Freezy Frost") || hasMoveEffect(pl, "TOPSY_TURVY") || hasMoveEffect(pl, "ROAR") || hasMoveEffect(pl, "HIT_SWITCH_TARGET")) score -= 20;
         return score;
     }
 
@@ -767,14 +787,28 @@
         }
         return false;
     }
+    // When to heal (ShouldRecover): Null's "Should AI Recover" with Run & Bun's extra-hit rule kept for slower mons
+    // (NULL_AI_ANALYSIS.md item 1, "best of both")
     function shouldRecover(ctx, rng, m, healPercent) {
         var ai = ctx.ai;
-        var heal = Math.floor(healPercent * ai.maxHp / 100);
+        var fullHeal = Math.floor(healPercent * ai.maxHp / 100);
+        var heal = fullHeal;
         var faster = aiIsFaster(ctx, m, null, true);
         if (heal + ai.hp > ai.maxHp) heal = ai.maxHp - ai.hp;
-        if (ai.vol.healBlock) heal = 0;
-        if (ai.hp === ai.maxHp) return false;
-        return recoveryEnablesWinning(ctx, rng, faster, heal);
+        if (ai.hp === ai.maxHp || ai.vol.healBlock) return false;
+        if (ai.status === "tox" && eff(m) !== "REST") return false; // badly poisoned: only Rest
+        var best = bestDmgFrom(ctx.pl);
+        if (best >= fullHeal) return false; // your best hit is at least the heal
+        if (faster) {
+            if (canTargetFaintAi(ctx)) return !canTargetFaintAiWithMod(ctx, heal, 0);
+            if (ai.hpPct <= 40) return true;
+            if (ai.hpPct < 66) return rng.pct(50, "recover roll (faster, 41-65% HP)");
+            return false;
+        }
+        if (ai.hpPct < 50) return true;
+        if (!canTargetFaintAi(ctx) && best < heal && noOfHitsForTargetToFaint(ctx, true) < noOfHitsForTargetToFaintWithMod(ctx, heal)) return true;
+        if (ai.hpPct < 70) return rng.pct(75, "recover roll (slower, 50-69% HP)");
+        return false;
     }
     function shouldAbsorb(ctx, rng, m) {
         var ai = ctx.ai, pl = ctx.pl;
@@ -801,7 +835,7 @@
     function isScreenUseful(ctx, e) {
         var ai = ctx.ai, pl = ctx.pl;
         switch (e) {
-            case "AURORA_VEIL": return weatherIs(ctx.field, ICY) && !(ai.side.isReflect || ai.side.isLightScreen || ai.side.isAuroraVeil);
+            case "AURORA_VEIL": return weatherIs(ctx.field, ICY) && !ai.side.isAuroraVeil; // Null: passes in hail/snow even with Reflect or Light Screen up
             case "REFLECT": return hasMoveWithCategory(pl, "Physical") && !(ai.side.isReflect || ai.side.isAuroraVeil);
             case "LIGHT_SCREEN": return hasMoveWithCategory(pl, "Special") && !(ai.side.isLightScreen || ai.side.isAuroraVeil);
         }
@@ -1152,9 +1186,19 @@
         var ai = ctx.ai, pl = ctx.pl, score = 6;
         if (predicted && flag(predicted, "ignoresProtect")) return SC.WORST;
         if ((m.d && m.d.protect !== "MAX_GUARD") && predicted && flag(predicted, "makesContact") && pl.ability === "Unseen Fist") return SC.WORST;
-        if (statusIs(pl, ["psn", "tox", "brn"]) || pl.vol.cursed || pl.vol.infatuated || pl.vol.perishSong || pl.side.isSeeded || pl.vol.yawn) score += 1;
-        if (statusIs(ai, ["psn", "tox", "brn"]) || ai.vol.cursed || ai.vol.infatuated || ai.vol.perishSong || ai.side.isSeeded || ai.vol.yawn) score -= 2;
-        if (ctx.opts.firstTurn) score -= 1;
+        // Null: the foe's infatuation doesn't count for the +1; the AI's own residual damage is -1, not -2
+        if (statusIs(pl, ["psn", "tox", "brn"]) || pl.vol.cursed || pl.vol.perishSong || pl.side.isSeeded || pl.vol.yawn) score += 1;
+        if (statusIs(ai, ["psn", "tox", "brn"]) || ai.vol.cursed || ai.vol.infatuated || ai.vol.perishSong || ai.side.isSeeded || ai.vol.yawn) score -= 1;
+        if (ctx.opts.firstTurn) {
+            // Null: a slower Speed Boost mon Protects for a free boost (+3, 80%) unless it can KO instead; no -1 for a
+            // mon whose Toxic / Flame Orb is about to power up Guts, Quick Feet or Flare Boost
+            var orb = ((hold(ai) === "TOXIC_ORB" || hold(ai) === "FLAME_ORB") && (ai.ability === "Guts" || ai.ability === "Quick Feet"))
+                || (hold(ai) === "FLAME_ORB" && ai.ability === "Flare Boost");
+            if (ai.ability === "Speed Boost" && !aiIsFaster(ctx, null, null, false) && !canAIFaintTarget(ctx, 0)) {
+                if (rng.pct(80, "Speed Boost Protect")) score += 3;
+            }
+            else if (!orb) score -= 1;
+        }
         if (ctx.opts.protectStreak === 1) { if (rng.pct(50, "protected last turn")) return -20; }
         else if (ctx.opts.protectStreak >= 2) return -20;
         if (willFaintFromSecondary(ai, ctx.field)) return -20;
@@ -1181,6 +1225,8 @@
         chartMult: chartMult,
         movePriority: movePriority, whoStrikesFirst: whoStrikesFirst, aiIsFaster: aiIsFaster, aiIsSlower: aiIsSlower, moveAccuracy: moveAccuracy,
         dmgOf: dmgOf, hitsToKO: hitsToKO, canEndureHit: canEndureHit, hitsToKOBattler: hitsToKOBattler, canTargetFaintAi: canTargetFaintAi,
+        canMoveRepeatToKO: canMoveRepeatToKO, isFixedDamageMove: isFixedDamageMove, HITS_TO_KO_NEVER: HITS_TO_KO_NEVER,
+        hasPhazingMove: hasPhazingMove, bestHitsToKO: bestHitsToKO,
         noOfHitsForTargetToFaint: noOfHitsForTargetToFaint, noOfHitsForTargetToFaintWithMod: noOfHitsForTargetToFaintWithMod,
         canTargetFaintAiWithMod: canTargetFaintAiWithMod, canIndexMoveFaintTarget: canIndexMoveFaintTarget, canAIFaintTarget: canAIFaintTarget,
         canBattlerKOTargetIgnoringSturdy: canBattlerKOTargetIgnoringSturdy, canTargetMoveFaintAi: canTargetMoveFaintAi, bestDmgMoves: bestDmgMoves,

@@ -189,6 +189,25 @@ function initNav() {
 }
 window.initNav = initNav;
 
+// The Dark mode / Light mode button. The choice goes three places: <html data-theme> (what the
+// stylesheet reads), localStorage (all the web edition has) and the desktop app's ui.json through
+// api/ui (its window keeps no localStorage between runs). Either store may be missing; neither matters.
+function initTheme() {
+  const b = document.getElementById('theme');
+  if (!b || b.dataset.wired) return;
+  b.dataset.wired = '1';
+  const show = () => { b.textContent = document.documentElement.dataset.theme === 'light' ? 'Dark mode' : 'Light mode'; };
+  b.addEventListener('click', () => {
+    const t = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t;
+    try { localStorage.setItem('kudzu-theme', t); } catch (e) { /* private mode */ }
+    fetch('api/ui', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ theme: t }) }).catch(() => {});
+    show();
+  });
+  show();
+}
+initTheme();
+
 // Built now, not at the end of boot(). It needs nothing from the datasets - only
 // the static buttons, which are parsed (the scripts sit at the end of <body>) -
 // and boot() gets to its init list only after ~14 MB of fetches, or not at all

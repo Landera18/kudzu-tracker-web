@@ -114,14 +114,14 @@ function bossFights() {
     if (together) {
       const last = out[out.length - 1];
       // Order the pair as the party file does, so it reads the same everywhere.
-      last.together.sort((a, b) => (a.sourceLine || 0) - (b.sourceLine || 0));
+      last.together.sort((a, b) => trainerSeq(a) - trainerSeq(b));
       last.trainer = last.together[0];
     }
   }
   out.sort((a, b) => a.splitIndex - b.splitIndex
     || (a.place.locationIndex ?? 998) - (b.place.locationIndex ?? 998)
     || (a.place.hops ?? 0) - (b.place.hops ?? 0)
-    || (a.trainer.sourceLine || 0) - (b.trainer.sourceLine || 0));
+    || trainerSeq(a.trainer) - trainerSeq(b.trainer));
   return out;
 }
 
@@ -246,6 +246,7 @@ function splitLocations(s) {
     if (at.has(p.locationIndex)) at.get(p.locationIndex).trainers.push(t);
     else elsewhere.push(t);
   }
+  for (const l of out) l.trainers.sort((a, b) => trainerSeq(a) - trainerSeq(b));
   if (elsewhere.length) {
     out.push({ index: 999, label: 'Also in this split', note: 'filed here by trainerOverrides',
       parts: [], areas: [], trainers: elsewhere, marts: [] });

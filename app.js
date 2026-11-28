@@ -35,13 +35,13 @@ const dash = (v) => (v === null || v === undefined || v === '' ? '—' : v);
 /* Type colours. Kudzu's own palettes are 15-bit GBA values meant for sprites,
    not UI, so these are chosen for contrast against the dark panel instead. */
 const TYPE_COLOR = {
-  TYPE_NORMAL: '#b8b3a5', TYPE_FIGHTING: '#d1614a', TYPE_FLYING: '#a6c0ea',
-  TYPE_POISON: '#b48bd8', TYPE_GROUND: '#dbc07a', TYPE_ROCK: '#c4b48b',
-  TYPE_BUG: '#b4c44a', TYPE_GHOST: '#8f7bb8', TYPE_STEEL: '#a9b7c6',
-  TYPE_FIRE: '#e88b4a', TYPE_WATER: '#6fa8dc', TYPE_GRASS: '#7bc96f',
-  TYPE_ELECTRIC: '#e8ce4a', TYPE_PSYCHIC: '#e87ba0', TYPE_ICE: '#8fd8d8',
-  TYPE_DRAGON: '#8b7bd8', TYPE_DARK: '#8a7a6d', TYPE_FAIRY: '#e8a8d8',
-  TYPE_STELLAR: '#9fe0d0', TYPE_MYSTERY: '#7a8290', TYPE_NONE: '#5a626e',
+  TYPE_NORMAL: '#8a8a6a', TYPE_FIGHTING: '#a83a30', TYPE_FLYING: '#7f73c9',
+  TYPE_POISON: '#8e4a94', TYPE_GROUND: '#b08b3c', TYPE_ROCK: '#9a8334',
+  TYPE_BUG: '#8c9a1c', TYPE_GHOST: '#5d4a82', TYPE_STEEL: '#7f7f99',
+  TYPE_FIRE: '#d9641f', TYPE_WATER: '#4d7fd6', TYPE_GRASS: '#4f9a3a',
+  TYPE_ELECTRIC: '#c9a400', TYPE_PSYCHIC: '#d2507a', TYPE_ICE: '#58a9a8',
+  TYPE_DRAGON: '#5b3fd0', TYPE_DARK: '#5a483c', TYPE_FAIRY: '#c9709d',
+  TYPE_STELLAR: '#3f8f8f', TYPE_MYSTERY: '#5f8a80', TYPE_NONE: '#5d665d',
 };
 const typeColor = (t) => TYPE_COLOR[t] || '#7a8290';
 const typeName = (t) => (D.typeName[t] || String(t || '').replace('TYPE_', ''));
@@ -817,6 +817,13 @@ const isAnyDouble = (t) => (t.battleFormat && t.battleFormat !== 'single') || !!
  * by its first trainer (the "lead"). In this ROM every such fight is a pair and
  * the links run both ways, so the group is the same whichever member asks.
  */
+/** Fight order inside a location: a split's `trainerOrder` (splits.json) first,
+ *  then whatever it leaves out, in party-file order. */
+function trainerSeq(t) {
+  const s = D.progression?.trainerSeq?.[t.constant];
+  return s != null ? s : 1000000 + (t.sourceLine || 0);
+}
+
 function fightGroup(t) {
   if (!t) return [];
   const out = [t];
@@ -824,7 +831,7 @@ function fightGroup(t) {
     const o = D.trainerBy[c];
     if (o && o.reachable !== false && !out.includes(o)) out.push(o);
   }
-  return out.sort((a, b) => (a.sourceLine || 0) - (b.sourceLine || 0));
+  return out.sort((a, b) => trainerSeq(a) - trainerSeq(b));
 }
 const fightLead = (c) => (fightGroup(D.trainerBy[c])[0] || {}).constant || c;
 const fightNames = (g) => g.map((o) => o.name || pretty(o.constant)).join(' & ');
@@ -1064,14 +1071,14 @@ function renderTrainers() {
   const list = $('#tr-list');
   list.textContent = '';
 
-  // Run order: split, then location, then the party file's own order within a
-  // location (it follows the route), with the unplaced last.
+  // Run order: split, then location, then the fight order within a location
+  // (splits.json trainerOrder, else the party file's own order), with the unplaced last.
   const placed = rows.map((t) => ({ t, p: trainerPlace(t) }));
   const keyOf = (x) => (x.p ? [x.p.splitIndex ?? 998, x.p.locationIndex ?? 998, x.p.hops ?? 0] : [9999, 0, 0]);
   placed.sort((a, b) => {
     const ka = keyOf(a); const kb = keyOf(b);
     for (let i = 0; i < ka.length; i += 1) if (ka[i] !== kb[i]) return ka[i] - kb[i];
-    return (a.t.sourceLine || 0) - (b.t.sourceLine || 0);
+    return trainerSeq(a.t) - trainerSeq(b.t);
   });
   const next = typeof nextBoss === 'function' ? nextBoss() : null;
 
@@ -1482,6 +1489,8 @@ async function boot(isRefresh) {
     D.marts = await load('marts').catch(() => null);
     // Optional too: field-effect explanations and the Glossary page.
     D.glossary = await load('glossary').catch(() => null);
+    // Optional: the Elite Four Challenge's roll inputs (challenge.js).
+    D.challenge = await load('challenge').catch(() => null);
     D.fieldByField = {};
     for (const e of D.glossary?.fieldEffects || []) D.fieldByField[e.field] = e;
   } catch (e) {

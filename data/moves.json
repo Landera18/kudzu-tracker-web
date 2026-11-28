@@ -80792,7 +80792,7 @@
   "constant": "MOVE_ICE_SPINNER",
   "id": 789,
   "displayName": "Ice Spinner",
-  "description": "Ice-covered feet hit a foe\nand destroy the terrain.",
+  "description": "Spins on ice-covered feet\nto strike the foe.",
   "type": "TYPE_ICE",
   "typeId": 16,
   "category": "PHYSICAL",

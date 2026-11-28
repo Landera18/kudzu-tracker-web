@@ -6,14 +6,14 @@
   "endValue": 192
  },
  "counts": {
-  "maps": 946,
-  "kanto": 426,
-  "inBuild": 941,
-  "kantoWithTrainers": 129,
-  "kantoWithEncounterTables": 134,
-  "trainersPlaced": 1046,
-  "kantoTrainersPlaced": 503,
-  "folderNameMisleading": 20
+  "maps": 952,
+  "kanto": 433,
+  "inBuild": 946,
+  "kantoWithTrainers": 135,
+  "kantoWithEncounterTables": 137,
+  "trainersPlaced": 1059,
+  "kantoTrainersPlaced": 516,
+  "folderNameMisleading": 21
  },
  "mapSections": [
   {
@@ -1520,6 +1520,34 @@
    "name": "Adoption Center",
    "inKantoRange": false,
    "hasRegionMapEntry": true
+  },
+  {
+   "id": "MAPSEC_PEWTER_GROVE",
+   "value": 215,
+   "name": "Pewter Grove",
+   "inKantoRange": false,
+   "hasRegionMapEntry": false
+  },
+  {
+   "id": "MAPSEC_VIRIDIAN_NOOK",
+   "value": 216,
+   "name": "Viridian Nook",
+   "inKantoRange": false,
+   "hasRegionMapEntry": false
+  },
+  {
+   "id": "MAPSEC_ROUTE2_CLEARING",
+   "value": 217,
+   "name": "Route 2 Clearing",
+   "inKantoRange": false,
+   "hasRegionMapEntry": false
+  },
+  {
+   "id": "MAPSEC_Route_22_Cave",
+   "value": 218,
+   "name": "Route 22 Cave",
+   "inKantoRange": false,
+   "hasRegionMapEntry": false
   }
  ],
  "maps": [
@@ -5791,8 +5819,8 @@
     "splitKey": "victoryroad",
     "splitLabel": "Victory Road Split",
     "splitLeader": null,
-    "splitIndex": 8,
-    "locationIndex": 2,
+    "splitIndex": 9,
+    "locationIndex": 3,
     "locationLabel": "Birth Island",
     "levelCap": null,
     "note": "Legendary pool 1 - one random member of 17 at Lv 80, kept per save"
@@ -5888,8 +5916,8 @@
     "splitKey": "victoryroad",
     "splitLabel": "Victory Road Split",
     "splitLeader": null,
-    "splitIndex": 8,
-    "locationIndex": 2,
+    "splitIndex": 9,
+    "locationIndex": 3,
     "locationLabel": "Birth Island",
     "levelCap": null,
     "note": "Legendary pool 1 - one random member of 17 at Lv 80, kept per save"
@@ -6945,7 +6973,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 69,
+     "line": 76,
      "script": "CeladonCity_Gym_EventScript_Bridget",
      "file": "data/maps/CeladonCity_Gym_Frlg/scripts.inc"
     },
@@ -6967,7 +6995,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 53,
+     "line": 60,
      "script": "CeladonCity_Gym_EventScript_Kay",
      "file": "data/maps/CeladonCity_Gym_Frlg/scripts.inc"
     },
@@ -6978,7 +7006,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 58,
+     "line": 65,
      "script": "CeladonCity_Gym_EventScript_Lisa",
      "file": "data/maps/CeladonCity_Gym_Frlg/scripts.inc"
     },
@@ -6989,7 +7017,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 80,
+     "line": 87,
      "script": "CeladonCity_Gym_EventScript_Lori",
      "file": "data/maps/CeladonCity_Gym_Frlg/scripts.inc"
     },
@@ -7000,7 +7028,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 85,
+     "line": 92,
      "script": "CeladonCity_Gym_EventScript_Mary",
      "file": "data/maps/CeladonCity_Gym_Frlg/scripts.inc"
     },
@@ -7011,7 +7039,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 74,
+     "line": 81,
      "script": "CeladonCity_Gym_EventScript_Tamia",
      "file": "data/maps/CeladonCity_Gym_Frlg/scripts.inc"
     },
@@ -7022,7 +7050,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 64,
+     "line": 71,
      "script": "CeladonCity_Gym_EventScript_Tina",
      "file": "data/maps/CeladonCity_Gym_Frlg/scripts.inc"
     }
@@ -7755,7 +7783,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 48,
+     "line": 52,
      "script": "CeruleanCity_Gym_EventScript_Diana",
      "file": "data/maps/CeruleanCity_Gym_Frlg/scripts.inc"
     },
@@ -7766,7 +7794,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 53,
+     "line": 57,
      "script": "CeruleanCity_Gym_EventScript_Luis",
      "file": "data/maps/CeruleanCity_Gym_Frlg/scripts.inc"
     },
@@ -8276,7 +8304,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 99,
+     "line": 103,
      "script": "CinnabarIsland_Gym_EventScript_Avery",
      "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc"
     },
@@ -8287,7 +8315,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 343,
+     "line": 347,
      "script": "CinnabarIsland_Gym_EventScript_BattleAvery",
      "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc"
     },
@@ -8298,7 +8326,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 496,
+     "line": 500,
      "script": "CinnabarIsland_Gym_EventScript_BattleDerek",
      "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc"
     },
@@ -8309,7 +8337,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 568,
+     "line": 572,
      "script": "CinnabarIsland_Gym_EventScript_BattleDusty",
      "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc"
     },
@@ -8320,7 +8348,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 271,
+     "line": 275,
      "script": "CinnabarIsland_Gym_EventScript_BattleQuinn",
      "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc"
     },
@@ -8331,7 +8359,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 424,
+     "line": 428,
      "script": "CinnabarIsland_Gym_EventScript_BattleRamon",
      "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc"
     },
@@ -8342,7 +8370,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 640,
+     "line": 644,
      "script": "CinnabarIsland_Gym_EventScript_BattleZac",
      "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc"
     },
@@ -8364,7 +8392,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 113,
+     "line": 117,
      "script": "CinnabarIsland_Gym_EventScript_Derek",
      "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc"
     },
@@ -8375,7 +8403,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 170,
+     "line": 174,
      "script": "CinnabarIsland_Gym_EventScript_Dusty",
      "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc"
     },
@@ -8386,7 +8414,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 94,
+     "line": 98,
      "script": "CinnabarIsland_Gym_EventScript_Erik",
      "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc"
     },
@@ -8397,7 +8425,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 142,
+     "line": 146,
      "script": "CinnabarIsland_Gym_EventScript_Quinn",
      "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc"
     },
@@ -8408,7 +8436,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 156,
+     "line": 160,
      "script": "CinnabarIsland_Gym_EventScript_Ramon",
      "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc"
     },
@@ -8419,7 +8447,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 128,
+     "line": 132,
      "script": "CinnabarIsland_Gym_EventScript_Zac",
      "file": "data/maps/CinnabarIsland_Gym_Frlg/scripts.inc"
     }
@@ -9594,11 +9622,11 @@
     "sDiglettsCaveB1F_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 6,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 0,
     "locationLabel": "Diglett's Cave",
     "levelCap": null,
     "note": null
@@ -11156,11 +11184,11 @@
     "sFiveIsland_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
-    "locationIndex": 8,
+    "locationIndex": 9,
     "locationLabel": "Five Island",
     "levelCap": null,
     "note": "Five Stack"
@@ -11412,11 +11440,11 @@
     "sFiveIslandLostCaveRoom10_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
-    "locationIndex": 11,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "levelCap": null,
     "note": null
@@ -11667,11 +11695,11 @@
     "sFiveIslandLostCaveRoom1_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
-    "locationIndex": 11,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "levelCap": null,
     "note": null
@@ -11833,11 +11861,11 @@
     "sFiveIslandLostCaveRoom4_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
-    "locationIndex": 11,
+    "locationIndex": 12,
     "locationLabel": "Lost Cave",
     "levelCap": null,
     "note": null
@@ -12200,11 +12228,11 @@
     "sFiveIslandMeadow_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
-    "locationIndex": 12,
+    "locationIndex": 13,
     "locationLabel": "Five Island Meadow",
     "levelCap": null,
     "note": null
@@ -12330,11 +12358,11 @@
     "sFiveIslandMemorialPillar_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
-    "locationIndex": 13,
+    "locationIndex": 14,
     "locationLabel": "Memorial Pillar",
     "levelCap": null,
     "note": null
@@ -12834,11 +12862,11 @@
     "sFiveIslandResortGorgeous_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
-    "locationIndex": 10,
+    "locationIndex": 11,
     "locationLabel": "Resort Gorgeous",
     "levelCap": null,
     "note": null
@@ -12995,11 +13023,11 @@
    "gauntlet": null,
    "encounterTables": [],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
-    "locationIndex": 14,
+    "locationIndex": 15,
     "locationLabel": "Rocket Warehouse",
     "levelCap": null,
     "note": "Final Giovanni battle, then Lt. Surge and Koga 2-on-1"
@@ -13084,11 +13112,11 @@
     "sFiveIslandWaterLabyrinth_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
-    "locationIndex": 9,
+    "locationIndex": 10,
     "locationLabel": "Water Labyrinth",
     "levelCap": null,
     "note": null
@@ -13739,8 +13767,46 @@
     "MAP_FOUR_ISLAND_POKEMON_CENTER_1F",
     "MAP_FOUR_ISLAND_POKEMON_DAY_CARE"
    ],
-   "trainers": [],
-   "battles": [],
+   "trainers": [
+    "TRAINER_RIVAL_FOUR_ISLAND_BULBASAUR",
+    "TRAINER_RIVAL_FOUR_ISLAND_CHARMANDER",
+    "TRAINER_RIVAL_FOUR_ISLAND_SQUIRTLE"
+   ],
+   "battles": [
+    {
+     "kind": "single",
+     "trainers": [
+      "TRAINER_RIVAL_FOUR_ISLAND_BULBASAUR"
+     ],
+     "partner": null,
+     "command": "trainerbattle_no_intro",
+     "line": 67,
+     "script": "FourIsland_EventScript_RivalBulbasaur",
+     "file": "data/maps/FourIsland_Frlg/scripts.inc"
+    },
+    {
+     "kind": "single",
+     "trainers": [
+      "TRAINER_RIVAL_FOUR_ISLAND_CHARMANDER"
+     ],
+     "partner": null,
+     "command": "trainerbattle_no_intro",
+     "line": 71,
+     "script": "FourIsland_EventScript_RivalCharmander",
+     "file": "data/maps/FourIsland_Frlg/scripts.inc"
+    },
+    {
+     "kind": "single",
+     "trainers": [
+      "TRAINER_RIVAL_FOUR_ISLAND_SQUIRTLE"
+     ],
+     "partner": null,
+     "command": "trainerbattle_no_intro",
+     "line": 63,
+     "script": "FourIsland_EventScript_RivalSquirtle",
+     "file": "data/maps/FourIsland_Frlg/scripts.inc"
+    }
+   ],
    "deadScriptTrainers": [],
    "sightPairs": [],
    "megaGuards": [],
@@ -13749,9 +13815,9 @@
     "sFourIsland_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 2,
     "locationLabel": "Four Island",
@@ -14014,9 +14080,9 @@
     "sFourIslandIcefallCave1F_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 3,
     "locationLabel": "Icefall Cave",
@@ -14083,9 +14149,9 @@
     "sFourIslandIcefallCaveB1F_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 3,
     "locationLabel": "Icefall Cave",
@@ -14152,9 +14218,9 @@
     "sFourIslandIcefallCaveBack_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 3,
     "locationLabel": "Icefall Cave",
@@ -14208,9 +14274,9 @@
     "sFourIslandIcefallCaveEntrance_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 3,
     "locationLabel": "Icefall Cave",
@@ -14571,7 +14637,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 53,
+     "line": 60,
      "script": "FuchsiaCity_Gym_EventScript_Edgar",
      "file": "data/maps/FuchsiaCity_Gym_Frlg/scripts.inc"
     },
@@ -14582,7 +14648,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 58,
+     "line": 65,
      "script": "FuchsiaCity_Gym_EventScript_Kirk",
      "file": "data/maps/FuchsiaCity_Gym_Frlg/scripts.inc"
     },
@@ -14604,7 +14670,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 74,
+     "line": 81,
      "script": "FuchsiaCity_Gym_EventScript_Nate",
      "file": "data/maps/FuchsiaCity_Gym_Frlg/scripts.inc"
     },
@@ -14615,7 +14681,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 48,
+     "line": 55,
      "script": "FuchsiaCity_Gym_EventScript_Phil",
      "file": "data/maps/FuchsiaCity_Gym_Frlg/scripts.inc"
     },
@@ -14626,7 +14692,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 64,
+     "line": 71,
      "script": "FuchsiaCity_Gym_EventScript_Shawn",
      "file": "data/maps/FuchsiaCity_Gym_Frlg/scripts.inc"
     }
@@ -15306,7 +15372,7 @@
     "splitKey": "elitefour",
     "splitLabel": "Elite Four",
     "splitLeader": null,
-    "splitIndex": 9,
+    "splitIndex": 10,
     "locationIndex": 0,
     "locationLabel": "Indigo Plateau",
     "levelCap": null,
@@ -15360,7 +15426,7 @@
     "splitKey": "elitefour",
     "splitLabel": "Elite Four",
     "splitLeader": null,
-    "splitIndex": 9,
+    "splitIndex": 10,
     "locationIndex": 0,
     "locationLabel": "Indigo Plateau",
     "levelCap": null,
@@ -15415,7 +15481,7 @@
     "splitKey": "elitefour",
     "splitLabel": "Elite Four",
     "splitLeader": null,
-    "splitIndex": 9,
+    "splitIndex": 10,
     "locationIndex": 0,
     "locationLabel": "Indigo Plateau",
     "levelCap": null,
@@ -16773,10 +16839,20 @@
      "moving": false
     }
    ],
-   "megaGuards": [],
+   "megaGuards": [
+    {
+     "item": "ITEM_MALAMARITE",
+     "kind": "reward",
+     "trainers": [
+      "TRAINER_PETREL_LW"
+     ],
+     "script": "LavenderWoods1_EventScript_PetrelBattle",
+     "forced": true
+    }
+   ],
    "gauntlet": {
     "file": "data/maps/LavenderWoods1/scripts.inc",
-    "line": 354,
+    "line": 362,
     "endsOnThisMap": true,
     "trainerCount": 9
    },
@@ -16814,8 +16890,8 @@
    "id": "MAP_LAVENDER_WOODS2",
    "name": "LavenderWoods2",
    "layout": "LAYOUT_LAVENDER_WOODS2",
-   "region": null,
-   "isKanto": false,
+   "region": "REGION_KANTO",
+   "isKanto": true,
    "inBuild": true,
    "regionMapSection": "MAPSEC_LAVENDER_WOODS",
    "regionMapSectionName": "Saffron Woods",
@@ -16839,7 +16915,7 @@
    "sharedScriptsMap": null,
    "mapGroup": "gMapGroup_Dungeons_Frlg",
    "mapGroupIndex": 35,
-   "mapNum": 126,
+   "mapNum": 127,
    "music": "MUS_DESERT",
    "weather": "WEATHER_FOG_HORIZONTAL",
    "mapType": "MAP_TYPE_INDOOR",
@@ -21256,7 +21332,7 @@
     "splitLabel": "Janine Split",
     "splitLeader": "TRAINER_LEADER_JANINE",
     "splitIndex": 5,
-    "locationIndex": 12,
+    "locationIndex": 11,
     "locationLabel": "Mt. Ember (Exterior)",
     "levelCap": null,
     "note": "Its trainers are fought in the Cynthia split"
@@ -21323,9 +21399,9 @@
     "sMtEmberRubyPath1F_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 1,
     "locationLabel": "Mt. Ember (Interior)",
@@ -21393,9 +21469,9 @@
     "sMtEmberRubyPathB1F_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 1,
     "locationLabel": "Mt. Ember (Interior)",
@@ -21449,9 +21525,9 @@
     "sMtEmberRubyPathB1FStairs_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 1,
     "locationLabel": "Mt. Ember (Interior)",
@@ -21519,9 +21595,9 @@
     "sMtEmberRubyPathB2F_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 1,
     "locationLabel": "Mt. Ember (Interior)",
@@ -21575,9 +21651,9 @@
     "sMtEmberRubyPathB2FStairs_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 1,
     "locationLabel": "Mt. Ember (Interior)",
@@ -21668,9 +21744,9 @@
     "sMtEmberRubyPathB3F_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 1,
     "locationLabel": "Mt. Ember (Interior)",
@@ -21857,9 +21933,9 @@
     "sMtEmberSummitPath1F_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 1,
     "locationLabel": "Mt. Ember (Interior)",
@@ -21913,9 +21989,9 @@
     "sMtEmberSummitPath2F_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 1,
     "locationLabel": "Mt. Ember (Interior)",
@@ -21969,9 +22045,9 @@
     "sMtEmberSummitPath3F_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 1,
     "locationLabel": "Mt. Ember (Interior)",
@@ -22150,7 +22226,7 @@
     "splitLabel": "Misty Split",
     "splitLeader": "TRAINER_LEADER_MISTY",
     "splitIndex": 2,
-    "locationIndex": 2,
+    "locationIndex": 1,
     "locationLabel": "Mt. Moon / Mt. Moon Square",
     "levelCap": 35,
     "note": null
@@ -22207,7 +22283,7 @@
     "splitLabel": "Misty Split",
     "splitLeader": "TRAINER_LEADER_MISTY",
     "splitIndex": 2,
-    "locationIndex": 2,
+    "locationIndex": 1,
     "locationLabel": "Mt. Moon / Mt. Moon Square",
     "levelCap": 35,
     "note": null
@@ -22366,7 +22442,7 @@
     "splitLabel": "Misty Split",
     "splitLeader": "TRAINER_LEADER_MISTY",
     "splitIndex": 2,
-    "locationIndex": 2,
+    "locationIndex": 1,
     "locationLabel": "Mt. Moon / Mt. Moon Square",
     "levelCap": 35,
     "note": null
@@ -22421,7 +22497,7 @@
     "splitLabel": "Misty Split",
     "splitLeader": "TRAINER_LEADER_MISTY",
     "splitIndex": 2,
-    "locationIndex": 2,
+    "locationIndex": 1,
     "locationLabel": "Mt. Moon / Mt. Moon Square",
     "levelCap": 35,
     "note": null
@@ -23062,8 +23138,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -23161,8 +23237,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -23214,8 +23290,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -23268,8 +23344,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -23322,8 +23398,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -23376,8 +23452,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -23430,8 +23506,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -23484,8 +23560,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -23538,8 +23614,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -23592,8 +23668,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -23646,8 +23722,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -23700,8 +23776,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -23754,8 +23830,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -23808,8 +23884,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -24491,8 +24567,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -24592,8 +24668,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -24689,8 +24765,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -24742,8 +24818,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -24796,8 +24872,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -24850,8 +24926,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -24904,8 +24980,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -24958,8 +25034,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 15,
+    "splitIndex": 8,
+    "locationIndex": 0,
     "locationLabel": "Navel Rock",
     "levelCap": null,
     "note": "Mystic Ticket from Celio (One Island Pokemon Center). Legendary pool 2 - one random member of 14 at Lv 90, kept per save"
@@ -25623,11 +25699,11 @@
     "sOneIsland_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 10,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 4,
     "locationLabel": "One Island",
     "levelCap": null,
     "note": null
@@ -26299,11 +26375,11 @@
     "sOneIslandKindleRoad_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 11,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 5,
     "locationLabel": "Kindle Road",
     "levelCap": null,
     "note": "Only Fishing and Rock Smash for now; land, Surf and trainers come in the Janine split"
@@ -26474,11 +26550,11 @@
     "sOneIslandTreasureBeach_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 12,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 6,
     "locationLabel": "Treasure Beach",
     "levelCap": null,
     "note": null
@@ -26913,9 +26989,9 @@
     "sPalletTown_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
     "splitIndex": 0,
     "locationIndex": 0,
     "locationLabel": "Pallet Town",
@@ -27093,9 +27169,9 @@
    "gauntlet": null,
    "encounterTables": [],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
     "splitIndex": 0,
     "locationIndex": 0,
     "locationLabel": "Pallet Town",
@@ -27773,6 +27849,11 @@
      "direction": "right",
      "map": "MAP_ROUTE3",
      "offset": 10
+    },
+    {
+     "direction": "up",
+     "map": "MAP_PEWTER_GROVE",
+     "offset": 0
     }
    ],
    "warpsTo": [
@@ -27797,8 +27878,8 @@
     "splitKey": "brock",
     "splitLabel": "Brock Split",
     "splitLeader": "TRAINER_LEADER_BROCK",
-    "splitIndex": 1,
-    "locationIndex": 1,
+    "splitIndex": 0,
+    "locationIndex": 12,
     "locationLabel": "Pewter City",
     "levelCap": null,
     "note": null
@@ -27853,7 +27934,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 55,
+     "line": 59,
      "script": "PewterCity_Gym_EventScript_ATSUSHI",
      "file": "data/maps/PewterCity_Gym_Frlg/scripts.inc"
     },
@@ -27875,7 +27956,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 50,
+     "line": 54,
      "script": "PewterCity_Gym_EventScript_Liam",
      "file": "data/maps/PewterCity_Gym_Frlg/scripts.inc"
     },
@@ -27886,7 +27967,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 60,
+     "line": 64,
      "script": "PewterCity_Gym_EventScript_Takashi",
      "file": "data/maps/PewterCity_Gym_Frlg/scripts.inc"
     }
@@ -27900,10 +27981,10 @@
     "splitKey": "brock",
     "splitLabel": "Brock Split",
     "splitLeader": "TRAINER_LEADER_BROCK",
-    "splitIndex": 1,
-    "locationIndex": 3,
+    "splitIndex": 0,
+    "locationIndex": 15,
     "locationLabel": "Pewter Gym",
-    "levelCap": 33,
+    "levelCap": 20,
     "note": null
    },
    "sharedEventsMap": null,
@@ -28244,6 +28325,123 @@
    "floorNumber": 0
   },
   {
+   "folder": "PewterGrove",
+   "id": "MAP_PEWTER_GROVE",
+   "name": "PewterGrove",
+   "layout": "LAYOUT_PEWTER_GROVE",
+   "region": "REGION_KANTO",
+   "isKanto": true,
+   "inBuild": true,
+   "regionMapSection": "MAPSEC_PEWTER_GROVE",
+   "regionMapSectionName": "Pewter Grove",
+   "regionMapSectionId": 215,
+   "regionMapSectionInKantoRange": false,
+   "folderDerivedName": "Pewter Grove",
+   "displayLabel": "Pewter Grove",
+   "displayLabelSource": "splits",
+   "folderNameMisleading": false,
+   "connections": [
+    {
+     "direction": "down",
+     "map": "MAP_PEWTER_CITY",
+     "offset": 0
+    }
+   ],
+   "warpsTo": [
+    "MAP_PEWTER_QUARRY_FRLG"
+   ],
+   "trainers": [
+    "TRAINER_FISHERMAN_WADE"
+   ],
+   "battles": [
+    {
+     "kind": "single",
+     "trainers": [
+      "TRAINER_FISHERMAN_WADE"
+     ],
+     "partner": null,
+     "command": "trainerbattle_single",
+     "line": 7,
+     "script": "PewterGrove_EventScript_Wade",
+     "file": "data/maps/PewterGrove/scripts.inc"
+    }
+   ],
+   "deadScriptTrainers": [],
+   "sightPairs": [],
+   "megaGuards": [],
+   "gauntlet": null,
+   "encounterTables": [
+    "gPewterGrove_FireRed"
+   ],
+   "split": {
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
+    "splitIndex": 0,
+    "locationIndex": 13,
+    "locationLabel": "Pewter Grove",
+    "levelCap": null,
+    "note": null
+   },
+   "sharedEventsMap": null,
+   "sharedScriptsMap": null,
+   "mapGroup": "gMapGroup_TownsAndRoutes_Frlg",
+   "mapGroupIndex": 37,
+   "mapNum": 63,
+   "music": "MUS_RG_VIRIDIAN_FOREST",
+   "weather": "WEATHER_NONE",
+   "mapType": "MAP_TYPE_ROUTE",
+   "battleScene": "MAP_BATTLE_SCENE_NORMAL",
+   "requiresFlash": false,
+   "allowCycling": true,
+   "allowEscaping": true,
+   "allowRunning": true,
+   "showMapName": true,
+   "floorNumber": 0
+  },
+  {
+   "folder": "PewterGroveB1F",
+   "id": "MAP_PEWTER_GROVE_B1F",
+   "name": "PewterGroveB1F",
+   "layout": "LAYOUT_PEWTER_GROVE_B1F",
+   "region": "REGION_KANTO",
+   "isKanto": true,
+   "inBuild": false,
+   "regionMapSection": "MAPSEC_PEWTER_GROVE",
+   "regionMapSectionName": "Pewter Grove",
+   "regionMapSectionId": 215,
+   "regionMapSectionInKantoRange": false,
+   "folderDerivedName": "Pewter Grove B1F",
+   "displayLabel": "Pewter Grove B1F",
+   "displayLabelSource": "folder",
+   "folderNameMisleading": false,
+   "connections": [],
+   "warpsTo": [],
+   "trainers": [],
+   "battles": [],
+   "deadScriptTrainers": [],
+   "sightPairs": [],
+   "megaGuards": [],
+   "gauntlet": null,
+   "encounterTables": [],
+   "split": null,
+   "sharedEventsMap": null,
+   "sharedScriptsMap": null,
+   "mapGroup": null,
+   "mapGroupIndex": null,
+   "mapNum": null,
+   "music": "MUS_RG_VIRIDIAN_FOREST",
+   "weather": "WEATHER_NONE",
+   "mapType": "MAP_TYPE_NONE",
+   "battleScene": "MAP_BATTLE_SCENE_NORMAL",
+   "requiresFlash": false,
+   "allowCycling": true,
+   "allowEscaping": true,
+   "allowRunning": true,
+   "showMapName": true,
+   "floorNumber": -1
+  },
+  {
    "folder": "PewterQuarryFrlg",
    "id": "MAP_PEWTER_QUARRY_FRLG",
    "name": "PewterQuarryFrlg",
@@ -28261,10 +28459,38 @@
    "folderNameMisleading": false,
    "connections": [],
    "warpsTo": [
-    "MAP_PEWTER_CITY"
+    "MAP_PEWTER_CITY",
+    "MAP_PEWTER_GROVE",
+    "MAP_PEWTER_QUARRY_FRLG_B1F"
    ],
-   "trainers": [],
-   "battles": [],
+   "trainers": [
+    "TRAINER_HIKER_MARCEL",
+    "TRAINER_YOUNGSTER_XAVIER"
+   ],
+   "battles": [
+    {
+     "kind": "single",
+     "trainers": [
+      "TRAINER_HIKER_MARCEL"
+     ],
+     "partner": null,
+     "command": "trainerbattle_single",
+     "line": 7,
+     "script": "PewterQuarryFrlg_EventScript_Marcel",
+     "file": "data/maps/PewterQuarryFrlg/scripts.inc"
+    },
+    {
+     "kind": "single",
+     "trainers": [
+      "TRAINER_YOUNGSTER_XAVIER"
+     ],
+     "partner": null,
+     "command": "trainerbattle_single",
+     "line": 15,
+     "script": "PewterQuarryFrlg_EventScript_Xavier",
+     "file": "data/maps/PewterQuarryFrlg/scripts.inc"
+    }
+   ],
    "deadScriptTrainers": [],
    "sightPairs": [],
    "megaGuards": [],
@@ -28276,11 +28502,11 @@
     "splitKey": "brock",
     "splitLabel": "Brock Split",
     "splitLeader": "TRAINER_LEADER_BROCK",
-    "splitIndex": 1,
-    "locationIndex": 2,
+    "splitIndex": 0,
+    "locationIndex": 14,
     "locationLabel": "Pewter Quarry",
     "levelCap": null,
-    "note": null
+    "note": "The Rocket in the basement guards the Slowpoke"
    },
    "sharedEventsMap": null,
    "sharedScriptsMap": null,
@@ -28343,6 +28569,75 @@
    "floorNumber": 0
   },
   {
+   "folder": "PewterQuarryFrlgB1F",
+   "id": "MAP_PEWTER_QUARRY_FRLG_B1F",
+   "name": "PewterQuarryFrlgB1F",
+   "layout": "LAYOUT_PEWTER_QUARRY_FRLG_B1F",
+   "region": "REGION_KANTO",
+   "isKanto": true,
+   "inBuild": true,
+   "regionMapSection": "MAPSEC_PEWTER_QUARRY",
+   "regionMapSectionName": "Pewter Quarry",
+   "regionMapSectionId": 209,
+   "regionMapSectionInKantoRange": false,
+   "folderDerivedName": "Pewter Quarry B1F",
+   "displayLabel": "Pewter Quarry",
+   "displayLabelSource": "splits",
+   "folderNameMisleading": false,
+   "connections": [],
+   "warpsTo": [
+    "MAP_PEWTER_QUARRY_FRLG"
+   ],
+   "trainers": [
+    "TRAINER_PEWTER_QUARRY_ROCKET_GRUNT"
+   ],
+   "battles": [
+    {
+     "kind": "single",
+     "trainers": [
+      "TRAINER_PEWTER_QUARRY_ROCKET_GRUNT"
+     ],
+     "partner": null,
+     "command": "trainerbattle_single",
+     "line": 65,
+     "script": "PewterQuarryFrlgB1F_EventScript_RocketGrunt",
+     "file": "data/maps/PewterQuarryFrlgB1F/scripts.inc"
+    }
+   ],
+   "deadScriptTrainers": [],
+   "sightPairs": [],
+   "megaGuards": [],
+   "gauntlet": null,
+   "encounterTables": [
+    "gPewterQuarryFrlgB1F_FireRed"
+   ],
+   "split": {
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
+    "splitIndex": 0,
+    "locationIndex": 14,
+    "locationLabel": "Pewter Quarry",
+    "levelCap": null,
+    "note": "The Rocket in the basement guards the Slowpoke"
+   },
+   "sharedEventsMap": null,
+   "sharedScriptsMap": null,
+   "mapGroup": "gMapGroup_Dungeons_Frlg",
+   "mapGroupIndex": 35,
+   "mapNum": 126,
+   "music": "MUS_RG_VIRIDIAN_FOREST",
+   "weather": "WEATHER_NONE",
+   "mapType": "MAP_TYPE_UNDERGROUND",
+   "battleScene": "MAP_BATTLE_SCENE_NORMAL",
+   "requiresFlash": false,
+   "allowCycling": true,
+   "allowEscaping": false,
+   "allowRunning": true,
+   "showMapName": true,
+   "floorNumber": -1
+  },
+  {
    "folder": "PokemonLeague_AgathasRoom_Frlg",
    "id": "MAP_POKEMON_LEAGUE_AGATHAS_ROOM",
    "name": "PokemonLeague_AgathasRoom_Frlg",
@@ -28375,7 +28670,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_double_no_intro",
-     "line": 92,
+     "line": 96,
      "script": "PokemonLeague_AgathasRoom_EventScript_ChooseDoubles",
      "file": "data/maps/PokemonLeague_AgathasRoom_Frlg/scripts.inc"
     },
@@ -28386,7 +28681,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 82,
+     "line": 86,
      "script": "PokemonLeague_AgathasRoom_EventScript_ChooseSingles",
      "file": "data/maps/PokemonLeague_AgathasRoom_Frlg/scripts.inc"
     }
@@ -28400,7 +28695,7 @@
     "splitKey": "elitefour",
     "splitLabel": "Elite Four",
     "splitLeader": null,
-    "splitIndex": 9,
+    "splitIndex": 10,
     "locationIndex": 3,
     "locationLabel": "Agatha",
     "levelCap": null,
@@ -28455,7 +28750,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_double_no_intro",
-     "line": 91,
+     "line": 95,
      "script": "PokemonLeague_BrunosRoom_EventScript_ChooseDoubles",
      "file": "data/maps/PokemonLeague_BrunosRoom_Frlg/scripts.inc"
     },
@@ -28466,7 +28761,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 81,
+     "line": 85,
      "script": "PokemonLeague_BrunosRoom_EventScript_ChooseSingles",
      "file": "data/maps/PokemonLeague_BrunosRoom_Frlg/scripts.inc"
     }
@@ -28480,7 +28775,7 @@
     "splitKey": "elitefour",
     "splitLabel": "Elite Four",
     "splitLeader": null,
-    "splitIndex": 9,
+    "splitIndex": 10,
     "locationIndex": 2,
     "locationLabel": "Bruno",
     "levelCap": null,
@@ -28534,7 +28829,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 42,
+     "line": 46,
      "script": "PokemonLeague_ChampionsRoom_EventScript_EnterRoom",
      "file": "data/maps/PokemonLeague_ChampionsRoom_Frlg/scripts.inc"
     }
@@ -28548,7 +28843,7 @@
     "splitKey": "elitefour",
     "splitLabel": "Elite Four",
     "splitLeader": null,
-    "splitIndex": 9,
+    "splitIndex": 10,
     "locationIndex": 5,
     "locationLabel": "Champion",
     "levelCap": null,
@@ -28647,7 +28942,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_double_no_intro",
-     "line": 145,
+     "line": 149,
      "script": "PokemonLeague_LancesRoom_EventScript_ChooseDoubles",
      "file": "data/maps/PokemonLeague_LancesRoom_Frlg/scripts.inc"
     },
@@ -28658,7 +28953,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 135,
+     "line": 139,
      "script": "PokemonLeague_LancesRoom_EventScript_ChooseSingles",
      "file": "data/maps/PokemonLeague_LancesRoom_Frlg/scripts.inc"
     }
@@ -28672,7 +28967,7 @@
     "splitKey": "elitefour",
     "splitLabel": "Elite Four",
     "splitLeader": null,
-    "splitIndex": 9,
+    "splitIndex": 10,
     "locationIndex": 4,
     "locationLabel": "Lance",
     "levelCap": null,
@@ -28727,7 +29022,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_double_no_intro",
-     "line": 89,
+     "line": 93,
      "script": "PokemonLeague_LoreleisRoom_EventScript_ChooseDoubles",
      "file": "data/maps/PokemonLeague_LoreleisRoom_Frlg/scripts.inc"
     },
@@ -28738,7 +29033,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 79,
+     "line": 83,
      "script": "PokemonLeague_LoreleisRoom_EventScript_ChooseSingles",
      "file": "data/maps/PokemonLeague_LoreleisRoom_Frlg/scripts.inc"
     }
@@ -28757,7 +29052,7 @@
     "splitKey": "elitefour",
     "splitLabel": "Elite Four",
     "splitLeader": null,
-    "splitIndex": 9,
+    "splitIndex": 10,
     "locationIndex": 1,
     "locationLabel": "Lorelei",
     "levelCap": 100,
@@ -28880,7 +29175,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 8,
+    "locationIndex": 9,
     "locationLabel": "Pokemon Mansion",
     "levelCap": 80,
     "note": "Permanent Trick Room / Wonder Room"
@@ -28950,7 +29245,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 8,
+    "locationIndex": 9,
     "locationLabel": "Pokemon Mansion",
     "levelCap": 80,
     "note": "Permanent Trick Room / Wonder Room"
@@ -29080,7 +29375,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 8,
+    "locationIndex": 9,
     "locationLabel": "Pokemon Mansion",
     "levelCap": 80,
     "note": "Permanent Trick Room / Wonder Room"
@@ -29173,7 +29468,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 8,
+    "locationIndex": 9,
     "locationLabel": "Pokemon Mansion",
     "levelCap": 80,
     "note": "Permanent Trick Room / Wonder Room"
@@ -29273,7 +29568,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 65,
+     "line": 103,
      "script": "PokemonTower_2F_EventScript_RivalBulbasaur",
      "file": "data/maps/PokemonTower_2F_Frlg/scripts.inc"
     },
@@ -29284,7 +29579,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 69,
+     "line": 107,
      "script": "PokemonTower_2F_EventScript_RivalCharmander",
      "file": "data/maps/PokemonTower_2F_Frlg/scripts.inc"
     },
@@ -29295,7 +29590,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 61,
+     "line": 99,
      "script": "PokemonTower_2F_EventScript_RivalSquirtle",
      "file": "data/maps/PokemonTower_2F_Frlg/scripts.inc"
     }
@@ -29929,7 +30224,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 261,
+     "line": 263,
      "script": "PowerPlant_EventScript_RocketsBattle",
      "file": "data/maps/PowerPlant_Frlg/scripts.inc"
     },
@@ -29940,7 +30235,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 277,
+     "line": 279,
      "script": "PowerPlant_EventScript_RocketsBattle",
      "file": "data/maps/PowerPlant_Frlg/scripts.inc"
     },
@@ -29951,7 +30246,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 293,
+     "line": 295,
      "script": "PowerPlant_EventScript_RocketsBattle",
      "file": "data/maps/PowerPlant_Frlg/scripts.inc"
     }
@@ -29968,7 +30263,7 @@
     "splitLabel": "Erika Split",
     "splitLeader": "TRAINER_LEADER_ERIKA",
     "splitIndex": 4,
-    "locationIndex": 2,
+    "locationIndex": 1,
     "locationLabel": "Power Plant",
     "levelCap": null,
     "note": null
@@ -32781,7 +33076,7 @@
     "splitLabel": "Erika Split",
     "splitLeader": "TRAINER_LEADER_ERIKA",
     "splitIndex": 4,
-    "locationIndex": 1,
+    "locationIndex": 2,
     "locationLabel": "Route 10",
     "levelCap": null,
     "note": null
@@ -37277,7 +37572,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_earlyrival",
-     "line": 420,
+     "line": 422,
      "script": "Route11_EventScript_EarlyRivalBulbasaur",
      "file": "data/maps/Route11_Frlg/scripts.inc"
     },
@@ -37288,7 +37583,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_earlyrival",
-     "line": 426,
+     "line": 428,
      "script": "Route11_EventScript_EarlyRivalCharmander",
      "file": "data/maps/Route11_Frlg/scripts.inc"
     },
@@ -37299,7 +37594,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_earlyrival",
-     "line": 414,
+     "line": 416,
      "script": "Route11_EventScript_EarlyRivalSquirtle",
      "file": "data/maps/Route11_Frlg/scripts.inc"
     },
@@ -37445,13 +37740,13 @@
     "sRoute11_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 7,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 1,
     "locationLabel": "Route 11",
-    "levelCap": 18,
+    "levelCap": 23,
     "note": "Rival Fight 2 (Squirtle / Charmander / Bulbasaur)"
    },
    "sharedEventsMap": null,
@@ -42684,35 +42979,6 @@
    "sightPairs": [
     {
      "trainers": [
-      "TRAINER_CUE_BALL_ISAIAH",
-      "TRAINER_CUE_BALL_RAUL"
-     ],
-     "objects": [
-      {
-       "localId": null,
-       "x": 11,
-       "y": 15
-      },
-      {
-       "localId": null,
-       "x": 15,
-       "y": 24
-      }
-     ],
-     "tiles": [
-      [
-       11,
-       21
-      ],
-      [
-       12,
-       21
-      ]
-     ],
-     "moving": true
-    },
-    {
-     "trainers": [
       "TRAINER_CUE_BALL_ZEEK",
       "TRAINER_BIKER_WILLIAM"
      ],
@@ -43692,13 +43958,13 @@
     "sRoute1_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
     "splitIndex": 0,
     "locationIndex": 1,
     "locationLabel": "Route 1",
-    "levelCap": null,
+    "levelCap": 13,
     "note": null
    },
    "sharedEventsMap": null,
@@ -44098,7 +44364,7 @@
     "splitLabel": "Janine Split",
     "splitLeader": "TRAINER_LEADER_JANINE",
     "splitIndex": 5,
-    "locationIndex": 9,
+    "locationIndex": 12,
     "locationLabel": "Route 20",
     "levelCap": null,
     "note": null
@@ -44322,11 +44588,11 @@
     "sRoute21North_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
     "splitIndex": 0,
-    "locationIndex": 5,
+    "locationIndex": 6,
     "locationLabel": "Route 21",
     "levelCap": null,
     "note": "Only wild encounters; its trainers are fought in the Blaine split"
@@ -45402,11 +45668,11 @@
     "sRoute21South_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
     "splitIndex": 0,
-    "locationIndex": 5,
+    "locationIndex": 6,
     "locationLabel": "Route 21",
     "levelCap": null,
     "note": "Only wild encounters; its trainers are fought in the Blaine split"
@@ -45456,6 +45722,7 @@
     }
    ],
    "warpsTo": [
+    "MAP_ROUTE22CAVE",
     "MAP_ROUTE22_NORTH_ENTRANCE"
    ],
    "trainers": [
@@ -45471,7 +45738,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 219,
+     "line": 224,
      "script": "Route22_EventScript_LateRivalBulbasaur",
      "file": "data/maps/Route22_Frlg/scripts.inc"
     },
@@ -45482,7 +45749,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 223,
+     "line": 228,
      "script": "Route22_EventScript_LateRivalCharmander",
      "file": "data/maps/Route22_Frlg/scripts.inc"
     },
@@ -45493,7 +45760,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 215,
+     "line": 220,
      "script": "Route22_EventScript_LateRivalSquirtle",
      "file": "data/maps/Route22_Frlg/scripts.inc"
     }
@@ -45510,9 +45777,9 @@
     "sRoute22_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
     "splitIndex": 0,
     "locationIndex": 4,
     "locationLabel": "Route 22",
@@ -45581,6 +45848,61 @@
    "floorNumber": 0
   },
   {
+   "folder": "Route22Cave",
+   "id": "MAP_ROUTE22CAVE",
+   "name": "Route22Cave",
+   "layout": "LAYOUT_ROUTE22CAVE",
+   "region": "REGION_KANTO",
+   "isKanto": true,
+   "inBuild": true,
+   "regionMapSection": "MAPSEC_Route_22_Cave",
+   "regionMapSectionName": "Route 22 Cave",
+   "regionMapSectionId": 218,
+   "regionMapSectionInKantoRange": false,
+   "folderDerivedName": "Route 22 Cave",
+   "displayLabel": "Route 22 Cave",
+   "displayLabelSource": "splits",
+   "folderNameMisleading": false,
+   "connections": [],
+   "warpsTo": [
+    "MAP_ROUTE22"
+   ],
+   "trainers": [],
+   "battles": [],
+   "deadScriptTrainers": [],
+   "sightPairs": [],
+   "megaGuards": [],
+   "gauntlet": null,
+   "encounterTables": [
+    "gRoute22Cave_FireRed"
+   ],
+   "split": {
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
+    "splitIndex": 0,
+    "locationIndex": 5,
+    "locationLabel": "Route 22 Cave",
+    "levelCap": null,
+    "note": null
+   },
+   "sharedEventsMap": null,
+   "sharedScriptsMap": null,
+   "mapGroup": "gMapGroup_TownsAndRoutes_Frlg",
+   "mapGroupIndex": 37,
+   "mapNum": 66,
+   "music": "MUS_RG_MT_MOON",
+   "weather": "WEATHER_NONE",
+   "mapType": "MAP_TYPE_UNDERGROUND",
+   "battleScene": "MAP_BATTLE_SCENE_NORMAL",
+   "requiresFlash": false,
+   "allowCycling": true,
+   "allowEscaping": false,
+   "allowRunning": true,
+   "showMapName": true,
+   "floorNumber": 0
+  },
+  {
    "folder": "Route23_Frlg",
    "id": "MAP_ROUTE23",
    "name": "Route23_Frlg",
@@ -45626,8 +45948,8 @@
     "splitKey": "victoryroad",
     "splitLabel": "Victory Road Split",
     "splitLeader": null,
-    "splitIndex": 8,
-    "locationIndex": 4,
+    "splitIndex": 9,
+    "locationIndex": 5,
     "locationLabel": "Route 23",
     "levelCap": null,
     "note": null
@@ -46354,6 +46676,11 @@
      "direction": "down",
      "map": "MAP_VIRIDIAN_CITY",
      "offset": -12
+    },
+    {
+     "direction": "left",
+     "map": "MAP_ROUTE2CLEARING",
+     "offset": 7
     }
    ],
    "warpsTo": [
@@ -46363,8 +46690,22 @@
     "MAP_ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE",
     "MAP_ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE"
    ],
-   "trainers": [],
-   "battles": [],
+   "trainers": [
+    "TRAINER_LASS_IVY"
+   ],
+   "battles": [
+    {
+     "kind": "single",
+     "trainers": [
+      "TRAINER_LASS_IVY"
+     ],
+     "partner": null,
+     "command": "trainerbattle_single",
+     "line": 98,
+     "script": "Route2_EventScript_Ivy",
+     "file": "data/maps/Route2_Frlg/scripts.inc"
+    }
+   ],
    "deadScriptTrainers": [],
    "sightPairs": [],
    "megaGuards": [],
@@ -46373,11 +46714,11 @@
     "sRoute2_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
     "splitIndex": 0,
-    "locationIndex": 2,
+    "locationIndex": 7,
     "locationLabel": "Route 2",
     "levelCap": null,
     "note": null
@@ -46530,6 +46871,65 @@
    "allowEscaping": false,
    "allowRunning": true,
    "showMapName": false,
+   "floorNumber": 0
+  },
+  {
+   "folder": "Route2Clearing",
+   "id": "MAP_ROUTE2CLEARING",
+   "name": "Route2Clearing",
+   "layout": "LAYOUT_ROUTE2CLEARING",
+   "region": "REGION_KANTO",
+   "isKanto": true,
+   "inBuild": true,
+   "regionMapSection": "MAPSEC_ROUTE2_CLEARING",
+   "regionMapSectionName": "Route 2 Clearing",
+   "regionMapSectionId": 217,
+   "regionMapSectionInKantoRange": false,
+   "folderDerivedName": "Route 2 Clearing",
+   "displayLabel": "Route 2 Clearing",
+   "displayLabelSource": "splits",
+   "folderNameMisleading": false,
+   "connections": [
+    {
+     "direction": "right",
+     "map": "MAP_ROUTE2",
+     "offset": -7
+    }
+   ],
+   "warpsTo": [],
+   "trainers": [],
+   "battles": [],
+   "deadScriptTrainers": [],
+   "sightPairs": [],
+   "megaGuards": [],
+   "gauntlet": null,
+   "encounterTables": [
+    "gRoute2Clearing_FireRed"
+   ],
+   "split": {
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
+    "splitIndex": 0,
+    "locationIndex": 10,
+    "locationLabel": "Route 2 Clearing",
+    "levelCap": null,
+    "note": null
+   },
+   "sharedEventsMap": null,
+   "sharedScriptsMap": null,
+   "mapGroup": "gMapGroup_TownsAndRoutes_Frlg",
+   "mapGroupIndex": 37,
+   "mapNum": 65,
+   "music": "MUS_RG_VIRIDIAN_FOREST",
+   "weather": "WEATHER_NONE",
+   "mapType": "MAP_TYPE_ROUTE",
+   "battleScene": "MAP_BATTLE_SCENE_NORMAL",
+   "requiresFlash": false,
+   "allowCycling": true,
+   "allowEscaping": false,
+   "allowRunning": true,
+   "showMapName": true,
    "floorNumber": 0
   },
   {
@@ -46893,7 +47293,7 @@
     "splitLabel": "Misty Split",
     "splitLeader": "TRAINER_LEADER_MISTY",
     "splitIndex": 2,
-    "locationIndex": 1,
+    "locationIndex": 2,
     "locationLabel": "Route 4",
     "levelCap": null,
     "note": "Crissy blocks Cerulean Cave"
@@ -47400,13 +47800,13 @@
     "sRoute6_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 9,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 3,
     "locationLabel": "Route 6",
-    "levelCap": null,
+    "levelCap": 25,
     "note": null
    },
    "sharedEventsMap": null,
@@ -49283,7 +49683,7 @@
     "splitLabel": "Janine Split",
     "splitLeader": "TRAINER_LEADER_JANINE",
     "splitIndex": 5,
-    "locationIndex": 10,
+    "locationIndex": 9,
     "locationLabel": "Safari Zone",
     "levelCap": null,
     "note": null
@@ -49384,7 +49784,7 @@
     "splitLabel": "Janine Split",
     "splitLeader": "TRAINER_LEADER_JANINE",
     "splitIndex": 5,
-    "locationIndex": 10,
+    "locationIndex": 9,
     "locationLabel": "Safari Zone",
     "levelCap": null,
     "note": null
@@ -49544,7 +49944,7 @@
     "splitLabel": "Janine Split",
     "splitLeader": "TRAINER_LEADER_JANINE",
     "splitIndex": 5,
-    "locationIndex": 10,
+    "locationIndex": 9,
     "locationLabel": "Safari Zone",
     "levelCap": null,
     "note": null
@@ -50008,7 +50408,7 @@
     "splitLabel": "Janine Split",
     "splitLeader": "TRAINER_LEADER_JANINE",
     "splitIndex": 5,
-    "locationIndex": 10,
+    "locationIndex": 9,
     "locationLabel": "Safari Zone",
     "levelCap": null,
     "note": null
@@ -50402,7 +50802,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 5,
+    "locationIndex": 4,
     "locationLabel": "Saffron City Dojo",
     "levelCap": null,
     "note": null
@@ -53032,7 +53432,7 @@
    "regionMapSectionInKantoRange": true,
    "folderDerivedName": "Seven Island",
    "displayLabel": "Seven Island",
-   "displayLabelSource": "folder",
+   "displayLabelSource": "splits",
    "folderNameMisleading": false,
    "connections": [
     {
@@ -53061,7 +53461,16 @@
    "encounterTables": [
     "gSevenIsland_FireRed"
    ],
-   "split": null,
+   "split": {
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
+    "splitIndex": 7,
+    "locationIndex": 5,
+    "locationLabel": "Seven Island",
+    "levelCap": null,
+    "note": null
+   },
    "sharedEventsMap": null,
    "sharedScriptsMap": null,
    "mapGroup": "gMapGroup_TownsAndRoutes_Frlg",
@@ -53527,8 +53936,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 17,
+    "splitIndex": 8,
+    "locationIndex": 2,
     "locationLabel": "Sevault Canyon",
     "levelCap": null,
     "note": "Entrance and canyon"
@@ -53874,8 +54283,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 17,
+    "splitIndex": 8,
+    "locationIndex": 2,
     "locationLabel": "Sevault Canyon",
     "levelCap": null,
     "note": "Entrance and canyon"
@@ -54017,8 +54426,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 18,
+    "splitIndex": 8,
+    "locationIndex": 3,
     "locationLabel": "Tanoby Ruins",
     "levelCap": null,
     "note": "And its chambers"
@@ -54075,7 +54484,8 @@
     "TRAINER_GENTLEMAN_CLIFFORD",
     "TRAINER_PAINTER_EDNA",
     "TRAINER_RUIN_MANIAC_BENJAMIN",
-    "TRAINER_RUIN_MANIAC_BRANDON"
+    "TRAINER_RUIN_MANIAC_BRANDON",
+    "TRAINER_RUIN_MANIAC_CARTER"
    ],
    "battles": [
     {
@@ -54120,6 +54530,17 @@
      "command": "trainerbattle_rematch",
      "line": 2697,
      "script": "SevenIsland_TanobyRuins_EventScript_BrandonRematch",
+     "file": "data/scripts/trainers_frlg.inc"
+    },
+    {
+     "kind": "single",
+     "trainers": [
+      "TRAINER_RUIN_MANIAC_CARTER"
+     ],
+     "partner": null,
+     "command": "trainerbattle_single",
+     "line": 2738,
+     "script": "SevenIsland_TanobyRuins_EventScript_Carter",
      "file": "data/scripts/trainers_frlg.inc"
     },
     {
@@ -54177,23 +54598,23 @@
      "objects": [
       {
        "localId": null,
-       "x": 84,
-       "y": 8
+       "x": 48,
+       "y": 10
       },
       {
        "localId": null,
-       "x": 84,
-       "y": 5
+       "x": 48,
+       "y": 7
       }
      ],
      "tiles": [
       [
-       84,
-       6
+       48,
+       8
       ],
       [
-       84,
-       7
+       48,
+       9
       ]
      ],
      "moving": false
@@ -54208,8 +54629,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 18,
+    "splitIndex": 8,
+    "locationIndex": 3,
     "locationLabel": "Tanoby Ruins",
     "levelCap": null,
     "note": "And its chambers"
@@ -54263,8 +54684,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 18,
+    "splitIndex": 8,
+    "locationIndex": 3,
     "locationLabel": "Tanoby Ruins",
     "levelCap": null,
     "note": "And its chambers"
@@ -54318,8 +54739,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 18,
+    "splitIndex": 8,
+    "locationIndex": 3,
     "locationLabel": "Tanoby Ruins",
     "levelCap": null,
     "note": "And its chambers"
@@ -54373,8 +54794,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 18,
+    "splitIndex": 8,
+    "locationIndex": 3,
     "locationLabel": "Tanoby Ruins",
     "levelCap": null,
     "note": "And its chambers"
@@ -54428,8 +54849,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 18,
+    "splitIndex": 8,
+    "locationIndex": 3,
     "locationLabel": "Tanoby Ruins",
     "levelCap": null,
     "note": "And its chambers"
@@ -54483,8 +54904,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 18,
+    "splitIndex": 8,
+    "locationIndex": 3,
     "locationLabel": "Tanoby Ruins",
     "levelCap": null,
     "note": "And its chambers"
@@ -54538,8 +54959,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 18,
+    "splitIndex": 8,
+    "locationIndex": 3,
     "locationLabel": "Tanoby Ruins",
     "levelCap": null,
     "note": "And its chambers"
@@ -54647,8 +55068,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 16,
+    "splitIndex": 8,
+    "locationIndex": 1,
     "locationLabel": "Trainer Tower",
     "levelCap": null,
     "note": null
@@ -55080,7 +55501,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 4,
+    "locationIndex": 5,
     "locationLabel": "Silph Co.",
     "levelCap": null,
     "note": "11F holds both the Sabrina and the Giovanni fights"
@@ -55136,7 +55557,7 @@
      ],
      "partner": "PARTNER_POKEDUDE",
      "command": "multi_2_vs_1",
-     "line": 514,
+     "line": 508,
      "script": "SilphCo_11F_EventScript_GiovanniSilphTag",
      "file": "data/maps/SilphCo_11F_Frlg/scripts.inc"
     },
@@ -55147,7 +55568,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 206,
+     "line": 200,
      "script": "SilphCo_11F_EventScript_Grunt1",
      "file": "data/maps/SilphCo_11F_Frlg/scripts.inc"
     },
@@ -55158,7 +55579,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 220,
+     "line": 214,
      "script": "SilphCo_11F_EventScript_Grunt2",
      "file": "data/maps/SilphCo_11F_Frlg/scripts.inc"
     }
@@ -55183,7 +55604,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 4,
+    "locationIndex": 5,
     "locationLabel": "Silph Co.",
     "levelCap": null,
     "note": "11F holds both the Sabrina and the Giovanni fights"
@@ -55365,7 +55786,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 4,
+    "locationIndex": 5,
     "locationLabel": "Silph Co.",
     "levelCap": null,
     "note": "11F holds both the Sabrina and the Giovanni fights"
@@ -55479,7 +55900,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 4,
+    "locationIndex": 5,
     "locationLabel": "Silph Co.",
     "levelCap": null,
     "note": "11F holds both the Sabrina and the Giovanni fights"
@@ -55574,7 +55995,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 4,
+    "locationIndex": 5,
     "locationLabel": "Silph Co.",
     "levelCap": null,
     "note": "11F holds both the Sabrina and the Giovanni fights"
@@ -55682,7 +56103,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 4,
+    "locationIndex": 5,
     "locationLabel": "Silph Co.",
     "levelCap": null,
     "note": "11F holds both the Sabrina and the Giovanni fights"
@@ -55775,7 +56196,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 4,
+    "locationIndex": 5,
     "locationLabel": "Silph Co.",
     "levelCap": null,
     "note": "11F holds both the Sabrina and the Giovanni fights"
@@ -55944,7 +56365,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 4,
+    "locationIndex": 5,
     "locationLabel": "Silph Co.",
     "levelCap": null,
     "note": "11F holds both the Sabrina and the Giovanni fights"
@@ -56068,7 +56489,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 4,
+    "locationIndex": 5,
     "locationLabel": "Silph Co.",
     "levelCap": null,
     "note": "11F holds both the Sabrina and the Giovanni fights"
@@ -56163,7 +56584,7 @@
     "splitLabel": "Blaine Split",
     "splitLeader": "TRAINER_LEADER_BLAINE",
     "splitIndex": 6,
-    "locationIndex": 4,
+    "locationIndex": 5,
     "locationLabel": "Silph Co.",
     "levelCap": null,
     "note": "11F holds both the Sabrina and the Giovanni fights"
@@ -56604,9 +57025,9 @@
     "gSixIsland_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
     "locationIndex": 4,
     "locationLabel": "Six Island",
@@ -56695,11 +57116,11 @@
     "sSixIslandGreenPath_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
-    "locationIndex": 6,
+    "locationIndex": 7,
     "locationLabel": "Green Path",
     "levelCap": null,
     "note": null
@@ -57072,8 +57493,8 @@
     "splitKey": "victoryroad",
     "splitLabel": "Victory Road Split",
     "splitLeader": null,
-    "splitIndex": 8,
-    "locationIndex": 1,
+    "splitIndex": 9,
+    "locationIndex": 2,
     "locationLabel": "Outcast Island",
     "levelCap": null,
     "note": "Spenser gives the Aurora Ticket for Birth Island"
@@ -57318,7 +57739,7 @@
     "splitKey": "victoryroad",
     "splitLabel": "Victory Road Split",
     "splitLeader": null,
-    "splitIndex": 8,
+    "splitIndex": 9,
     "locationIndex": 0,
     "locationLabel": "Pattern Bush",
     "levelCap": null,
@@ -57622,7 +58043,7 @@
    ],
    "megaGuards": [
     {
-     "item": "ITEM_MALAMARITE",
+     "item": "ITEM_TYRANITARITE",
      "kind": "reward",
      "trainers": [
       "TRAINER_TEAM_ROCKET_PETREL_RUIN_VALLEY"
@@ -57636,11 +58057,11 @@
     "sSixIslandRuinValley_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
-    "locationIndex": 7,
+    "locationIndex": 8,
     "locationLabel": "Ruin Valley",
     "levelCap": null,
     "note": null
@@ -57867,11 +58288,11 @@
     "sSixIslandWaterPath_FireRed"
    ],
    "split": {
-    "splitKey": "cynthia",
-    "splitLabel": "Cynthia Split",
-    "splitLeader": "TRAINER_CYNTHIA_2",
+    "splitKey": "giovanni",
+    "splitLabel": "Giovanni Split",
+    "splitLeader": "TRAINER_BOSS_GIOVANNI_3",
     "splitIndex": 7,
-    "locationIndex": 5,
+    "locationIndex": 6,
     "locationLabel": "Water Path",
     "levelCap": null,
     "note": null
@@ -62147,11 +62568,11 @@
     "sThreeIslandBerryForest_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 18,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 12,
     "locationLabel": "Berry Forest",
     "levelCap": null,
     "note": null
@@ -62370,11 +62791,11 @@
     "sThreeIslandBondBridge_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 17,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 11,
     "locationLabel": "Bond Bridge",
     "levelCap": null,
     "note": null
@@ -62532,17 +62953,15 @@
    "sightPairs": [],
    "megaGuards": [],
    "gauntlet": null,
-   "encounterTables": [
-    "sThreeIsland_FireRed"
-   ],
+   "encounterTables": [],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 16,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 10,
     "locationLabel": "Three Island",
-    "levelCap": 24,
+    "levelCap": 28,
     "note": null
    },
    "sharedEventsMap": null,
@@ -62997,11 +63416,11 @@
     "sThreeIslandPort_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 15,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 9,
     "locationLabel": "Three Isle Port",
     "levelCap": null,
     "note": null
@@ -64102,8 +64521,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 16,
+    "splitIndex": 8,
+    "locationIndex": 1,
     "locationLabel": "Trainer Tower",
     "levelCap": null,
     "note": null
@@ -64182,8 +64601,8 @@
     "splitKey": "cynthia",
     "splitLabel": "Cynthia Split",
     "splitLeader": "TRAINER_CYNTHIA_2",
-    "splitIndex": 7,
-    "locationIndex": 19,
+    "splitIndex": 8,
+    "locationIndex": 4,
     "locationLabel": "Cynthia Fight",
     "levelCap": null,
     "note": "Trainer Tower roof: two battles back to back, then the Relic Badge"
@@ -64240,11 +64659,11 @@
     "sTwoIslandCapeBrink_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 14,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 8,
     "locationLabel": "Cape Brink",
     "levelCap": null,
     "note": null
@@ -64349,15 +64768,13 @@
    "sightPairs": [],
    "megaGuards": [],
    "gauntlet": null,
-   "encounterTables": [
-    "sTwoIsland_FireRed"
-   ],
+   "encounterTables": [],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 13,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 7,
     "locationLabel": "Two Island",
     "levelCap": null,
     "note": null
@@ -64644,7 +65061,7 @@
     "locationIndex": 7,
     "locationLabel": "Two Isle Grove / Two Island Gym",
     "levelCap": 47,
-    "note": "Leader Jasmine is a Double Battle"
+    "note": null
    },
    "sharedEventsMap": null,
    "sharedScriptsMap": null,
@@ -64697,7 +65114,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 98,
+     "line": 108,
      "script": "TwoIsleGrove_Gym_EventScript_Baily",
      "file": "data/maps/TwoIsleGrove_Gym_Frlg/scripts.inc"
     },
@@ -64708,7 +65125,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 118,
+     "line": 128,
      "script": "TwoIsleGrove_Gym_EventScript_Dee",
      "file": "data/maps/TwoIsleGrove_Gym_Frlg/scripts.inc"
     },
@@ -64719,7 +65136,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 88,
+     "line": 98,
      "script": "TwoIsleGrove_Gym_EventScript_Dwayne",
      "file": "data/maps/TwoIsleGrove_Gym_Frlg/scripts.inc"
     },
@@ -64741,7 +65158,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 108,
+     "line": 118,
      "script": "TwoIsleGrove_Gym_EventScript_Tucker",
      "file": "data/maps/TwoIsleGrove_Gym_Frlg/scripts.inc"
     }
@@ -64801,7 +65218,7 @@
     "locationIndex": 7,
     "locationLabel": "Two Isle Grove / Two Island Gym",
     "levelCap": 47,
-    "note": "Leader Jasmine is a Double Battle"
+    "note": null
    },
    "sharedEventsMap": null,
    "sharedScriptsMap": null,
@@ -66549,11 +66966,11 @@
     "sVermilionCity_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 8,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 2,
     "locationLabel": "Vermilion City",
     "levelCap": null,
     "note": null
@@ -67153,7 +67570,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 37,
+     "line": 56,
      "script": "VictoryRoad_1F_EventScript_Naomi",
      "file": "data/maps/VictoryRoad_1F_Frlg/scripts.inc"
     },
@@ -67164,7 +67581,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 42,
+     "line": 61,
      "script": "VictoryRoad_1F_EventScript_Rolando",
      "file": "data/maps/VictoryRoad_1F_Frlg/scripts.inc"
     }
@@ -67180,8 +67597,8 @@
     "splitKey": "victoryroad",
     "splitLabel": "Victory Road Split",
     "splitLeader": null,
-    "splitIndex": 8,
-    "locationIndex": 5,
+    "splitIndex": 9,
+    "locationIndex": 6,
     "locationLabel": "Victory Road",
     "levelCap": null,
     "note": null
@@ -67341,8 +67758,8 @@
     "splitKey": "victoryroad",
     "splitLabel": "Victory Road Split",
     "splitLeader": null,
-    "splitIndex": 8,
-    "locationIndex": 5,
+    "splitIndex": 9,
+    "locationIndex": 6,
     "locationLabel": "Victory Road",
     "levelCap": null,
     "note": null
@@ -67469,8 +67886,8 @@
     "splitKey": "victoryroad",
     "splitLabel": "Victory Road Split",
     "splitLeader": null,
-    "splitIndex": 8,
-    "locationIndex": 5,
+    "splitIndex": 9,
+    "locationIndex": 6,
     "locationLabel": "Victory Road",
     "levelCap": null,
     "note": null
@@ -67717,6 +68134,65 @@
    "floorNumber": null
   },
   {
+   "folder": "VIRIDIAN_NOOK",
+   "id": "MAP_VIRIDIAN_NOOK",
+   "name": "VIRIDIAN_NOOK",
+   "layout": "LAYOUT_VIRIDIAN_NOOK",
+   "region": "REGION_KANTO",
+   "isKanto": true,
+   "inBuild": true,
+   "regionMapSection": "MAPSEC_VIRIDIAN_NOOK",
+   "regionMapSectionName": "Viridian Nook",
+   "regionMapSectionId": 216,
+   "regionMapSectionInKantoRange": false,
+   "folderDerivedName": "VIRIDIAN NOOK",
+   "displayLabel": "Viridian Nook",
+   "displayLabelSource": "splits",
+   "folderNameMisleading": false,
+   "connections": [
+    {
+     "direction": "left",
+     "map": "MAP_VIRIDIAN_CITY",
+     "offset": -11
+    }
+   ],
+   "warpsTo": [],
+   "trainers": [],
+   "battles": [],
+   "deadScriptTrainers": [],
+   "sightPairs": [],
+   "megaGuards": [],
+   "gauntlet": null,
+   "encounterTables": [
+    "gVIRIDIAN_NOOK_FireRed"
+   ],
+   "split": {
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
+    "splitIndex": 0,
+    "locationIndex": 8,
+    "locationLabel": "Viridian Nook",
+    "levelCap": null,
+    "note": null
+   },
+   "sharedEventsMap": null,
+   "sharedScriptsMap": null,
+   "mapGroup": "gMapGroup_TownsAndRoutes_Frlg",
+   "mapGroupIndex": 37,
+   "mapNum": 64,
+   "music": "MUS_RG_VIRIDIAN_FOREST",
+   "weather": "WEATHER_NONE",
+   "mapType": "MAP_TYPE_ROUTE",
+   "battleScene": "MAP_BATTLE_SCENE_NORMAL",
+   "requiresFlash": false,
+   "allowCycling": true,
+   "allowEscaping": false,
+   "allowRunning": true,
+   "showMapName": true,
+   "floorNumber": 0
+  },
+  {
    "folder": "ViridianCity_Frlg",
    "id": "MAP_VIRIDIAN_CITY",
    "name": "ViridianCity_Frlg",
@@ -67747,6 +68223,11 @@
      "direction": "left",
      "map": "MAP_ROUTE22",
      "offset": 10
+    },
+    {
+     "direction": "right",
+     "map": "MAP_VIRIDIAN_NOOK",
+     "offset": 11
     }
    ],
    "warpsTo": [
@@ -67765,11 +68246,11 @@
     "sViridianCity_FireRed"
    ],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
     "splitIndex": 0,
-    "locationIndex": 3,
+    "locationIndex": 2,
     "locationLabel": "Viridian City",
     "levelCap": null,
     "note": null
@@ -67814,19 +68295,19 @@
     "TRAINER_COOLTRAINER_SAMUEL",
     "TRAINER_COOLTRAINER_WARREN",
     "TRAINER_COOLTRAINER_YUJI",
-    "TRAINER_LEADER_FALKNER",
+    "TRAINER_LEADER_BUGSY",
     "TRAINER_TAMER_JASON"
    ],
    "battles": [
     {
      "kind": "single",
      "trainers": [
-      "TRAINER_LEADER_FALKNER"
+      "TRAINER_LEADER_BUGSY"
      ],
      "partner": null,
-     "command": "trainerbattle_no_intro",
-     "line": 82,
-     "script": "ViridianCity_Gym_EventScript_FalknerIntro",
+     "command": "trainerbattle_single",
+     "line": 70,
+     "script": "ViridianCity_Gym_EventScript_Bugsy",
      "file": "data/maps/ViridianCity_Gym_Frlg/scripts.inc"
     },
     {
@@ -67885,13 +68366,13 @@
    "gauntlet": null,
    "encounterTables": [],
    "split": {
-    "splitKey": "falkner",
-    "splitLabel": "Falkner Split",
-    "splitLeader": "TRAINER_LEADER_FALKNER",
-    "splitIndex": 0,
-    "locationIndex": 19,
+    "splitKey": "bugsy",
+    "splitLabel": "Bugsy Split",
+    "splitLeader": "TRAINER_LEADER_BUGSY",
+    "splitIndex": 1,
+    "locationIndex": 13,
     "locationLabel": "Three Island Gym",
-    "levelCap": 29,
+    "levelCap": 33,
     "note": null
    },
    "sharedEventsMap": null,
@@ -67902,7 +68383,7 @@
    "music": "MUS_GYM",
    "weather": "WEATHER_NONE",
    "mapType": "MAP_TYPE_INDOOR",
-   "battleScene": "MAP_BATTLE_SCENE_FALKNER",
+   "battleScene": "MAP_BATTLE_SCENE_BUGSY",
    "requiresFlash": false,
    "allowCycling": false,
    "allowEscaping": false,
@@ -68102,21 +68583,68 @@
    "regionMapSectionId": 89,
    "regionMapSectionInKantoRange": true,
    "folderDerivedName": "Viridian City School",
-   "displayLabel": "Viridian City School",
-   "displayLabelSource": "folder",
-   "folderNameMisleading": false,
+   "displayLabel": "Viridian Trainer School",
+   "displayLabelSource": "splits",
+   "folderNameMisleading": true,
    "connections": [],
    "warpsTo": [
     "MAP_VIRIDIAN_CITY"
    ],
-   "trainers": [],
-   "battles": [],
+   "trainers": [
+    "TRAINER_LASS_ELISE",
+    "TRAINER_YOUNGSTER_AMARI",
+    "TRAINER_YOUNGSTER_JON"
+   ],
+   "battles": [
+    {
+     "kind": "single",
+     "trainers": [
+      "TRAINER_YOUNGSTER_AMARI"
+     ],
+     "partner": null,
+     "command": "trainerbattle_single",
+     "line": 307,
+     "script": "ViridianCity_School_EventScript_Amari",
+     "file": "data/maps/ViridianCity_School_Frlg/scripts.inc"
+    },
+    {
+     "kind": "single",
+     "trainers": [
+      "TRAINER_LASS_ELISE"
+     ],
+     "partner": null,
+     "command": "trainerbattle_single",
+     "line": 352,
+     "script": "ViridianCity_School_EventScript_EliseBattle",
+     "file": "data/maps/ViridianCity_School_Frlg/scripts.inc"
+    },
+    {
+     "kind": "single",
+     "trainers": [
+      "TRAINER_YOUNGSTER_JON"
+     ],
+     "partner": null,
+     "command": "trainerbattle_single",
+     "line": 330,
+     "script": "ViridianCity_School_EventScript_JonBattle",
+     "file": "data/maps/ViridianCity_School_Frlg/scripts.inc"
+    }
+   ],
    "deadScriptTrainers": [],
    "sightPairs": [],
    "megaGuards": [],
    "gauntlet": null,
    "encounterTables": [],
-   "split": null,
+   "split": {
+    "splitKey": "brock",
+    "splitLabel": "Brock Split",
+    "splitLeader": "TRAINER_LEADER_BROCK",
+    "splitIndex": 0,
+    "locationIndex": 3,
+    "locationLabel": "Viridian Trainer School",
+    "levelCap": null,
+    "note": "Amari, Jon, then Elise. Elise gives the Trainer Scouter"
+   },
    "sharedEventsMap": null,
    "sharedScriptsMap": null,
    "mapGroup": "gMapGroup_IndoorViridian_Frlg",
@@ -68155,28 +68683,29 @@
     "MAP_ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE"
    ],
    "trainers": [
-    "TRAINER_BUG_CATCHER_ANTHONY",
-    "TRAINER_BUG_CATCHER_CHARLIE",
+    "TRAINER_AROMA_LADY_TULIP",
     "TRAINER_BUG_CATCHER_DOUG",
-    "TRAINER_BUG_CATCHER_RICK",
-    "TRAINER_BUG_CATCHER_SAMMY"
+    "TRAINER_BUG_CATCHER_SAMMY",
+    "TRAINER_CAMPER_CHARLIE",
+    "TRAINER_CRUSH_GIRL_MIA",
+    "TRAINER_PICNICKER_ANTOINETTE"
    ],
    "battles": [
     {
      "kind": "single",
      "trainers": [
-      "TRAINER_BUG_CATCHER_ANTHONY"
+      "TRAINER_PICNICKER_ANTOINETTE"
      ],
      "partner": null,
      "command": "trainerbattle_single",
      "line": 57,
-     "script": "ViridianForest_EventScript_Anthony",
+     "script": "ViridianForest_EventScript_Antoinette",
      "file": "data/maps/ViridianForest_Frlg/scripts.inc"
     },
     {
      "kind": "single",
      "trainers": [
-      "TRAINER_BUG_CATCHER_CHARLIE"
+      "TRAINER_CAMPER_CHARLIE"
      ],
      "partner": null,
      "command": "trainerbattle_single",
@@ -68198,12 +68727,12 @@
     {
      "kind": "single",
      "trainers": [
-      "TRAINER_BUG_CATCHER_RICK"
+      "TRAINER_CRUSH_GIRL_MIA"
      ],
      "partner": null,
      "command": "trainerbattle_single",
-     "line": 42,
-     "script": "ViridianForest_EventScript_Rick",
+     "line": 178,
+     "script": "ViridianForest_EventScript_Mia",
      "file": "data/maps/ViridianForest_Frlg/scripts.inc"
     },
     {
@@ -68216,14 +68745,25 @@
      "line": 52,
      "script": "ViridianForest_EventScript_Sammy",
      "file": "data/maps/ViridianForest_Frlg/scripts.inc"
+    },
+    {
+     "kind": "single",
+     "trainers": [
+      "TRAINER_AROMA_LADY_TULIP"
+     ],
+     "partner": null,
+     "command": "trainerbattle_single",
+     "line": 42,
+     "script": "ViridianForest_EventScript_Tulip",
+     "file": "data/maps/ViridianForest_Frlg/scripts.inc"
     }
    ],
    "deadScriptTrainers": [],
    "sightPairs": [
     {
      "trainers": [
-      "TRAINER_BUG_CATCHER_ANTHONY",
-      "TRAINER_BUG_CATCHER_CHARLIE"
+      "TRAINER_CAMPER_CHARLIE",
+      "TRAINER_PICNICKER_ANTOINETTE"
      ],
      "objects": [
       {
@@ -68267,10 +68807,10 @@
     "splitKey": "brock",
     "splitLabel": "Brock Split",
     "splitLeader": "TRAINER_LEADER_BROCK",
-    "splitIndex": 1,
-    "locationIndex": 0,
+    "splitIndex": 0,
+    "locationIndex": 9,
     "locationLabel": "Viridian Forest",
-    "levelCap": null,
+    "levelCap": 18,
     "note": null
    },
    "sharedEventsMap": null,

@@ -5,11 +5,11 @@
  "counts": {
   "species": 1355,
   "moves": 847,
-  "sets": 2253,
+  "sets": 2339,
   "aiMoves": 847,
   "aiItems": 366,
   "aiAbilities": 313,
-  "trainers": 507,
+  "trainers": 519,
   "megaLinks": 208
  },
  "species": {

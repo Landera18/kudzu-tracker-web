@@ -115,7 +115,7 @@
         sec.insertBefore(back, detail);
         // Picking from the list (Sandbox rows, PC box slots) opens the detail.
         sec.addEventListener('click', (e) => {
-          if (e.target.closest('.list .row-item, .pcgrid .pccell:not(.empty)')) openDetail(sec);
+          if (e.target.closest('.list .row-item, .pcgrid .pccell:not(.empty), .sbx-slot')) openDetail(sec);
         });
       }
     }

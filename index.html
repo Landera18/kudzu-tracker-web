@@ -4,8 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kudzu Nuzlocke Tracker</title>
-<link rel="stylesheet" href="style.css?v=20260927192846">
-<link rel="stylesheet" href="web.css?v=20260927192846">
+<script>
+// The look. The desktop app writes the saved choice into <html data-theme>; the web edition keeps it
+// in localStorage. With neither it is dark, as the tracker always was (a handheld set to a light
+// system theme should not flip it). Set before the stylesheet loads so nothing flashes.
+(function () {
+  var d = document.documentElement, t = d.dataset.theme;
+  try { t = t || localStorage.getItem('kudzu-theme'); } catch (e) {}
+  d.dataset.theme = t === 'light' ? 'light' : 'dark';
+})();
+</script>
+<link rel="stylesheet" href="style.css?v=20261128192744">
+<link rel="stylesheet" href="web.css?v=20261128192744">
 </head>
 <body>
 
@@ -23,6 +33,7 @@
     <span id="status-dot" class="dot"></span>
     <span id="status-text">loading…</span>
   </div>
+  <button id="theme" class="btn" title="Switch between the dark and light look. The choice is remembered.">Light mode</button>
   <button id="refresh" class="btn">Refresh data</button>
 </header>
 
@@ -331,7 +342,7 @@
   <!-- ──────────────────────────── Save ────────────────────────────── -->
   <section id="tab-sav" class="tab wide">
     <aside class="filters">
-      <h4>Save file</h4>
+      <h4>This run's save file</h4>
       <div class="hint" id="sav-path">Checking…</div>
       <div class="row">
         <button id="sav-browse" class="btn">Browse…</button>
@@ -402,9 +413,9 @@
     <aside class="filters">
       <h4>Sandbox</h4>
       <div class="hint">
-        Edits a Pokémon <b>in the save file</b>: species, level, nature,
-        ability, held item, IVs and moves. For trying things out, and for
-        bringing a Pokémon into line after the ROM changed under it.
+        A <b>save editor</b>: every field of a Pokémon, moving, cloning,
+        creating and deleting them, the bag and the trainer. Changes collect
+        below until you write them.
       </div>
       <div class="hint" id="sbx-file">The save has not been loaded yet.</div>
       <div class="row">
@@ -414,6 +425,9 @@
         <span>Search</span>
         <input id="sbx-q" type="search" placeholder="nickname or species" autocomplete="off">
       </label>
+
+      <h4>Pending changes</h4>
+      <div id="sbx-pending"></div>
 
       <h4>Backups</h4>
       <div id="sbx-backups"></div>
@@ -428,6 +442,7 @@
     <datalist id="sbx-dl-species"></datalist>
     <datalist id="sbx-dl-item"></datalist>
     <datalist id="sbx-dl-move"></datalist>
+    <datalist id="sbx-dl-pocket"></datalist>
   </section>
 
   <!-- ────────────────────────── Bottle Caps ───────────────────────── -->
@@ -508,26 +523,27 @@
   </div>
 </div>
 
-<script src="web.js?v=20260927192846" data-build="20260927192846"></script>
-<script src="app.js?v=20260927192846"></script>
-<script src="tracker.js?v=20260927192846"></script>
-<script src="nav.js?v=20260927192846"></script>
-<script src="progress.js?v=20260927192846"></script>
-<script src="box.js?v=20260927192846"></script>
-<script src="items.js?v=20260927192846"></script>
-<script src="caps.js?v=20260927192846"></script>
-<script src="splits.js?v=20260927192846"></script>
-<script src="frags.js?v=20260927192846"></script>
-<script src="sav.js?v=20260927192846"></script>
-<script src="savui.js?v=20260927192846"></script>
-<script src="savwrite.js?v=20260927192846"></script>
-<script src="sandbox.js?v=20260927192846"></script>
-<script src="ending.js?v=20260927192846"></script>
-<script src="runs.js?v=20260927192846"></script>
-<script src="calc.js?v=20260927192846"></script>
-<script src="calcui.js?v=20260927192846"></script>
-<script src="home.js?v=20260927192846"></script>
-<script src="glossary.js?v=20260927192846"></script>
-<script src="mobile.js?v=20260927192846"></script>
+<script src="web.js?v=20261128192744" data-build="20261128192744"></script>
+<script src="app.js?v=20261128192744"></script>
+<script src="tracker.js?v=20261128192744"></script>
+<script src="nav.js?v=20261128192744"></script>
+<script src="progress.js?v=20261128192744"></script>
+<script src="box.js?v=20261128192744"></script>
+<script src="items.js?v=20261128192744"></script>
+<script src="caps.js?v=20261128192744"></script>
+<script src="splits.js?v=20261128192744"></script>
+<script src="frags.js?v=20261128192744"></script>
+<script src="sav.js?v=20261128192744"></script>
+<script src="savui.js?v=20261128192744"></script>
+<script src="savwrite.js?v=20261128192744"></script>
+<script src="sandbox.js?v=20261128192744"></script>
+<script src="ending.js?v=20261128192744"></script>
+<script src="runs.js?v=20261128192744"></script>
+<script src="calc.js?v=20261128192744"></script>
+<script src="calcui.js?v=20261128192744"></script>
+<script src="home.js?v=20261128192744"></script>
+<script src="challenge.js?v=20261128192744"></script>
+<script src="glossary.js?v=20261128192744"></script>
+<script src="mobile.js?v=20261128192744"></script>
 </body>
 </html>

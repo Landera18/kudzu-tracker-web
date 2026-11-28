@@ -1112,7 +1112,7 @@
    "id": 1,
    "constant": "TYPE_NORMAL",
    "name": "Normal",
-   "generic": "a NORMAL move",
+   "generic": "a Normal move",
    "palette": 13,
    "paletteTMHM": "gItemIconPalette_NormalTMHM",
    "teraTypeRGB": {
@@ -1145,7 +1145,7 @@
    "id": 2,
    "constant": "TYPE_FIGHTING",
    "name": "Fighting",
-   "generic": "a FIGHTING move",
+   "generic": "a Fighting move",
    "palette": 13,
    "paletteTMHM": "gItemIconPalette_FightingTMHM",
    "teraTypeRGB": {
@@ -1178,7 +1178,7 @@
    "id": 3,
    "constant": "TYPE_FLYING",
    "name": "Flying",
-   "generic": "a FLYING move",
+   "generic": "a Flying move",
    "palette": 14,
    "paletteTMHM": "gItemIconPalette_FlyingTMHM",
    "teraTypeRGB": {
@@ -1211,7 +1211,7 @@
    "id": 4,
    "constant": "TYPE_POISON",
    "name": "Poison",
-   "generic": "a POISON move",
+   "generic": "a Poison move",
    "palette": 14,
    "paletteTMHM": "gItemIconPalette_PoisonTMHM",
    "teraTypeRGB": {
@@ -1244,7 +1244,7 @@
    "id": 5,
    "constant": "TYPE_GROUND",
    "name": "Ground",
-   "generic": "a GROUND move",
+   "generic": "a Ground move",
    "palette": 13,
    "paletteTMHM": "gItemIconPalette_GroundTMHM",
    "teraTypeRGB": {
@@ -1277,7 +1277,7 @@
    "id": 6,
    "constant": "TYPE_ROCK",
    "name": "Rock",
-   "generic": "a ROCK move",
+   "generic": "a Rock move",
    "palette": 13,
    "paletteTMHM": "gItemIconPalette_RockTMHM",
    "teraTypeRGB": {
@@ -1310,7 +1310,7 @@
    "id": 7,
    "constant": "TYPE_BUG",
    "name": "Bug",
-   "generic": "a BUG move",
+   "generic": "a Bug move",
    "palette": 15,
    "paletteTMHM": "gItemIconPalette_BugTMHM",
    "teraTypeRGB": {
@@ -1343,7 +1343,7 @@
    "id": 8,
    "constant": "TYPE_GHOST",
    "name": "Ghost",
-   "generic": "a GHOST move",
+   "generic": "a Ghost move",
    "palette": 14,
    "paletteTMHM": "gItemIconPalette_GhostTMHM",
    "teraTypeRGB": {
@@ -1376,7 +1376,7 @@
    "id": 9,
    "constant": "TYPE_STEEL",
    "name": "Steel",
-   "generic": "a STEEL move",
+   "generic": "a Steel move",
    "palette": 13,
    "paletteTMHM": "gItemIconPalette_SteelTMHM",
    "teraTypeRGB": {
@@ -1440,7 +1440,7 @@
    "id": 11,
    "constant": "TYPE_FIRE",
    "name": "Fire",
-   "generic": "a FIRE move",
+   "generic": "a Fire move",
    "palette": 13,
    "paletteTMHM": "gItemIconPalette_FireTMHM",
    "teraTypeRGB": {
@@ -1473,7 +1473,7 @@
    "id": 12,
    "constant": "TYPE_WATER",
    "name": "Water",
-   "generic": "a WATER move",
+   "generic": "a Water move",
    "palette": 14,
    "paletteTMHM": "gItemIconPalette_WaterTMHM",
    "teraTypeRGB": {
@@ -1506,7 +1506,7 @@
    "id": 13,
    "constant": "TYPE_GRASS",
    "name": "Grass",
-   "generic": "a GRASS move",
+   "generic": "a Grass move",
    "palette": 15,
    "paletteTMHM": "gItemIconPalette_GrassTMHM",
    "teraTypeRGB": {
@@ -1539,7 +1539,7 @@
    "id": 14,
    "constant": "TYPE_ELECTRIC",
    "name": "Electric",
-   "generic": "an ELECTRIC move",
+   "generic": "an Electric move",
    "palette": 13,
    "paletteTMHM": "gItemIconPalette_ElectricTMHM",
    "teraTypeRGB": {
@@ -1572,7 +1572,7 @@
    "id": 15,
    "constant": "TYPE_PSYCHIC",
    "name": "Psychic",
-   "generic": "a PSYCHIC move",
+   "generic": "a Psychic move",
    "palette": 14,
    "paletteTMHM": "gItemIconPalette_PsychicTMHM",
    "teraTypeRGB": {
@@ -1605,7 +1605,7 @@
    "id": 16,
    "constant": "TYPE_ICE",
    "name": "Ice",
-   "generic": "an ICE move",
+   "generic": "an Ice move",
    "palette": 14,
    "paletteTMHM": "gItemIconPalette_IceTMHM",
    "teraTypeRGB": {
@@ -1638,7 +1638,7 @@
    "id": 17,
    "constant": "TYPE_DRAGON",
    "name": "Dragon",
-   "generic": "a DRAGON move",
+   "generic": "a Dragon move",
    "palette": 15,
    "paletteTMHM": "gItemIconPalette_DragonTMHM",
    "teraTypeRGB": {
@@ -1671,7 +1671,7 @@
    "id": 18,
    "constant": "TYPE_DARK",
    "name": "Dark",
-   "generic": "a DARK move",
+   "generic": "a Dark move",
    "palette": 13,
    "paletteTMHM": "gItemIconPalette_DarkTMHM",
    "teraTypeRGB": {
@@ -1704,7 +1704,7 @@
    "id": 19,
    "constant": "TYPE_FAIRY",
    "name": "Fairy",
-   "generic": "a FAIRY move",
+   "generic": "a Fairy move",
    "palette": 14,
    "paletteTMHM": "gItemIconPalette_FairyTMHM",
    "teraTypeRGB": {
@@ -1737,7 +1737,7 @@
    "id": 20,
    "constant": "TYPE_STELLAR",
    "name": "Stellar",
-   "generic": "a STELLAR move",
+   "generic": "a Stellar move",
    "palette": 15,
    "paletteTMHM": "gItemIconPalette_NormalTMHM",
    "teraTypeRGB": {

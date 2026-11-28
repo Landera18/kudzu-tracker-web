@@ -33,6 +33,7 @@
   "playerNameBytes": 8,
   "playerGender": 8,
   "playerTrainerId": 10,
+  "encryptionKey": 172,
   "playTimeHours": 14,
   "playTimeMinutes": 16,
   "playTimeSeconds": 17
@@ -40,11 +41,34 @@
  "hackVersion": {
   "major": 1,
   "minor": 0,
-  "packed": 256,
+  "stage": 2,
+  "packed": 258,
+  "packing": "major << 8 | minor << 3 | stage (stage 1 = \"-a\"); 0x0100 = 1.0",
   "saveField": "SaveBlock2.romVersion",
   "saveOffset": 3884,
-  "saveOffsetVerified": false,
-  "note": "romVersion is appended after SaveBlock2.frontier, so its offset is the old sizeof (0xF2C) taken from the struct comment. Unlike the PokemonStorage offsets this one is NOT independently computed, so it stays unverified until a save written by a build that has the field can confirm it. Saves made before the field existed read as garbage there - check the value is a plausible packed version before trusting it."
+  "saveOffsetVerified": true,
+  "note": "romVersion is appended after SaveBlock2.frontier, so its offset is the old sizeof (0xF2C) taken from the struct comment. Confirmed 2026-10-11 by Elite Four Challenge saves, which read 0x0100 (1.00) there and put the challenge block right after it. Saves made before the field existed read as garbage there - check the value is a plausible packed version before trusting it."
+ },
+ "challenge": {
+  "flag": 538,
+  "introFlag": 539,
+  "block": {
+   "seedHash": 3888,
+   "seedCode": 3892,
+   "seedCodeBytes": 8,
+   "genVersion": 3900,
+   "attempts": 3902,
+   "whiteouts": 3904,
+   "padding": 3906
+  },
+  "blockSource": "walked from struct ChallengeSaveData; matches the offsets read off the compiled ChallengeMode_BufferSeed and a challenge save",
+  "eliteFourFlags": {
+   "lorelei": 1208,
+   "bruno": 1209,
+   "agatha": 1210,
+   "lance": 1211,
+   "champion": 1212
+  }
  },
  "bag": {
   "offset": 1376,

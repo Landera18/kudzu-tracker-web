@@ -2224,7 +2224,10 @@
     "constant": "ABILITY_SHIELD_DUST",
     "id": 19
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_RUN_AWAY",
+    "id": 50
+   },
    "hidden": {
     "constant": "ABILITY_RUN_AWAY",
     "id": 50
@@ -2357,8 +2360,14 @@
     "constant": "ABILITY_SHED_SKIN",
     "id": 61
    },
-   "secondary": null,
-   "hidden": null
+   "secondary": {
+    "constant": "ABILITY_SHED_SKIN",
+    "id": 61
+   },
+   "hidden": {
+    "constant": "ABILITY_SHED_SKIN",
+    "id": 61
+   }
   },
   "baseStats": {
    "hp": 50,
@@ -2491,21 +2500,24 @@
     "constant": "ABILITY_COMPOUND_EYES",
     "id": 14
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_TINTED_LENS",
+    "id": 110
+   },
    "hidden": {
     "constant": "ABILITY_TINTED_LENS",
     "id": 110
    }
   },
   "baseStats": {
-   "hp": 60,
-   "attack": 45,
+   "hp": 80,
+   "attack": 25,
    "defense": 50,
    "spAttack": 90,
    "spDefense": 80,
-   "speed": 70
+   "speed": 90
   },
-  "baseStatTotal": 395,
+  "baseStatTotal": 415,
   "evYield": {
    "hp": 0,
    "attack": 0,
@@ -2621,21 +2633,24 @@
     "constant": "ABILITY_COMPOUND_EYES",
     "id": 14
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_TINTED_LENS",
+    "id": 110
+   },
    "hidden": {
     "constant": "ABILITY_TINTED_LENS",
     "id": 110
    }
   },
   "baseStats": {
-   "hp": 60,
-   "attack": 45,
+   "hp": 80,
+   "attack": 25,
    "defense": 50,
    "spAttack": 90,
    "spDefense": 80,
-   "speed": 70
+   "speed": 90
   },
-  "baseStatTotal": 395,
+  "baseStatTotal": 415,
   "evYield": {
    "hp": 0,
    "attack": 0,
@@ -11617,7 +11632,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 22,
+    "param": 20,
     "paramConstant": null,
     "targetSpecies": "SPECIES_GOLBAT",
     "targetSpeciesId": 42,
@@ -13675,16 +13690,16 @@
   ],
   "abilities": {
    "primary": {
-    "constant": "ABILITY_LIMBER",
-    "id": 7
+    "constant": "ABILITY_UNNERVE",
+    "id": 127
    },
    "secondary": {
     "constant": "ABILITY_TECHNICIAN",
     "id": 101
    },
    "hidden": {
-    "constant": "ABILITY_UNNERVE",
-    "id": 127
+    "constant": "ABILITY_LIMBER",
+    "id": 7
    }
   },
   "baseStats": {
@@ -14548,7 +14563,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 33,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_GOLDUCK",
     "targetSpeciesId": 55,
@@ -17264,7 +17279,10 @@
     "constant": "ABILITY_CHLOROPHYLL",
     "id": 34
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_GLUTTONY",
+    "id": 82
+   },
    "hidden": {
     "constant": "ABILITY_GLUTTONY",
     "id": 82
@@ -17401,7 +17419,10 @@
     "constant": "ABILITY_CHLOROPHYLL",
     "id": 34
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_GLUTTONY",
+    "id": 82
+   },
    "hidden": {
     "constant": "ABILITY_GLUTTONY",
     "id": 82
@@ -17538,7 +17559,10 @@
     "constant": "ABILITY_CHLOROPHYLL",
     "id": 34
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_GLUTTONY",
+    "id": 82
+   },
    "hidden": {
     "constant": "ABILITY_GLUTTONY",
     "id": 82
@@ -17889,7 +17913,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 30,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_TENTACRUEL",
     "targetSpeciesId": 73,
@@ -18983,7 +19007,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 31,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_RAPIDASH",
     "targetSpeciesId": 78,
@@ -19241,7 +19265,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 31,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_RAPIDASH_GALAR",
     "targetSpeciesId": 976,
@@ -20959,11 +20983,11 @@
     "constant": "ABILITY_STEADFAST",
     "id": 80
    },
-   "secondary": null,
-   "hidden": {
+   "secondary": {
     "constant": "ABILITY_SCRAPPY",
     "id": 113
-   }
+   },
+   "hidden": null
   },
   "baseStats": {
    "hp": 52,
@@ -21049,23 +21073,13 @@
   },
   "evolutions": [
    {
-    "method": "EVO_BATTLE_END",
-    "methodId": 7,
-    "param": 0,
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 34,
     "paramConstant": null,
     "targetSpecies": "SPECIES_SIRFETCHD",
     "targetSpeciesId": 865,
-    "conditions": [
-     {
-      "condition": "IF_CRITICAL_HITS_GE",
-      "args": [
-       {
-        "constant": null,
-        "value": 3
-       }
-      ]
-     }
-    ]
+    "conditions": []
    }
   ],
   "sprites": {
@@ -21107,11 +21121,11 @@
     "constant": "ABILITY_STEADFAST",
     "id": 80
    },
-   "secondary": null,
-   "hidden": {
+   "secondary": {
     "constant": "ABILITY_SCRAPPY",
     "id": 113
-   }
+   },
+   "hidden": null
   },
   "baseStats": {
    "hp": 62,
@@ -21375,12 +21389,12 @@
     "id": 50
    },
    "secondary": {
-    "constant": "ABILITY_EARLY_BIRD",
-    "id": 48
+    "constant": "ABILITY_TECHNICIAN",
+    "id": 101
    },
    "hidden": {
-    "constant": "ABILITY_TANGLED_FEET",
-    "id": 77
+    "constant": "ABILITY_EARLY_BIRD",
+    "id": 48
    }
   },
   "baseStats": {
@@ -25963,12 +25977,12 @@
     "id": 7
    },
    "secondary": {
-    "constant": "ABILITY_RECKLESS",
-    "id": 120
-   },
-   "hidden": {
     "constant": "ABILITY_UNBURDEN",
     "id": 84
+   },
+   "hidden": {
+    "constant": "ABILITY_RECKLESS",
+    "id": 120
    }
   },
   "baseStats": {
@@ -29744,12 +29758,12 @@
   ],
   "abilities": {
    "primary": {
-    "constant": "ABILITY_VITAL_SPIRIT",
-    "id": 72
-   },
-   "secondary": {
     "constant": "ABILITY_SCREEN_CLEANER",
     "id": 251
+   },
+   "secondary": {
+    "constant": "ABILITY_VITAL_SPIRIT",
+    "id": 72
    },
    "hidden": {
     "constant": "ABILITY_ICE_BODY",
@@ -29885,12 +29899,12 @@
   ],
   "abilities": {
    "primary": {
-    "constant": "ABILITY_TANGLED_FEET",
-    "id": 77
-   },
-   "secondary": {
     "constant": "ABILITY_SCREEN_CLEANER",
     "id": 251
+   },
+   "secondary": {
+    "constant": "ABILITY_TANGLED_FEET",
+    "id": 77
    },
    "hidden": {
     "constant": "ABILITY_ICE_BODY",
@@ -30839,13 +30853,13 @@
   ],
   "abilities": {
    "primary": {
-    "constant": "ABILITY_STATIC",
-    "id": 9
+    "constant": "ABILITY_VITAL_SPIRIT",
+    "id": 72
    },
    "secondary": null,
    "hidden": {
-    "constant": "ABILITY_VITAL_SPIRIT",
-    "id": 72
+    "constant": "ABILITY_STATIC",
+    "id": 9
    }
   },
   "baseStats": {
@@ -30971,13 +30985,13 @@
   ],
   "abilities": {
    "primary": {
-    "constant": "ABILITY_STATIC",
-    "id": 9
+    "constant": "ABILITY_VITAL_SPIRIT",
+    "id": 72
    },
    "secondary": null,
    "hidden": {
-    "constant": "ABILITY_VITAL_SPIRIT",
-    "id": 72
+    "constant": "ABILITY_STATIC",
+    "id": 9
    }
   },
   "baseStats": {
@@ -38223,7 +38237,10 @@
     "constant": "ABILITY_OVERGROW",
     "id": 65
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_LEAF_GUARD",
+    "id": 102
+   },
    "hidden": {
     "constant": "ABILITY_LEAF_GUARD",
     "id": 102
@@ -38360,7 +38377,10 @@
     "constant": "ABILITY_OVERGROW",
     "id": 65
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_LEAF_GUARD",
+    "id": 102
+   },
    "hidden": {
     "constant": "ABILITY_LEAF_GUARD",
     "id": 102
@@ -38497,7 +38517,10 @@
     "constant": "ABILITY_OVERGROW",
     "id": 65
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_LEAF_GUARD",
+    "id": 102
+   },
    "hidden": {
     "constant": "ABILITY_LEAF_GUARD",
     "id": 102
@@ -38764,7 +38787,10 @@
     "constant": "ABILITY_BLAZE",
     "id": 66
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_FLASH_FIRE",
+    "id": 18
+   },
    "hidden": {
     "constant": "ABILITY_FLASH_FIRE",
     "id": 18
@@ -38897,7 +38923,10 @@
     "constant": "ABILITY_BLAZE",
     "id": 66
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_FLASH_FIRE",
+    "id": 18
+   },
    "hidden": {
     "constant": "ABILITY_FLASH_FIRE",
     "id": 18
@@ -39059,7 +39088,10 @@
     "constant": "ABILITY_BLAZE",
     "id": 66
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_FLASH_FIRE",
+    "id": 18
+   },
    "hidden": {
     "constant": "ABILITY_FLASH_FIRE",
     "id": 18
@@ -39189,7 +39221,10 @@
     "constant": "ABILITY_BLAZE",
     "id": 66
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_FRISK",
+    "id": 119
+   },
    "hidden": {
     "constant": "ABILITY_FRISK",
     "id": 119
@@ -39547,7 +39582,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 35,
+    "param": 36,
     "paramConstant": null,
     "targetSpecies": "SPECIES_FERALIGATR",
     "targetSpeciesId": 160,
@@ -40266,12 +40301,12 @@
     "id": 15
    },
    "secondary": {
-    "constant": "ABILITY_KEEN_EYE",
-    "id": 51
-   },
-   "hidden": {
     "constant": "ABILITY_TINTED_LENS",
     "id": 110
+   },
+   "hidden": {
+    "constant": "ABILITY_KEEN_EYE",
+    "id": 51
    }
   },
   "baseStats": {
@@ -40528,8 +40563,8 @@
   ],
   "abilities": {
    "primary": {
-    "constant": "ABILITY_SHELL_ARMOR",
-    "id": 75
+    "constant": "ABILITY_RATTLED",
+    "id": 155
    },
    "secondary": {
     "constant": "ABILITY_BULLETPROOF",
@@ -41010,7 +41045,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 25,
+    "param": 27,
     "paramConstant": null,
     "targetSpecies": "SPECIES_LANTURN",
     "targetSpeciesId": 171,
@@ -41861,7 +41896,10 @@
     "constant": "ABILITY_STATIC",
     "id": 9
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_ILLUMINATE",
+    "id": 35
+   },
    "hidden": {
     "constant": "ABILITY_PLUS",
     "id": 57
@@ -41998,7 +42036,10 @@
     "constant": "ABILITY_STATIC",
     "id": 9
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_ILLUMINATE",
+    "id": 35
+   },
    "hidden": {
     "constant": "ABILITY_PLUS",
     "id": 57
@@ -42087,7 +42128,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 31,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_AMPHAROS",
     "targetSpeciesId": 181,
@@ -43366,8 +43407,8 @@
     "id": 34
    },
    "secondary": {
-    "constant": "ABILITY_PRANKSTER",
-    "id": 158
+    "constant": "ABILITY_UNBURDEN",
+    "id": 84
    },
    "hidden": {
     "constant": "ABILITY_INFILTRATOR",
@@ -44369,7 +44410,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 20,
+    "param": 21,
     "paramConstant": null,
     "targetSpecies": "SPECIES_QUAGSIRE",
     "targetSpeciesId": 195,
@@ -53320,7 +53361,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 33,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_URSARING",
     "targetSpeciesId": 217,
@@ -53881,7 +53922,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 30,
+    "param": 20,
     "paramConstant": null,
     "targetSpecies": "SPECIES_MAGCARGO",
     "targetSpeciesId": 219,
@@ -55873,7 +55914,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 30,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_HOUNDOOM",
     "targetSpeciesId": 229,
@@ -57576,7 +57617,10 @@
     "constant": "ABILITY_BATTLE_ARMOR",
     "id": 4
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_UNNERVE",
+    "id": 127
+   },
    "hidden": {
     "constant": "ABILITY_SAND_STREAM",
     "id": 45
@@ -67684,8 +67728,8 @@
     "id": 9
    },
    "secondary": {
-    "constant": "ABILITY_STATIC",
-    "id": 9
+    "constant": "ABILITY_INTIMIDATE",
+    "id": 22
    },
    "hidden": {
     "constant": "ABILITY_MINUS",
@@ -71319,7 +71363,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 32,
+    "param": 28,
     "paramConstant": null,
     "targetSpecies": "SPECIES_CACTURNE",
     "targetSpeciesId": 332,
@@ -73011,7 +73055,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 30,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_CLAYDOL",
     "targetSpeciesId": 344,
@@ -76375,7 +76419,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 35,
+    "param": 30,
     "paramConstant": null,
     "targetSpecies": "SPECIES_GLALIE",
     "targetSpeciesId": 362,
@@ -76440,8 +76484,8 @@
   ],
   "abilities": {
    "primary": {
-    "constant": "ABILITY_REFRIGERATE",
-    "id": 174
+    "constant": "ABILITY_INTIMIDATE",
+    "id": 22
    },
    "secondary": {
     "constant": "ABILITY_ICE_BODY",
@@ -81576,7 +81620,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 32,
+    "param": 36,
     "paramConstant": null,
     "targetSpecies": "SPECIES_TORTERRA",
     "targetSpeciesId": 389,
@@ -82796,7 +82840,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 34,
+    "param": 36,
     "paramConstant": null,
     "targetSpecies": "SPECIES_STARAPTOR",
     "targetSpeciesId": 398,
@@ -83849,7 +83893,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 31,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_LUXRAY",
     "targetSpeciesId": 405,
@@ -87842,7 +87886,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 24,
+    "param": 29,
     "paramConstant": null,
     "targetSpecies": "SPECIES_LOPUNNY",
     "targetSpeciesId": 428,
@@ -88773,7 +88817,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 33,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_BRONZONG",
     "targetSpeciesId": 437,
@@ -89980,7 +90024,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 33,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_LUCARIO",
     "targetSpeciesId": 448,
@@ -90442,7 +90486,10 @@
     "constant": "ABILITY_SAND_FORCE",
     "id": 159
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_STRONG_JAW",
+    "id": 173
+   },
    "hidden": {
     "constant": "ABILITY_SAND_STREAM",
     "id": 45
@@ -90573,7 +90620,10 @@
     "constant": "ABILITY_SAND_FORCE",
     "id": 159
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_STRONG_JAW",
+    "id": 173
+   },
    "hidden": {
     "constant": "ABILITY_SAND_STREAM",
     "id": 45
@@ -98170,7 +98220,10 @@
     "constant": "ABILITY_OVERGROW",
     "id": 65
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SHED_SKIN",
+    "id": 61
+   },
    "hidden": {
     "constant": "ABILITY_CONTRARY",
     "id": 126
@@ -98435,7 +98488,10 @@
     "constant": "ABILITY_BLAZE",
     "id": 66
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_THICK_FAT",
+    "id": 47
+   },
    "hidden": {
     "constant": "ABILITY_THICK_FAT",
     "id": 47
@@ -98572,7 +98628,10 @@
     "constant": "ABILITY_BLAZE",
     "id": 66
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_THICK_FAT",
+    "id": 47
+   },
    "hidden": {
     "constant": "ABILITY_THICK_FAT",
     "id": 47
@@ -98709,7 +98768,10 @@
     "constant": "ABILITY_BLAZE",
     "id": 66
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_RECKLESS",
+    "id": 120
+   },
    "hidden": {
     "constant": "ABILITY_RECKLESS",
     "id": 120
@@ -98972,7 +99034,10 @@
     "constant": "ABILITY_SHELL_ARMOR",
     "id": 75
    },
-   "hidden": null
+   "hidden": {
+    "constant": "ABILITY_SHELL_ARMOR",
+    "id": 75
+   }
   },
   "baseStats": {
    "hp": 55,
@@ -99101,7 +99166,10 @@
     "constant": "ABILITY_TORRENT",
     "id": 67
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SHELL_ARMOR",
+    "id": 75
+   },
    "hidden": {
     "constant": "ABILITY_SHELL_ARMOR",
     "id": 75
@@ -99263,7 +99331,10 @@
     "constant": "ABILITY_TORRENT",
     "id": 67
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SHELL_ARMOR",
+    "id": 75
+   },
    "hidden": {
     "constant": "ABILITY_SHELL_ARMOR",
     "id": 75
@@ -99393,7 +99464,10 @@
     "constant": "ABILITY_TORRENT",
     "id": 67
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SHARPNESS",
+    "id": 292
+   },
    "hidden": {
     "constant": "ABILITY_SHARPNESS",
     "id": 292
@@ -100169,16 +100243,16 @@
   ],
   "abilities": {
    "primary": {
-    "constant": "ABILITY_LIMBER",
-    "id": 7
+    "constant": "ABILITY_PRANKSTER",
+    "id": 158
    },
    "secondary": {
     "constant": "ABILITY_UNBURDEN",
     "id": 84
    },
    "hidden": {
-    "constant": "ABILITY_PRANKSTER",
-    "id": 158
+    "constant": "ABILITY_LIMBER",
+    "id": 7
    }
   },
   "baseStats": {
@@ -100303,16 +100377,16 @@
   ],
   "abilities": {
    "primary": {
-    "constant": "ABILITY_LIMBER",
-    "id": 7
+    "constant": "ABILITY_PRANKSTER",
+    "id": 158
    },
    "secondary": {
     "constant": "ABILITY_UNBURDEN",
     "id": 84
    },
    "hidden": {
-    "constant": "ABILITY_PRANKSTER",
-    "id": 158
+    "constant": "ABILITY_LIMBER",
+    "id": 7
    }
   },
   "baseStats": {
@@ -101860,8 +101934,8 @@
   ],
   "abilities": {
    "primary": {
-    "constant": "ABILITY_STATIC",
-    "id": 9
+    "constant": "ABILITY_RUN_AWAY",
+    "id": 50
    },
    "secondary": {
     "constant": "ABILITY_MOTOR_DRIVE",
@@ -101994,8 +102068,8 @@
   ],
   "abilities": {
    "primary": {
-    "constant": "ABILITY_LIGHTNING_ROD",
-    "id": 31
+    "constant": "ABILITY_RUN_AWAY",
+    "id": 50
    },
    "secondary": {
     "constant": "ABILITY_MOTOR_DRIVE",
@@ -102122,8 +102196,8 @@
     "id": 5
    },
    "secondary": {
-    "constant": "ABILITY_SAND_FORCE",
-    "id": 159
+    "constant": "ABILITY_ANALYTIC",
+    "id": 148
    },
    "hidden": {
     "constant": "ABILITY_WEAK_ARMOR",
@@ -102257,8 +102331,8 @@
     "id": 5
    },
    "secondary": {
-    "constant": "ABILITY_SAND_FORCE",
-    "id": 159
+    "constant": "ABILITY_ANALYTIC",
+    "id": 148
    },
    "hidden": {
     "constant": "ABILITY_WEAK_ARMOR",
@@ -102392,8 +102466,8 @@
     "id": 5
    },
    "secondary": {
-    "constant": "ABILITY_SAND_FORCE",
-    "id": 159
+    "constant": "ABILITY_ANALYTIC",
+    "id": 148
    },
    "hidden": {
     "constant": "ABILITY_SAND_STREAM",
@@ -102612,21 +102686,11 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 0,
+    "param": 28,
     "paramConstant": null,
     "targetSpecies": "SPECIES_SWOOBAT",
     "targetSpeciesId": 528,
-    "conditions": [
-     {
-      "condition": "IF_MIN_FRIENDSHIP",
-      "args": [
-       {
-        "constant": "FRIENDSHIP_EVO_THRESHOLD",
-        "value": 160
-       }
-      ]
-     }
-    ]
+    "conditions": []
    }
   ],
   "sprites": {
@@ -102888,7 +102952,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 31,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_EXCADRILL",
     "targetSpeciesId": 530,
@@ -104131,8 +104195,8 @@
     "id": 33
    },
    "secondary": {
-    "constant": "ABILITY_LIQUID_VOICE",
-    "id": 204
+    "constant": "ABILITY_POISON_TOUCH",
+    "id": 143
    },
    "hidden": {
     "constant": "ABILITY_WATER_ABSORB",
@@ -104732,7 +104796,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 30,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_LEAVANNY",
     "targetSpeciesId": 542,
@@ -105000,7 +105064,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 22,
+    "param": 20,
     "paramConstant": null,
     "targetSpecies": "SPECIES_WHIRLIPEDE",
     "targetSpeciesId": 544,
@@ -114686,12 +114750,12 @@
     "id": 131
    },
    "secondary": {
-    "constant": "ABILITY_HYDRATION",
-    "id": 93
-   },
-   "hidden": {
     "constant": "ABILITY_REGENERATOR",
     "id": 144
+   },
+   "hidden": {
+    "constant": "ABILITY_HYDRATION",
+    "id": 93
    }
   },
   "baseStats": {
@@ -117531,7 +117595,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 33,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_BEARTIC",
     "targetSpeciesId": 614,
@@ -124151,7 +124215,10 @@
     "constant": "ABILITY_OVERGROW",
     "id": 65
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_BULLETPROOF",
+    "id": 171
+   },
    "hidden": {
     "constant": "ABILITY_BULLETPROOF",
     "id": 171
@@ -124284,7 +124351,10 @@
     "constant": "ABILITY_OVERGROW",
     "id": 65
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_BULLETPROOF",
+    "id": 171
+   },
    "hidden": {
     "constant": "ABILITY_BULLETPROOF",
     "id": 171
@@ -124421,7 +124491,10 @@
     "constant": "ABILITY_OVERGROW",
     "id": 65
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_BULLETPROOF",
+    "id": 171
+   },
    "hidden": {
     "constant": "ABILITY_BULLETPROOF",
     "id": 171
@@ -124680,7 +124753,10 @@
     "constant": "ABILITY_BLAZE",
     "id": 66
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_MAGICIAN",
+    "id": 170
+   },
    "hidden": {
     "constant": "ABILITY_MAGICIAN",
     "id": 170
@@ -124813,7 +124889,10 @@
     "constant": "ABILITY_BLAZE",
     "id": 66
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_MAGICIAN",
+    "id": 170
+   },
    "hidden": {
     "constant": "ABILITY_MAGICIAN",
     "id": 170
@@ -124954,7 +125033,10 @@
     "constant": "ABILITY_MAGIC_GUARD",
     "id": 98
    },
-   "hidden": null
+   "hidden": {
+    "constant": "ABILITY_MAGIC_GUARD",
+    "id": 98
+   }
   },
   "baseStats": {
    "hp": 75,
@@ -139367,7 +139449,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 30,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_PYROAR",
     "targetSpeciesId": 668,
@@ -139678,7 +139760,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -139830,7 +139915,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -139982,7 +140070,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -140134,7 +140225,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -140286,7 +140380,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -140438,7 +140535,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -140592,7 +140692,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -140746,7 +140849,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -140900,7 +141006,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -141054,7 +141163,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -141208,7 +141320,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -141352,7 +141467,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -141494,7 +141612,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -141636,7 +141757,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -141778,7 +141902,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -141920,7 +142047,10 @@
     "constant": "ABILITY_FLOWER_VEIL",
     "id": 166
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SYMBIOSIS",
+    "id": 180
+   },
    "hidden": {
     "constant": "ABILITY_SYMBIOSIS",
     "id": 180
@@ -142297,7 +142427,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 33,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_GOGOAT",
     "targetSpeciesId": 673,
@@ -153406,7 +153536,10 @@
     "constant": "ABILITY_OVERGROW",
     "id": 65
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_LONG_REACH",
+    "id": 203
+   },
    "hidden": {
     "constant": "ABILITY_LONG_REACH",
     "id": 203
@@ -153543,7 +153676,10 @@
     "constant": "ABILITY_OVERGROW",
     "id": 65
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_LONG_REACH",
+    "id": 203
+   },
    "hidden": {
     "constant": "ABILITY_LONG_REACH",
     "id": 203
@@ -153628,7 +153764,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 34,
+    "param": 36,
     "paramConstant": null,
     "targetSpecies": "SPECIES_DECIDUEYE",
     "targetSpeciesId": 724,
@@ -153647,7 +153783,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 34,
+    "param": 36,
     "paramConstant": null,
     "targetSpecies": "SPECIES_DECIDUEYE_HISUI",
     "targetSpeciesId": 1008,
@@ -153709,7 +153845,10 @@
     "constant": "ABILITY_OVERGROW",
     "id": 65
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_LONG_REACH",
+    "id": 203
+   },
    "hidden": {
     "constant": "ABILITY_LONG_REACH",
     "id": 203
@@ -153839,7 +153978,10 @@
     "constant": "ABILITY_OVERGROW",
     "id": 65
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SCRAPPY",
+    "id": 113
+   },
    "hidden": {
     "constant": "ABILITY_SCRAPPY",
     "id": 113
@@ -154182,7 +154324,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 34,
+    "param": 36,
     "paramConstant": null,
     "targetSpecies": "SPECIES_INCINEROAR",
     "targetSpeciesId": 727,
@@ -154580,7 +154722,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 34,
+    "param": 36,
     "paramConstant": null,
     "targetSpecies": "SPECIES_PRIMARINA",
     "targetSpeciesId": 730,
@@ -158696,7 +158838,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 30,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_MUDSDALE",
     "targetSpeciesId": 750,
@@ -160415,7 +160557,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 33,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_BEWEAR",
     "targetSpeciesId": 760,
@@ -173579,7 +173721,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 35,
+    "param": 36,
     "paramConstant": null,
     "targetSpecies": "SPECIES_RILLABOOM",
     "targetSpeciesId": 812,
@@ -174122,7 +174264,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 35,
+    "param": 36,
     "paramConstant": null,
     "targetSpecies": "SPECIES_CINDERACE",
     "targetSpeciesId": 815,
@@ -174436,7 +174578,10 @@
     "constant": "ABILITY_TORRENT",
     "id": 67
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SNIPER",
+    "id": 97
+   },
    "hidden": {
     "constant": "ABILITY_SNIPER",
     "id": 97
@@ -174573,7 +174718,10 @@
     "constant": "ABILITY_TORRENT",
     "id": 67
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SNIPER",
+    "id": 97
+   },
    "hidden": {
     "constant": "ABILITY_SNIPER",
     "id": 97
@@ -174662,7 +174810,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 35,
+    "param": 36,
     "paramConstant": null,
     "targetSpecies": "SPECIES_INTELEON",
     "targetSpeciesId": 818,
@@ -174710,7 +174858,10 @@
     "constant": "ABILITY_TORRENT",
     "id": 67
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_SNIPER",
+    "id": 97
+   },
    "hidden": {
     "constant": "ABILITY_SNIPER",
     "id": 97
@@ -175988,7 +176139,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 30,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_ORBEETLE",
     "targetSpeciesId": 826,
@@ -179396,7 +179547,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 33,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_SANDACONDA",
     "targetSpeciesId": 844,
@@ -182338,7 +182489,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 30,
+    "param": 21,
     "paramConstant": null,
     "targetSpecies": "SPECIES_HATTREM",
     "targetSpeciesId": 857,
@@ -183428,55 +183579,37 @@
   },
   "evolutions": [
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STRAWBERRY_VANILLA_CREAM",
     "targetSpeciesId": 869,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STRAWBERRY_SWEET",
-        "value": 238
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 0
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STRAWBERRY_RUBY_CREAM",
     "targetSpeciesId": 1216,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STRAWBERRY_SWEET",
-        "value": 238
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
+        "constant": null,
         "value": 1
        }
       ]
@@ -183484,55 +183617,37 @@
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STRAWBERRY_MATCHA_CREAM",
     "targetSpeciesId": 1217,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STRAWBERRY_SWEET",
-        "value": 238
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 2
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STRAWBERRY_MINT_CREAM",
     "targetSpeciesId": 1218,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STRAWBERRY_SWEET",
-        "value": 238
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
+        "constant": null,
         "value": 3
        }
       ]
@@ -183540,1652 +183655,1121 @@
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STRAWBERRY_LEMON_CREAM",
     "targetSpeciesId": 1219,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STRAWBERRY_SWEET",
-        "value": 238
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 4
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STRAWBERRY_SALTED_CREAM",
     "targetSpeciesId": 1220,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STRAWBERRY_SWEET",
-        "value": 238
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 5
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STRAWBERRY_RUBY_SWIRL",
     "targetSpeciesId": 1221,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STRAWBERRY_SWEET",
-        "value": 238
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 6
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STRAWBERRY_CARAMEL_SWIRL",
     "targetSpeciesId": 1222,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STRAWBERRY_SWEET",
-        "value": 238
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 7
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 4,
-    "paramConstant": "SPIN_EITHER",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STRAWBERRY_RAINBOW_SWIRL",
     "targetSpeciesId": 1223,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STRAWBERRY_SWEET",
-        "value": 238
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_EVENING",
-        "value": 2
+        "constant": null,
+        "value": 8
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_BERRY_VANILLA_CREAM",
     "targetSpeciesId": 1235,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_BERRY_SWEET",
-        "value": 240
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 9
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_BERRY_RUBY_CREAM",
     "targetSpeciesId": 1236,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_BERRY_SWEET",
-        "value": 240
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 10
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_BERRY_MATCHA_CREAM",
     "targetSpeciesId": 1237,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_BERRY_SWEET",
-        "value": 240
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 11
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_BERRY_MINT_CREAM",
     "targetSpeciesId": 1238,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_BERRY_SWEET",
-        "value": 240
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 12
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_BERRY_LEMON_CREAM",
     "targetSpeciesId": 1239,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_BERRY_SWEET",
-        "value": 240
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 13
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_BERRY_SALTED_CREAM",
     "targetSpeciesId": 1240,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_BERRY_SWEET",
-        "value": 240
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 14
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_BERRY_RUBY_SWIRL",
     "targetSpeciesId": 1241,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_BERRY_SWEET",
-        "value": 240
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 15
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_BERRY_CARAMEL_SWIRL",
     "targetSpeciesId": 1242,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_BERRY_SWEET",
-        "value": 240
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 16
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 4,
-    "paramConstant": "SPIN_EITHER",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_BERRY_RAINBOW_SWIRL",
     "targetSpeciesId": 1243,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_BERRY_SWEET",
-        "value": 240
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_EVENING",
-        "value": 2
+        "constant": null,
+        "value": 17
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_LOVE_VANILLA_CREAM",
     "targetSpeciesId": 1244,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_LOVE_SWEET",
-        "value": 239
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 18
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_LOVE_RUBY_CREAM",
     "targetSpeciesId": 1245,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_LOVE_SWEET",
-        "value": 239
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 19
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_LOVE_MATCHA_CREAM",
     "targetSpeciesId": 1246,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_LOVE_SWEET",
-        "value": 239
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 20
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_LOVE_MINT_CREAM",
     "targetSpeciesId": 1247,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_LOVE_SWEET",
-        "value": 239
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 21
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_LOVE_LEMON_CREAM",
     "targetSpeciesId": 1248,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_LOVE_SWEET",
-        "value": 239
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 22
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_LOVE_SALTED_CREAM",
     "targetSpeciesId": 1249,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_LOVE_SWEET",
-        "value": 239
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 23
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_LOVE_RUBY_SWIRL",
     "targetSpeciesId": 1250,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_LOVE_SWEET",
-        "value": 239
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 24
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_LOVE_CARAMEL_SWIRL",
     "targetSpeciesId": 1251,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_LOVE_SWEET",
-        "value": 239
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 25
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 4,
-    "paramConstant": "SPIN_EITHER",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_LOVE_RAINBOW_SWIRL",
     "targetSpeciesId": 1252,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_LOVE_SWEET",
-        "value": 239
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_EVENING",
-        "value": 2
+        "constant": null,
+        "value": 26
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STAR_VANILLA_CREAM",
     "targetSpeciesId": 1253,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STAR_SWEET",
-        "value": 243
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 27
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STAR_RUBY_CREAM",
     "targetSpeciesId": 1254,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STAR_SWEET",
-        "value": 243
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 28
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STAR_MATCHA_CREAM",
     "targetSpeciesId": 1255,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STAR_SWEET",
-        "value": 243
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 29
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STAR_MINT_CREAM",
     "targetSpeciesId": 1256,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STAR_SWEET",
-        "value": 243
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 30
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STAR_LEMON_CREAM",
     "targetSpeciesId": 1257,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STAR_SWEET",
-        "value": 243
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 31
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STAR_SALTED_CREAM",
     "targetSpeciesId": 1258,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STAR_SWEET",
-        "value": 243
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 32
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STAR_RUBY_SWIRL",
     "targetSpeciesId": 1259,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STAR_SWEET",
-        "value": 243
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 33
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STAR_CARAMEL_SWIRL",
     "targetSpeciesId": 1260,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STAR_SWEET",
-        "value": 243
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 34
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 4,
-    "paramConstant": "SPIN_EITHER",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_STAR_RAINBOW_SWIRL",
     "targetSpeciesId": 1261,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_STAR_SWEET",
-        "value": 243
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_EVENING",
-        "value": 2
+        "constant": null,
+        "value": 35
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_CLOVER_VANILLA_CREAM",
     "targetSpeciesId": 1262,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_CLOVER_SWEET",
-        "value": 241
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 36
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_CLOVER_RUBY_CREAM",
     "targetSpeciesId": 1263,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_CLOVER_SWEET",
-        "value": 241
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 37
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_CLOVER_MATCHA_CREAM",
     "targetSpeciesId": 1264,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_CLOVER_SWEET",
-        "value": 241
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 38
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_CLOVER_MINT_CREAM",
     "targetSpeciesId": 1265,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_CLOVER_SWEET",
-        "value": 241
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 39
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_CLOVER_LEMON_CREAM",
     "targetSpeciesId": 1266,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_CLOVER_SWEET",
-        "value": 241
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 40
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_CLOVER_SALTED_CREAM",
     "targetSpeciesId": 1267,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_CLOVER_SWEET",
-        "value": 241
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 41
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_CLOVER_RUBY_SWIRL",
     "targetSpeciesId": 1268,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_CLOVER_SWEET",
-        "value": 241
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 42
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_CLOVER_CARAMEL_SWIRL",
     "targetSpeciesId": 1269,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_CLOVER_SWEET",
-        "value": 241
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 43
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 4,
-    "paramConstant": "SPIN_EITHER",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_CLOVER_RAINBOW_SWIRL",
     "targetSpeciesId": 1270,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_CLOVER_SWEET",
-        "value": 241
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_EVENING",
-        "value": 2
+        "constant": null,
+        "value": 44
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_FLOWER_VANILLA_CREAM",
     "targetSpeciesId": 1271,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_FLOWER_SWEET",
-        "value": 242
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 45
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_FLOWER_RUBY_CREAM",
     "targetSpeciesId": 1272,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_FLOWER_SWEET",
-        "value": 242
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 46
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_FLOWER_MATCHA_CREAM",
     "targetSpeciesId": 1273,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_FLOWER_SWEET",
-        "value": 242
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 47
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_FLOWER_MINT_CREAM",
     "targetSpeciesId": 1274,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_FLOWER_SWEET",
-        "value": 242
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 48
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_FLOWER_LEMON_CREAM",
     "targetSpeciesId": 1275,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_FLOWER_SWEET",
-        "value": 242
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 49
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_FLOWER_SALTED_CREAM",
     "targetSpeciesId": 1276,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_FLOWER_SWEET",
-        "value": 242
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 50
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_FLOWER_RUBY_SWIRL",
     "targetSpeciesId": 1277,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_FLOWER_SWEET",
-        "value": 242
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 51
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_FLOWER_CARAMEL_SWIRL",
     "targetSpeciesId": 1278,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_FLOWER_SWEET",
-        "value": 242
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 52
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 4,
-    "paramConstant": "SPIN_EITHER",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_FLOWER_RAINBOW_SWIRL",
     "targetSpeciesId": 1279,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_FLOWER_SWEET",
-        "value": 242
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_EVENING",
-        "value": 2
+        "constant": null,
+        "value": 53
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_RIBBON_VANILLA_CREAM",
     "targetSpeciesId": 1280,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_RIBBON_SWEET",
-        "value": 244
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 54
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_RIBBON_RUBY_CREAM",
     "targetSpeciesId": 1281,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_RIBBON_SWEET",
-        "value": 244
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 55
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 0,
-    "paramConstant": "SPIN_CW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_RIBBON_MATCHA_CREAM",
     "targetSpeciesId": 1282,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_RIBBON_SWEET",
-        "value": 244
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 56
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_RIBBON_MINT_CREAM",
     "targetSpeciesId": 1283,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_RIBBON_SWEET",
-        "value": 244
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 57
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_RIBBON_LEMON_CREAM",
     "targetSpeciesId": 1284,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_RIBBON_SWEET",
-        "value": 244
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 58
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 2,
-    "paramConstant": "SPIN_CCW_SHORT",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_RIBBON_SALTED_CREAM",
     "targetSpeciesId": 1285,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_RIBBON_SWEET",
-        "value": 244
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_NIGHT",
-        "value": 3
+        "constant": null,
+        "value": 59
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 3,
-    "paramConstant": "SPIN_CCW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_RIBBON_RUBY_SWIRL",
     "targetSpeciesId": 1286,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_RIBBON_SWEET",
-        "value": 244
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 60
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 1,
-    "paramConstant": "SPIN_CW_LONG",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_RIBBON_CARAMEL_SWIRL",
     "targetSpeciesId": 1287,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_RIBBON_SWEET",
-        "value": 244
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_DAY",
-        "value": 1
+        "constant": null,
+        "value": 61
        }
       ]
      }
     ]
    },
    {
-    "method": "EVO_SPIN",
-    "methodId": 8,
-    "param": 4,
-    "paramConstant": "SPIN_EITHER",
+    "method": "EVO_LEVEL",
+    "methodId": 1,
+    "param": 25,
+    "paramConstant": null,
     "targetSpecies": "SPECIES_ALCREMIE_RIBBON_RAINBOW_SWIRL",
     "targetSpeciesId": 1288,
     "conditions": [
      {
-      "condition": "IF_HOLD_ITEM",
+      "condition": "IF_PID_MODULO_63_EQ",
       "args": [
        {
-        "constant": "ITEM_RIBBON_SWEET",
-        "value": 244
-       }
-      ]
-     },
-     {
-      "condition": "IF_TIME",
-      "args": [
-       {
-        "constant": "TIME_EVENING",
-        "value": 2
+        "constant": null,
+        "value": 62
        }
       ]
      }
@@ -207930,7 +207514,10 @@
     "constant": "ABILITY_BLAZE",
     "id": 66
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_UNAWARE",
+    "id": 109
+   },
    "hidden": {
     "constant": "ABILITY_UNAWARE",
     "id": 109
@@ -208062,7 +207649,10 @@
     "constant": "ABILITY_BLAZE",
     "id": 66
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_UNAWARE",
+    "id": 109
+   },
    "hidden": {
     "constant": "ABILITY_UNAWARE",
     "id": 109
@@ -208198,7 +207788,10 @@
     "constant": "ABILITY_BLAZE",
     "id": 66
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_UNAWARE",
+    "id": 109
+   },
    "hidden": {
     "constant": "ABILITY_UNAWARE",
     "id": 109
@@ -209394,7 +208987,10 @@
     "constant": "ABILITY_SWARM",
     "id": 68
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_TINTED_LENS",
+    "id": 110
+   },
    "hidden": {
     "constant": "ABILITY_TINTED_LENS",
     "id": 110
@@ -209529,7 +209125,10 @@
     "constant": "ABILITY_SWARM",
     "id": 68
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_TINTED_LENS",
+    "id": 110
+   },
    "hidden": {
     "constant": "ABILITY_TINTED_LENS",
     "id": 110
@@ -210961,7 +210560,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 33,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_ARBOLIVA",
     "targetSpeciesId": 1315,
@@ -213108,7 +212707,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 30,
+    "param": 35,
     "paramConstant": null,
     "targetSpecies": "SPECIES_MABOSSTIFF",
     "targetSpeciesId": 1331,
@@ -214665,7 +214264,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 35,
+    "param": 29,
     "paramConstant": null,
     "targetSpecies": "SPECIES_RABSCA",
     "targetSpeciesId": 1342,
@@ -214840,12 +214439,12 @@
     "id": 107
    },
    "secondary": {
-    "constant": "ABILITY_FRISK",
-    "id": 119
-   },
-   "hidden": {
     "constant": "ABILITY_SPEED_BOOST",
     "id": 3
+   },
+   "hidden": {
+    "constant": "ABILITY_FRISK",
+    "id": 119
    }
   },
   "baseStats": {
@@ -214974,12 +214573,12 @@
     "id": 219
    },
    "secondary": {
-    "constant": "ABILITY_FRISK",
-    "id": 119
-   },
-   "hidden": {
     "constant": "ABILITY_SPEED_BOOST",
     "id": 3
+   },
+   "hidden": {
+    "constant": "ABILITY_FRISK",
+    "id": 119
    }
   },
   "baseStats": {
@@ -216278,7 +215877,10 @@
     "constant": "ABILITY_OVERCOAT",
     "id": 142
    },
-   "secondary": null,
+   "secondary": {
+    "constant": "ABILITY_FILTER",
+    "id": 111
+   },
    "hidden": {
     "constant": "ABILITY_SLOW_START",
     "id": 112
@@ -216363,7 +215965,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 30,
+    "param": 40,
     "paramConstant": null,
     "targetSpecies": "SPECIES_REVAVROOM",
     "targetSpeciesId": 1355,
