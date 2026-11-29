@@ -4123,97 +4123,7 @@
   "note": "item is whatever VAR_TEMP_0 holds at runtime (prize counter, vending machine, trade or reward)"
  },
  {
-  "id": "dynamic_gift:CeladonCity_GameCorner_PrizeRoom_Frlg:ConsumablesClerk_ConfirmPurchase@52",
-  "kind": "dynamic_gift",
-  "stableId": false,
-  "autoCheckable": false,
-  "flag": null,
-  "flagId": null,
-  "flagSharedWith": 0,
-  "flagRelation": null,
-  "item": null,
-  "itemId": null,
-  "itemName": null,
-  "quantity": 1,
-  "coins": null,
-  "renewable": false,
-  "map": "CeladonCity_GameCorner_PrizeRoom_Frlg",
-  "mapConstant": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
-  "mapName": "Celadon City Game Corner Prize Room",
-  "regionMapSection": "MAPSEC_CELADON_CITY",
-  "x": null,
-  "y": null,
-  "elevation": null,
-  "localId": null,
-  "script": "ConsumablesClerk_ConfirmPurchase",
-  "yields": null,
-  "possibleItems": [
-   "ITEM_RED_CARD",
-   "ITEM_ADRENALINE_ORB",
-   "ITEM_MENTAL_HERB",
-   "ITEM_ROOM_SERVICE",
-   "ITEM_BLUNDER_POLICY",
-   "ITEM_THROAT_SPRAY",
-   "ITEM_ABSORB_BULB",
-   "ITEM_CELL_BATTERY",
-   "ITEM_LUMINOUS_MOSS",
-   "ITEM_SNOWBALL",
-   "ITEM_LIECHI_BERRY",
-   "ITEM_GANLON_BERRY",
-   "ITEM_APICOT_BERRY",
-   "ITEM_STARF_BERRY",
-   "ITEM_PETAYA_BERRY",
-   "ITEM_ENIGMA_BERRY",
-   "ITEM_MICLE_BERRY",
-   "ITEM_CUSTAP_BERRY",
-   "ITEM_JABOCA_BERRY",
-   "ITEM_ROWAP_BERRY",
-   "ITEM_KEE_BERRY",
-   "ITEM_MARANGA_BERRY"
-  ],
-  "stock": null,
-  "berryTree": null,
-  "gate": [
-   {
-    "relation": "precedesInScript",
-    "script": "ConsumablesClerk_ConfirmPurchase",
-    "line": 40,
-    "op": "goto_if_eq",
-    "args": [
-     "VAR_RESULT",
-     "NO"
-    ]
-   },
-   {
-    "relation": "precedesInScript",
-    "script": "ConsumablesClerk_ConfirmPurchase",
-    "line": 44,
-    "op": "goto_if_eq",
-    "args": [
-     "VAR_RESULT",
-     "FALSE"
-    ]
-   },
-   {
-    "relation": "precedesInScript",
-    "script": "ConsumablesClerk_ConfirmPurchase",
-    "line": 48,
-    "op": "goto_if_eq",
-    "args": [
-     "VAR_RESULT",
-     "FALSE"
-    ]
-   }
-  ],
-  "alternateOf": [],
-  "source": {
-   "file": "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.inc",
-   "line": 52
-  },
-  "note": "item is whatever VAR_TEMP_1 holds at runtime (prize counter, vending machine, trade or reward)"
- },
- {
-  "id": "dynamic_gift:CeladonCity_GameCorner_PrizeRoom_Frlg:TMClerk_ConfirmPurchase@194",
+  "id": "dynamic_gift:CeladonCity_GameCorner_PrizeRoom_Frlg:TMClerk_ConfirmPurchase@52",
   "kind": "dynamic_gift",
   "stableId": false,
   "autoCheckable": false,
@@ -4295,7 +4205,7 @@
    {
     "relation": "precedesInScript",
     "script": "TMClerk_ConfirmPurchase",
-    "line": 182,
+    "line": 40,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4305,7 +4215,7 @@
    {
     "relation": "precedesInScript",
     "script": "TMClerk_ConfirmPurchase",
-    "line": 186,
+    "line": 44,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4315,7 +4225,7 @@
    {
     "relation": "precedesInScript",
     "script": "TMClerk_ConfirmPurchase",
-    "line": 190,
+    "line": 48,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4326,12 +4236,12 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.inc",
-   "line": 194
+   "line": 52
   },
   "note": "item is whatever VAR_TEMP_1 holds at runtime (prize counter, vending machine, trade or reward)"
  },
  {
-  "id": "dynamic_gift:CeladonCity_GameCorner_PrizeRoom_Frlg:MegaStoneClerk_ConfirmPurchase@222",
+  "id": "dynamic_gift:CeladonCity_GameCorner_PrizeRoom_Frlg:MegaStoneClerk_ConfirmPurchase@80",
   "kind": "dynamic_gift",
   "stableId": false,
   "autoCheckable": false,
@@ -4381,7 +4291,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_AbsoliteZ",
-    "line": 2396,
+    "line": 1652,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4391,7 +4301,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_GarchompiteZ",
-    "line": 2412,
+    "line": 1668,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4401,7 +4311,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_LucarioniteZ",
-    "line": 2428,
+    "line": 1684,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4411,7 +4321,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_Lucarionite",
-    "line": 2444,
+    "line": 1700,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4421,7 +4331,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_Baxcalibrite",
-    "line": 2460,
+    "line": 1716,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4431,7 +4341,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_Salamencite",
-    "line": 2476,
+    "line": 1732,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4441,7 +4351,7 @@
    {
     "relation": "notTakenBeforeJump",
     "script": "CeladonCity_GameCorner_PrizeRoom_Mega_Metagrossite",
-    "line": 2492,
+    "line": 1748,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4451,7 +4361,7 @@
    {
     "relation": "precedesInScript",
     "script": "MegaStoneClerk_ConfirmPurchase",
-    "line": 210,
+    "line": 68,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4461,7 +4371,7 @@
    {
     "relation": "precedesInScript",
     "script": "MegaStoneClerk_ConfirmPurchase",
-    "line": 214,
+    "line": 72,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4471,7 +4381,7 @@
    {
     "relation": "precedesInScript",
     "script": "MegaStoneClerk_ConfirmPurchase",
-    "line": 218,
+    "line": 76,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -4482,7 +4392,7 @@
   "alternateOf": [],
   "source": {
    "file": "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.inc",
-   "line": 222
+   "line": 80
   },
   "note": "item is whatever VAR_TEMP_1 holds at runtime (prize counter, vending machine, trade or reward)"
  },
@@ -5124,7 +5034,7 @@
   "note": "item is whatever VAR_0x8005 holds at runtime (prize counter, vending machine, trade or reward)"
  },
  {
-  "id": "dynamic_gift:PowerPlant_Frlg:PowerPlant_EventScript_GiveExchangeGift@433",
+  "id": "dynamic_gift:PowerPlant_Frlg:PowerPlant_EventScript_GiveExchangeGift@483",
   "kind": "dynamic_gift",
   "stableId": false,
   "autoCheckable": false,
@@ -5157,9 +5067,19 @@
   "berryTree": null,
   "gate": [
    {
-    "relation": "precedesInScript",
-    "script": "PowerPlant_EventScript_GiveExchangeGift",
+    "relation": "notTakenBeforeJump",
+    "script": "PowerPlant_EventScript_GiveExchangeSet1Gift",
     "line": 427,
+    "op": "goto_if_eq",
+    "args": [
+     "VAR_RESULT",
+     "FALSE"
+    ]
+   },
+   {
+    "relation": "notTakenBeforeJump",
+    "script": "PowerPlant_EventScript_ArianaDrop",
+    "line": 515,
     "op": "goto_if_eq",
     "args": [
      "VAR_RESULT",
@@ -5167,10 +5087,12 @@
     ]
    }
   ],
-  "alternateOf": [],
+  "alternateOf": [
+   "FLAG_HIDE_POWER_PLANT_ARIANA_DROP"
+  ],
   "source": {
    "file": "data/maps/PowerPlant_Frlg/scripts.inc",
-   "line": 433
+   "line": 483
   },
   "note": "item is whatever VAR_0x8005 holds at runtime (prize counter, vending machine, trade or reward)"
  },
@@ -5240,7 +5162,11 @@
   "script": "VermilionCity_PokemonFanClub_EventScript_ChairmanStory",
   "yields": null,
   "possibleItems": [
-   "ITEM_LONELY_MINT"
+   "ITEM_LONELY_MINT",
+   "ITEM_MILD_MINT",
+   "ITEM_HASTY_MINT",
+   "ITEM_NAIVE_MINT",
+   "ITEM_SERIOUS_MINT"
   ],
   "stock": null,
   "berryTree": null,
@@ -12305,6 +12231,48 @@
   "note": null
  },
  {
+  "id": "FLAG_HIDE_POWER_PLANT_ARIANA_DROP",
+  "kind": "ground",
+  "stableId": true,
+  "autoCheckable": true,
+  "flag": "FLAG_HIDE_POWER_PLANT_ARIANA_DROP",
+  "flagId": 202,
+  "flagSharedWith": 0,
+  "flagRelation": "objectHideFlag",
+  "item": null,
+  "itemId": null,
+  "itemName": null,
+  "quantity": null,
+  "coins": null,
+  "renewable": false,
+  "map": "PowerPlant_Frlg",
+  "mapConstant": "MAP_POWER_PLANT",
+  "mapName": "Power Plant",
+  "regionMapSection": "MAPSEC_POWER_PLANT",
+  "x": 4,
+  "y": 11,
+  "elevation": 3,
+  "localId": "LOCALID_PP_ARIANA_DROP",
+  "script": "PowerPlant_EventScript_ArianaDrop",
+  "yields": null,
+  "possibleItems": [
+   "ITEM_ROCKY_HELMET",
+   "ITEM_COVERT_CLOAK",
+   "ITEM_CLEAR_AMULET"
+  ],
+  "stock": null,
+  "berryTree": null,
+  "gate": [],
+  "alternateOf": [
+   "dynamic_gift:PowerPlant_Frlg:PowerPlant_EventScript_GiveExchangeGift@483"
+  ],
+  "source": {
+   "file": "data/maps/PowerPlant_Frlg/scripts.inc",
+   "line": 483
+  },
+  "note": "item ball with a bespoke script rather than the common one"
+ },
+ {
   "id": "FLAG_HIDE_ROCK_TUNNEL_1F_ESCAPE_ROPE",
   "kind": "ground",
   "stableId": true,
@@ -14689,9 +14657,9 @@
   "flagId": 390,
   "flagSharedWith": 0,
   "flagRelation": "objectHideFlag",
-  "item": "ITEM_SHED_SHELL",
-  "itemId": 490,
-  "itemName": "Shed Shell",
+  "item": "ITEM_BOTTLE_CAP",
+  "itemId": 133,
+  "itemName": "Bottle Cap",
   "quantity": 1,
   "coins": null,
   "renewable": false,

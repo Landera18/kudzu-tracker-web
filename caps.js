@@ -1,9 +1,9 @@
 /* Bottle caps — a finite-supply ledger.
  *
- * Caps are Kudzu's currency, not just Hyper Training fodder: the Celadon prize
- * room sells consumables, TMs and Mega Stones for them, and nothing restocks
- * them. So the question this tab answers is "how many do I have left, and what
- * did I burn them on" — not "have I ticked this box".
+ * Caps are Kudzu's currency, not just Hyper Training fodder: The Importer sells
+ * Gems, battle items and Berries for them, the Celadon prize room TMs and Mega
+ * Stones, and nothing restocks them. So the question this tab answers is "how
+ * many do I have left, and what did I burn them on" — not "have I ticked this box".
  *
  * Three numbers matter and they are different:
  *   in world   caps that exist but you have not collected
@@ -163,40 +163,119 @@ function renderCapShop(main) {
   }
   main.append(t1);
 
-  main.append(el('h3', null, `Game Corner prize room — ${B.prizeCount} items`));
+  renderImporterShop(main, B);
+
+  const room = B.prizes.filter((p) => p.shop !== 'importer');
+  main.append(el('h3', null, `Game Corner prize room — ${room.length} items`));
   const t2 = el('table', 'grid');
   t2.innerHTML = '<tr><th>Item</th><th>Price</th><th>Sold</th></tr>';
-  for (const p of B.prizes) {
-    const item = (D.items || []).find((i) => i.constant === p.item);
+  for (const p of room) {
     const tr = el('tr');
-    tr.append(el('td', null, item?.displayName || pretty(p.item)));
+    tr.append(el('td', null, prizeName(p)));
     tr.append(el('td', 'mono', String(p.price)));
     tr.append(el('td', null, p.oneCopy ? 'one only' : p.restock ? 'when you have none' : 'any number'));
     t2.append(tr);
   }
   main.append(t2);
-  main.append(el('div', 'const',
-    'The Early Importer sells each battle item once: buying one hides its pickup out in the '
-    + 'world, and finding the pickup first takes it off his list. Single-use items restock '
-    + 'whenever you have none.'));
+}
+
+/** The split a badge ends: the leader whose gym sets FLAG_BADGEnn_GET. */
+function badgeSplit(n) {
+  if (!n) return null;
+  return (D.progression?.splits || []).find(
+    (s) => (s.endsOn?.badgeFlags || []).some((b) => b.badgeNumber === n)) || null;
+}
+
+/** "Misty's badge" when progression knows the leader, else "badge 3". */
+function badgeText(n) {
+  const s = badgeSplit(n);
+  const leader = s && s.label ? s.label.replace(/ Split$/, '') : null;
+  return leader ? `${leader}'s badge` : `badge ${n}`;
+}
+
+function itemDisplayName(constant) {
+  const item = (D.items || []).find((i) => i.constant === constant);
+  return item?.displayName || pretty(constant);
+}
+
+/** A prize row's name; The Importer's Set 1 slot sells one of several items. */
+function prizeName(p) {
+  if (p.item) return itemDisplayName(p.item);
+  return p.possibleItems ? 'Second Item Exchange Set 1 item' : p.category || 'Prize';
+}
+
+function renderImporterShop(main, B) {
+  const rows = B.prizes.filter((p) => p.shop === 'importer');
+  if (!rows.length) return;
+  const imp = B.importer || {};
+  main.append(el('h3', null, `The Importer — ${rows.length} items`));
+  const stalls = (imp.stalls || []).map(
+    (s) => mapLabel(s.map) + (s.badge ? ` (from ${badgeText(s.badge)})` : ''));
+  if (stalls.length) {
+    main.append(el('div', 'const',
+      `One stock shared by every stall: ${stalls.join(', ')}. `
+      + 'A one-copy item bought at one stall is gone from all of them.'));
+  }
+  const t = el('table', 'grid');
+  t.innerHTML = '<tr><th>Item</th><th>Kind</th><th>Caps</th><th>Sold</th><th>Listed</th></tr>';
+  for (const p of rows) {
+    const tr = el('tr');
+    const name = el('td', null, prizeName(p));
+    if (p.possibleItems) {
+      name.title = p.possibleItems.map((c) => itemDisplayName(c.item)
+        + (c.unlockNote ? ` (${c.unlockNote})` : '')).join('\n');
+    }
+    tr.append(name);
+    tr.append(el('td', null, p.category || '—'));
+    tr.append(el('td', 'mono', p.price == null ? '?' : String(p.price)));
+    tr.append(el('td', null, p.oneCopy ? 'one only' : 'any number'));
+    const when = [];
+    if (p.badge) when.push(`from ${badgeText(p.badge)}`);
+    for (const c of p.conditions || []) when.push(c);
+    if (p.importFlag) when.push('until you take the world pickup');
+    tr.append(el('td', null, when.join('; ') || 'always'));
+    t.append(tr);
+  }
+  main.append(t);
+
+  const set1 = rows.find((p) => p.possibleItems);
+  const notes = ['Red Card and Room Service: buying one hides its pickup out in the world, '
+    + 'and taking the pickup first takes it off his list.'];
+  if (set1) {
+    notes.push(`The Set 1 slot offers any Set 1 item you do not own: ${set1.possibleItems.map(
+      (c) => itemDisplayName(c.item) + (c.unlockNote ? ` (${c.unlockNote.replace(/^.*?\((.*)\)$/, '$1')})` : '')).join(', ')}.`);
+  }
+  main.append(el('div', 'const', notes.join(' ')));
 }
 
 function fillSpendOptions() {
   const B = D.bottlecaps;
   const sel = $('#spend-what');
   sel.textContent = '';
+  const group = (label) => {
+    const g = document.createElement('optgroup');
+    g.label = label;
+    sel.append(g);
+    return g;
+  };
+  const svc = group('Services');
   for (const s of B.services) {
     if (!s.cost) continue;
     const o = el('option', null, `${pretty(s.service)} — ${s.cost}`);
     o.value = `svc:${s.id}:${s.cost}`;
-    sel.append(o);
+    svc.append(o);
   }
-  for (const p of B.prizes) {
-    const item = (D.items || []).find((i) => i.constant === p.item);
-    const name = item?.displayName || pretty(p.item);
-    const o = el('option', null, `${name} — ${p.price}`);
-    o.value = `prize:${p.item}:${p.price}`;
-    sel.append(o);
+  const shops = [['The Importer', (p) => p.shop === 'importer'],
+    ['Game Corner prize room', (p) => p.shop !== 'importer']];
+  for (const [label, test] of shops) {
+    const rows = B.prizes.filter(test).filter((p) => p.price != null);
+    if (!rows.length) continue;
+    const g = group(label);
+    for (const p of rows) {
+      const o = el('option', null, `${prizeName(p)} — ${p.price}`);
+      o.value = `prize:${p.item || 'SET1_SLOT'}:${p.price}`;
+      g.append(o);
+    }
   }
   const other = el('option', null, 'Other — 1');
   other.value = 'other::1';

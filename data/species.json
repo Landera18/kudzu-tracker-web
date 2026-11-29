@@ -12576,7 +12576,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 24,
+    "param": 20,
     "paramConstant": null,
     "targetSpecies": "SPECIES_PARASECT",
     "targetSpeciesId": 47,
@@ -18182,7 +18182,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 24,
+    "param": 20,
     "paramConstant": null,
     "targetSpecies": "SPECIES_GRAVELER",
     "targetSpeciesId": 75,
@@ -18598,7 +18598,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 24,
+    "param": 20,
     "paramConstant": null,
     "targetSpecies": "SPECIES_GRAVELER_ALOLA",
     "targetSpeciesId": 968,
@@ -65987,17 +65987,14 @@
   ],
   "abilities": {
    "primary": {
-    "constant": "ABILITY_CUTE_CHARM",
-    "id": 56
+    "constant": "ABILITY_WONDER_SKIN",
+    "id": 147
    },
    "secondary": {
     "constant": "ABILITY_NORMALIZE",
     "id": 96
    },
-   "hidden": {
-    "constant": "ABILITY_WONDER_SKIN",
-    "id": 147
-   }
+   "hidden": null
   },
   "baseStats": {
    "hp": 50,
@@ -66125,17 +66122,14 @@
   ],
   "abilities": {
    "primary": {
-    "constant": "ABILITY_PRANKSTER",
-    "id": 158
+    "constant": "ABILITY_WONDER_SKIN",
+    "id": 147
    },
    "secondary": {
     "constant": "ABILITY_NORMALIZE",
     "id": 96
    },
-   "hidden": {
-    "constant": "ABILITY_WONDER_SKIN",
-    "id": 147
-   }
+   "hidden": null
   },
   "baseStats": {
    "hp": 70,
@@ -86013,7 +86007,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 21,
+    "param": 20,
     "paramConstant": null,
     "targetSpecies": "SPECIES_VESPIQUEN",
     "targetSpeciesId": 416,
@@ -102283,7 +102277,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 24,
+    "param": 20,
     "paramConstant": null,
     "targetSpecies": "SPECIES_BOLDORE",
     "targetSpeciesId": 525,
@@ -111314,7 +111308,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 18,
+    "param": 20,
     "paramConstant": null,
     "targetSpecies": "SPECIES_GOTHORITA",
     "targetSpeciesId": 575,
@@ -111709,7 +111703,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 26,
+    "param": 20,
     "paramConstant": null,
     "targetSpecies": "SPECIES_DUOSION",
     "targetSpeciesId": 578,
@@ -115489,7 +115483,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 24,
+    "param": 20,
     "paramConstant": null,
     "targetSpecies": "SPECIES_KLANG",
     "targetSpeciesId": 600,
@@ -182489,7 +182483,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 21,
+    "param": 20,
     "paramConstant": null,
     "targetSpecies": "SPECIES_HATTREM",
     "targetSpeciesId": 857,

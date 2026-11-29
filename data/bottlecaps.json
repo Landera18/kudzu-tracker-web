@@ -1,7 +1,7 @@
 {
  "item": "ITEM_BOTTLE_CAP",
- "totalAvailable": 60,
- "sourceCount": 53,
+ "totalAvailable": 61,
+ "sourceCount": 54,
  "sources": [
   {
    "id": "FLAG_HIDDEN_ITEM_CERULEAN_CAVE_1F_ULTRA_BALL",
@@ -433,6 +433,19 @@
    "note": null
   },
   {
+   "id": "FLAG_HIDE_SAFARI_ZONE_NORTH_PROTEIN",
+   "kind": "ground",
+   "quantity": 1,
+   "map": "SafariZone_North_Frlg",
+   "mapConstant": "MAP_SAFARI_ZONE_NORTH_FRLG",
+   "flag": "FLAG_HIDE_SAFARI_ZONE_NORTH_PROTEIN",
+   "stableId": true,
+   "autoCheckable": true,
+   "x": 10,
+   "y": 6,
+   "note": null
+  },
+  {
    "id": "FLAG_HIDE_SEAFOAM_ISLANDS_B2F_BIG_PEARL",
    "kind": "ground",
    "quantity": 1,
@@ -695,7 +708,7 @@
  ],
  "byKind": {
   "gift": 1,
-  "ground": 16,
+  "ground": 17,
   "hidden": 39,
   "underfoot": 4
  },
@@ -757,278 +770,1097 @@
  ],
  "prizes": [
   {
+   "item": "ITEM_NORMAL_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 100,
+   "note": null
+  },
+  {
+   "item": "ITEM_FIRE_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 102,
+   "note": null
+  },
+  {
+   "item": "ITEM_WATER_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 104,
+   "note": null
+  },
+  {
+   "item": "ITEM_ELECTRIC_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 106,
+   "note": null
+  },
+  {
+   "item": "ITEM_GRASS_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 108,
+   "note": null
+  },
+  {
+   "item": "ITEM_ICE_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 110,
+   "note": null
+  },
+  {
+   "item": "ITEM_FIGHTING_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 112,
+   "note": null
+  },
+  {
+   "item": "ITEM_POISON_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 114,
+   "note": null
+  },
+  {
+   "item": "ITEM_GROUND_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 116,
+   "note": null
+  },
+  {
+   "item": "ITEM_FLYING_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 118,
+   "note": null
+  },
+  {
+   "item": "ITEM_PSYCHIC_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 120,
+   "note": null
+  },
+  {
+   "item": "ITEM_BUG_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 122,
+   "note": null
+  },
+  {
+   "item": "ITEM_ROCK_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 124,
+   "note": null
+  },
+  {
+   "item": "ITEM_GHOST_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 126,
+   "note": null
+  },
+  {
+   "item": "ITEM_DRAGON_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 128,
+   "note": null
+  },
+  {
+   "item": "ITEM_DARK_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 130,
+   "note": null
+  },
+  {
+   "item": "ITEM_STEEL_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 132,
+   "note": null
+  },
+  {
+   "item": "ITEM_FAIRY_GEM",
+   "possibleItems": null,
+   "price": 4,
+   "shownPrice": 4,
+   "shop": "importer",
+   "category": "Gems",
+   "oneCopy": false,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 134,
+   "note": null
+  },
+  {
    "item": "ITEM_RED_CARD",
-   "price": 7,
-   "shop": "import",
+   "possibleItems": null,
+   "price": 5,
+   "shownPrice": 5,
+   "shop": "importer",
+   "category": "Battle items",
    "oneCopy": true,
    "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [
+    "FLAG_HIDE_FIVE_ISLAND_LOST_CAVE_ROOM11_RED_CARD"
+   ],
+   "soldFlag": "FLAG_HIDE_FIVE_ISLAND_LOST_CAVE_ROOM11_RED_CARD",
    "importFlag": "FLAG_HIDE_FIVE_ISLAND_LOST_CAVE_ROOM11_RED_CARD",
-   "discountedPrice": null,
-   "discountFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
    "kind": "prize",
-   "note": "sold once: buying it hides its world pickup, and finding the pickup first takes it off the list"
-  },
-  {
-   "item": "ITEM_ADRENALINE_ORB",
-   "price": 6,
-   "shop": "import",
-   "oneCopy": true,
-   "restock": false,
-   "importFlag": "FLAG_HIDE_SSANNE_B1F_ROOM3_ADRENALINE_ORB",
-   "discountedPrice": null,
-   "discountFlag": null,
-   "kind": "prize",
-   "note": "sold once: buying it hides its world pickup, and finding the pickup first takes it off the list"
-  },
-  {
-   "item": "ITEM_MENTAL_HERB",
-   "price": 6,
-   "shop": "import",
-   "oneCopy": true,
-   "restock": false,
-   "importFlag": "FLAG_HIDDEN_ITEM_ONE_ISLAND_TREASURE_BEACH_STAR_PIECE",
-   "discountedPrice": null,
-   "discountFlag": null,
-   "kind": "prize",
-   "note": "sold once: buying it hides its world pickup, and finding the pickup first takes it off the list"
+   "line": 147,
+   "note": "one copy: listed only until the world pickup (FiveIsland_LostCave_Room11_Frlg) is taken, and buying it hides that pickup"
   },
   {
    "item": "ITEM_ROOM_SERVICE",
-   "price": 7,
-   "shop": "import",
+   "possibleItems": null,
+   "price": 5,
+   "shownPrice": 5,
+   "shop": "importer",
+   "category": "Battle items",
    "oneCopy": true,
    "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [
+    "FLAG_HIDE_POKEMON_MANSION_1F_ROOM_SERVICE"
+   ],
+   "soldFlag": "FLAG_HIDE_POKEMON_MANSION_1F_ROOM_SERVICE",
    "importFlag": "FLAG_HIDE_POKEMON_MANSION_1F_ROOM_SERVICE",
-   "discountedPrice": null,
-   "discountFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
    "kind": "prize",
-   "note": "sold once: buying it hides its world pickup, and finding the pickup first takes it off the list"
+   "line": 152,
+   "note": "one copy: listed only until the world pickup (PokemonMansion_1F_Frlg) is taken, and buying it hides that pickup"
   },
   {
-   "item": "ITEM_BLUNDER_POLICY",
-   "price": 8,
-   "shop": "import",
-   "oneCopy": false,
-   "restock": true,
-   "importFlag": "FLAG_HIDE_SILPH_CO_5F_BLUNDER_POLICY",
-   "discountedPrice": null,
-   "discountFlag": null,
-   "kind": "prize",
-   "note": "single-use: sold again whenever you have none; buying one hides its world pickup"
-  },
-  {
-   "item": "ITEM_THROAT_SPRAY",
-   "price": 7,
-   "shop": "import",
-   "oneCopy": false,
-   "restock": true,
-   "importFlag": "FLAG_HIDE_FIVE_ISLAND_LOST_CAVE_ROOM12_THROAT_SPRAY",
-   "discountedPrice": null,
-   "discountFlag": null,
-   "kind": "prize",
-   "note": "single-use: sold again whenever you have none; buying one hides its world pickup"
-  },
-  {
-   "item": "ITEM_ABSORB_BULB",
-   "price": 5,
-   "shop": "import",
+   "item": "ITEM_SHED_SHELL",
+   "possibleItems": null,
+   "price": 3,
+   "shownPrice": 3,
+   "shop": "importer",
+   "category": "Battle items",
    "oneCopy": true,
    "restock": false,
-   "importFlag": "FLAG_HIDDEN_ITEM_TWO_ISLAND_CAPE_BRINK_ABSORB_BULB",
-   "discountedPrice": null,
-   "discountFlag": null,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [
+    "FLAG_BOUGHT_IMPORTER_SHED_SHELL"
+   ],
+   "soldFlag": "FLAG_BOUGHT_IMPORTER_SHED_SHELL",
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
    "kind": "prize",
-   "note": "sold once: buying it hides its world pickup, and finding the pickup first takes it off the list"
+   "line": 157,
+   "note": "one copy"
   },
   {
-   "item": "ITEM_CELL_BATTERY",
-   "price": 5,
-   "shop": "import",
-   "oneCopy": false,
-   "restock": true,
-   "importFlag": "FLAG_HIDE_POWER_PLANT_CELL_BATTERY",
-   "discountedPrice": null,
-   "discountFlag": null,
-   "kind": "prize",
-   "note": "single-use: sold again whenever you have none; buying one hides its world pickup"
-  },
-  {
-   "item": "ITEM_LUMINOUS_MOSS",
-   "price": 5,
-   "shop": "import",
-   "oneCopy": false,
-   "restock": true,
-   "importFlag": "FLAG_HIDE_CERULEAN_CAVE_1F_LUMINOUS_MOSS",
-   "discountedPrice": null,
-   "discountFlag": null,
-   "kind": "prize",
-   "note": "single-use: sold again whenever you have none; buying one hides its world pickup"
-  },
-  {
-   "item": "ITEM_SNOWBALL",
-   "price": 5,
-   "shop": "import",
-   "oneCopy": false,
-   "restock": true,
-   "importFlag": "FLAG_HIDE_ROCK_TUNNEL_B1F_SNOWBALL",
-   "discountedPrice": null,
-   "discountFlag": null,
-   "kind": "prize",
-   "note": "single-use: sold again whenever you have none; buying one hides its world pickup"
-  },
-  {
-   "item": "ITEM_LIECHI_BERRY",
-   "price": 6,
-   "shop": "berry",
+   "item": "ITEM_ELECTRIC_SEED",
+   "possibleItems": null,
+   "price": 3,
+   "shownPrice": 3,
+   "shop": "importer",
+   "category": "Battle items",
    "oneCopy": false,
    "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
    "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
    "kind": "prize",
+   "line": 160,
    "note": null
   },
   {
-   "item": "ITEM_GANLON_BERRY",
-   "price": 2,
-   "shop": "berry",
+   "item": "ITEM_GRASSY_SEED",
+   "possibleItems": null,
+   "price": 3,
+   "shownPrice": 3,
+   "shop": "importer",
+   "category": "Battle items",
    "oneCopy": false,
    "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
    "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
    "kind": "prize",
+   "line": 162,
    "note": null
   },
   {
-   "item": "ITEM_APICOT_BERRY",
-   "price": 2,
-   "shop": "berry",
+   "item": "ITEM_MISTY_SEED",
+   "possibleItems": null,
+   "price": 3,
+   "shownPrice": 3,
+   "shop": "importer",
+   "category": "Battle items",
    "oneCopy": false,
    "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
    "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
    "kind": "prize",
+   "line": 164,
    "note": null
   },
   {
-   "item": "ITEM_STARF_BERRY",
-   "price": 4,
-   "shop": "berry",
+   "item": "ITEM_PSYCHIC_SEED",
+   "possibleItems": null,
+   "price": 3,
+   "shownPrice": 3,
+   "shop": "importer",
+   "category": "Battle items",
    "oneCopy": false,
    "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
    "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
    "kind": "prize",
+   "line": 166,
    "note": null
   },
   {
-   "item": "ITEM_PETAYA_BERRY",
-   "price": 6,
-   "shop": "berry",
+   "item": "ITEM_MIRROR_HERB",
+   "possibleItems": null,
+   "price": 3,
+   "shownPrice": 3,
+   "shop": "importer",
+   "category": "Battle items",
    "oneCopy": false,
    "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
    "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
    "kind": "prize",
-   "note": null
-  },
-  {
-   "item": "ITEM_ENIGMA_BERRY",
-   "price": 2,
-   "shop": "berry",
-   "oneCopy": false,
-   "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
-   "kind": "prize",
-   "note": null
-  },
-  {
-   "item": "ITEM_MICLE_BERRY",
-   "price": 1,
-   "shop": "berry",
-   "oneCopy": false,
-   "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
-   "kind": "prize",
+   "line": 168,
    "note": null
   },
   {
    "item": "ITEM_CUSTAP_BERRY",
-   "price": 3,
-   "shop": "berry",
+   "possibleItems": null,
+   "price": 2,
+   "shownPrice": 2,
+   "shop": "importer",
+   "category": "Berries",
    "oneCopy": false,
    "restock": false,
+   "badge": 3,
+   "badgeFlag": "FLAG_BADGE03_GET",
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
    "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
    "kind": "prize",
+   "line": 231,
    "note": null
   },
   {
-   "item": "ITEM_JABOCA_BERRY",
+   "item": "ITEM_STARF_BERRY",
+   "possibleItems": null,
    "price": 3,
-   "shop": "berry",
+   "shownPrice": 3,
+   "shop": "importer",
+   "category": "Berries",
    "oneCopy": false,
    "restock": false,
+   "badge": 3,
+   "badgeFlag": "FLAG_BADGE03_GET",
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
    "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
    "kind": "prize",
-   "note": null
-  },
-  {
-   "item": "ITEM_ROWAP_BERRY",
-   "price": 3,
-   "shop": "berry",
-   "oneCopy": false,
-   "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
-   "kind": "prize",
+   "line": 231,
    "note": null
   },
   {
    "item": "ITEM_KEE_BERRY",
-   "price": 2,
-   "shop": "berry",
+   "possibleItems": null,
+   "price": 1,
+   "shownPrice": 1,
+   "shop": "importer",
+   "category": "Berries",
    "oneCopy": false,
    "restock": false,
+   "badge": 3,
+   "badgeFlag": "FLAG_BADGE03_GET",
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
    "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
    "kind": "prize",
+   "line": 231,
    "note": null
   },
   {
    "item": "ITEM_MARANGA_BERRY",
-   "price": 2,
-   "shop": "berry",
+   "possibleItems": null,
+   "price": 1,
+   "shownPrice": 1,
+   "shop": "importer",
+   "category": "Berries",
    "oneCopy": false,
    "restock": false,
+   "badge": 3,
+   "badgeFlag": "FLAG_BADGE03_GET",
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
    "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
    "kind": "prize",
+   "line": 231,
    "note": null
+  },
+  {
+   "item": "ITEM_GANLON_BERRY",
+   "possibleItems": null,
+   "price": 1,
+   "shownPrice": 1,
+   "shop": "importer",
+   "category": "Berries",
+   "oneCopy": false,
+   "restock": false,
+   "badge": 4,
+   "badgeFlag": "FLAG_BADGE04_GET",
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 231,
+   "note": null
+  },
+  {
+   "item": "ITEM_APICOT_BERRY",
+   "possibleItems": null,
+   "price": 1,
+   "shownPrice": 1,
+   "shop": "importer",
+   "category": "Berries",
+   "oneCopy": false,
+   "restock": false,
+   "badge": 4,
+   "badgeFlag": "FLAG_BADGE04_GET",
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 231,
+   "note": null
+  },
+  {
+   "item": "ITEM_ENIGMA_BERRY",
+   "possibleItems": null,
+   "price": 1,
+   "shownPrice": 1,
+   "shop": "importer",
+   "category": "Berries",
+   "oneCopy": false,
+   "restock": false,
+   "badge": 4,
+   "badgeFlag": "FLAG_BADGE04_GET",
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 231,
+   "note": null
+  },
+  {
+   "item": "ITEM_MICLE_BERRY",
+   "possibleItems": null,
+   "price": 1,
+   "shownPrice": 1,
+   "shop": "importer",
+   "category": "Berries",
+   "oneCopy": false,
+   "restock": false,
+   "badge": 4,
+   "badgeFlag": "FLAG_BADGE04_GET",
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 231,
+   "note": null
+  },
+  {
+   "item": "ITEM_JABOCA_BERRY",
+   "possibleItems": null,
+   "price": 2,
+   "shownPrice": 2,
+   "shop": "importer",
+   "category": "Berries",
+   "oneCopy": false,
+   "restock": false,
+   "badge": 4,
+   "badgeFlag": "FLAG_BADGE04_GET",
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 231,
+   "note": null
+  },
+  {
+   "item": "ITEM_ROWAP_BERRY",
+   "possibleItems": null,
+   "price": 2,
+   "shownPrice": 2,
+   "shop": "importer",
+   "category": "Berries",
+   "oneCopy": false,
+   "restock": false,
+   "badge": 4,
+   "badgeFlag": "FLAG_BADGE04_GET",
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 231,
+   "note": null
+  },
+  {
+   "item": "ITEM_LIECHI_BERRY",
+   "possibleItems": null,
+   "price": 3,
+   "shownPrice": 3,
+   "shop": "importer",
+   "category": "Berries",
+   "oneCopy": false,
+   "restock": false,
+   "badge": 6,
+   "badgeFlag": "FLAG_BADGE06_GET",
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 231,
+   "note": null
+  },
+  {
+   "item": "ITEM_PETAYA_BERRY",
+   "possibleItems": null,
+   "price": 3,
+   "shownPrice": 3,
+   "shop": "importer",
+   "category": "Berries",
+   "oneCopy": false,
+   "restock": false,
+   "badge": 6,
+   "badgeFlag": "FLAG_BADGE06_GET",
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 231,
+   "note": null
+  },
+  {
+   "item": "ITEM_SALAC_BERRY",
+   "possibleItems": null,
+   "price": 3,
+   "shownPrice": 3,
+   "shop": "importer",
+   "category": "Berries",
+   "oneCopy": false,
+   "restock": false,
+   "badge": 6,
+   "badgeFlag": "FLAG_BADGE06_GET",
+   "requiresFlags": [],
+   "whileUnset": [],
+   "soldFlag": null,
+   "importFlag": null,
+   "conditions": [],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 231,
+   "note": null
+  },
+  {
+   "item": null,
+   "possibleItems": [
+    {
+     "item": "ITEM_ASSAULT_VEST",
+     "unlockFlag": null,
+     "unlockNote": null
+    },
+    {
+     "item": "ITEM_COVERT_CLOAK",
+     "unlockFlag": null,
+     "unlockNote": null
+    },
+    {
+     "item": "ITEM_CLEAR_AMULET",
+     "unlockFlag": null,
+     "unlockNote": null
+    },
+    {
+     "item": "ITEM_ROCKY_HELMET",
+     "unlockFlag": null,
+     "unlockNote": null
+    },
+    {
+     "item": "ITEM_LIFE_ORB",
+     "unlockFlag": "FLAG_SET1_LIFE_ORB_UNLOCKED",
+     "unlockNote": "Life Orb joined Item Exchange Set 1 (beating Proton at Pokemon Tower)"
+    },
+    {
+     "item": "ITEM_LEFTOVERS",
+     "unlockFlag": "FLAG_SET1_LEFTOVERS_UNLOCKED",
+     "unlockNote": "Leftovers joined Item Exchange Set 1 (waking either Snorlax)"
+    }
+   ],
+   "price": 10,
+   "shownPrice": null,
+   "shop": "importer",
+   "category": "Exchange item",
+   "oneCopy": true,
+   "restock": false,
+   "badge": null,
+   "badgeFlag": null,
+   "requiresFlags": [],
+   "whileUnset": [
+    "FLAG_SET1_SECOND_SLOT_BOUGHT"
+   ],
+   "soldFlag": "FLAG_SET1_SECOND_SLOT_BOUGHT",
+   "importFlag": null,
+   "conditions": [
+    "once you own an Item Exchange Set 1 item",
+    "while there is a Set 1 item you do not own"
+   ],
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "TrainerTower_Lobby_Frlg",
+    "VermilionCity_Frlg"
+   ],
+   "kind": "prize",
+   "line": 82,
+   "note": "a second Item Exchange Set 1 item, one you do not own; once per run"
   },
   {
    "item": "ITEM_TM_BULLDOZE",
    "price": 3,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1036,11 +1868,12 @@
    "item": "ITEM_TM_DRAINING_KISS",
    "price": 3,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1048,11 +1881,12 @@
    "item": "ITEM_TM_IRON_HEAD",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1060,11 +1894,12 @@
    "item": "ITEM_TM_FLASH_CANNON",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1072,11 +1907,12 @@
    "item": "ITEM_TM_DUAL_WINGBEAT",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1084,11 +1920,12 @@
    "item": "ITEM_TM_THUNDER_WAVE",
    "price": 4,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1096,11 +1933,12 @@
    "item": "ITEM_TM_VOLT_SWITCH",
    "price": 8,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1108,11 +1946,12 @@
    "item": "ITEM_TM_WATER_PULSE",
    "price": 4,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1120,11 +1959,12 @@
    "item": "ITEM_TM_ROCK_TOMB",
    "price": 4,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1132,11 +1972,12 @@
    "item": "ITEM_TM_DIG",
    "price": 4,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1144,11 +1985,12 @@
    "item": "ITEM_TM_UPPER_HAND",
    "price": 3,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1156,11 +1998,12 @@
    "item": "ITEM_TM_X_SCISSOR",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1168,11 +2011,12 @@
    "item": "ITEM_TM_U_TURN",
    "price": 8,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1180,11 +2024,12 @@
    "item": "ITEM_TM_EARTH_POWER",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1192,11 +2037,12 @@
    "item": "ITEM_TM_DEFOG",
    "price": 5,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1204,11 +2050,12 @@
    "item": "ITEM_TM_AURA_SPHERE",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1216,11 +2063,12 @@
    "item": "ITEM_TM_SKILL_SWAP",
    "price": 4,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1228,11 +2076,12 @@
    "item": "ITEM_TM_SHADOW_BALL",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1240,11 +2089,12 @@
    "item": "ITEM_TM_LIFE_DEW",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1252,11 +2102,12 @@
    "item": "ITEM_TM_HEAT_CRASH",
    "price": 4,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1264,11 +2115,12 @@
    "item": "ITEM_TM_HEAVY_SLAM",
    "price": 4,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1276,11 +2128,12 @@
    "item": "ITEM_TM_SEED_BOMB",
    "price": 5,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1288,11 +2141,12 @@
    "item": "ITEM_TM_ENERGY_BALL",
    "price": 5,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1300,11 +2154,12 @@
    "item": "ITEM_TM_TRI_ATTACK",
    "price": 5,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1312,11 +2167,12 @@
    "item": "ITEM_TM_FLAMETHROWER",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1324,11 +2180,12 @@
    "item": "ITEM_TM_THUNDERBOLT",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1336,11 +2193,12 @@
    "item": "ITEM_TM_ICE_BEAM",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1348,11 +2206,12 @@
    "item": "ITEM_TM_PSYCHIC_FANGS",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1360,11 +2219,12 @@
    "item": "ITEM_TM_PSYSHOCK",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1372,11 +2232,12 @@
    "item": "ITEM_TM_HARD_PRESS",
    "price": 4,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1384,11 +2245,12 @@
    "item": "ITEM_TM_SLUDGE_BOMB",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1396,11 +2258,12 @@
    "item": "ITEM_TM_DRAGON_CLAW",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1408,11 +2271,12 @@
    "item": "ITEM_TM_DRAGON_PULSE",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1420,11 +2284,12 @@
    "item": "ITEM_TM_PLAY_ROUGH",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1432,11 +2297,12 @@
    "item": "ITEM_TM_MOONBLAST",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1444,11 +2310,12 @@
    "item": "ITEM_TM_DAZZLING_GLEAM",
    "price": 4,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1456,11 +2323,12 @@
    "item": "ITEM_TM_WILL_O_WISP",
    "price": 5,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1468,11 +2336,12 @@
    "item": "ITEM_TM_LIQUIDATION",
    "price": 4,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1480,11 +2349,12 @@
    "item": "ITEM_TM_HYPER_VOICE",
    "price": 4,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1492,11 +2362,12 @@
    "item": "ITEM_TM_BODY_SLAM",
    "price": 4,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1504,11 +2375,12 @@
    "item": "ITEM_TM_SCALD",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1516,11 +2388,12 @@
    "item": "ITEM_TM_MUDDY_WATER",
    "price": 4,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1528,11 +2401,12 @@
    "item": "ITEM_TM_SCORCHING_SANDS",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1540,11 +2414,12 @@
    "item": "ITEM_TM_BODY_PRESS",
    "price": 6,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1552,11 +2427,12 @@
    "item": "ITEM_TM_FOCUS_BLAST",
    "price": 8,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1564,11 +2440,12 @@
    "item": "ITEM_TM_FACADE",
    "price": 8,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1576,11 +2453,12 @@
    "item": "ITEM_TM_EXPLOSION",
    "price": 10,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1588,11 +2466,12 @@
    "item": "ITEM_TM_MISTY_EXPLOSION",
    "price": 10,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1600,11 +2479,12 @@
    "item": "ITEM_TM_TAUNT",
    "price": 8,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1612,11 +2492,12 @@
    "item": "ITEM_TM_POLTERGEIST",
    "price": 8,
    "shop": "tm",
+   "category": "TMs",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1624,11 +2505,12 @@
    "item": "ITEM_FERALIGITE",
    "price": 2,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1636,11 +2518,12 @@
    "item": "ITEM_AMPHAROSITE",
    "price": 2,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1648,11 +2531,12 @@
    "item": "ITEM_CLEFABLITE",
    "price": 2,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1660,11 +2544,12 @@
    "item": "ITEM_ALTARIANITE",
    "price": 2,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1672,11 +2557,12 @@
    "item": "ITEM_MANECTITE",
    "price": 2,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1684,11 +2570,12 @@
    "item": "ITEM_AGGRONITE",
    "price": 2,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1696,11 +2583,12 @@
    "item": "ITEM_EXCADRITE",
    "price": 2,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1708,11 +2596,12 @@
    "item": "ITEM_MAWILITE",
    "price": 2,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1720,11 +2609,12 @@
    "item": "ITEM_MEDICHAMITE",
    "price": 2,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1732,11 +2622,12 @@
    "item": "ITEM_LOPUNNITE",
    "price": 2,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1744,11 +2635,12 @@
    "item": "ITEM_SABLENITE",
    "price": 2,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1756,11 +2648,12 @@
    "item": "ITEM_ABSOLITE_Z",
    "price": 5,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1768,11 +2661,12 @@
    "item": "ITEM_GARCHOMPITE_Z",
    "price": 5,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1780,11 +2674,12 @@
    "item": "ITEM_LUCARIONITE_Z",
    "price": 5,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1792,11 +2687,12 @@
    "item": "ITEM_LUCARIONITE",
    "price": 5,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1804,11 +2700,12 @@
    "item": "ITEM_BAXCALIBRITE",
    "price": 5,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1816,11 +2713,12 @@
    "item": "ITEM_SALAMENCITE",
    "price": 5,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   },
@@ -1828,21 +2726,114 @@
    "item": "ITEM_METAGROSSITE",
    "price": 5,
    "shop": "mega",
+   "category": "Mega Stones",
    "oneCopy": false,
    "restock": false,
-   "importFlag": null,
-   "discountedPrice": null,
-   "discountFlag": null,
+   "maps": [
+    "CeladonCity_GameCorner_PrizeRoom_Frlg"
+   ],
    "kind": "prize",
    "note": null
   }
  ],
- "prizeCount": 90,
+ "prizeCount": 108,
+ "importer": {
+  "script": "data/scripts/the_importer.inc",
+  "entry": "TheImporter_EventScript_Main",
+  "stalls": [
+   {
+    "map": "CeladonCity_GameCorner_PrizeRoom_Frlg",
+    "mapConstant": "MAP_CELADON_CITY_GAME_CORNER_PRIZE_ROOM",
+    "x": 4,
+    "y": 2,
+    "localId": null,
+    "hideFlag": null,
+    "badge": null,
+    "badgeFlag": null
+   },
+   {
+    "map": "IndigoPlateau_PokemonCenter_1F_Frlg",
+    "mapConstant": "MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F",
+    "x": 21,
+    "y": 10,
+    "localId": "INDIGOPLATEAUCONSUMABLES",
+    "hideFlag": null,
+    "badge": null,
+    "badgeFlag": null
+   },
+   {
+    "map": "TrainerTower_Lobby_Frlg",
+    "mapConstant": "MAP_TRAINER_TOWER_LOBBY",
+    "x": 13,
+    "y": 9,
+    "localId": "TRAINERTOWERBOTTLECAPCONSUMABLE",
+    "hideFlag": null,
+    "badge": null,
+    "badgeFlag": null
+   },
+   {
+    "map": "VermilionCity_Frlg",
+    "mapConstant": "MAP_VERMILION_CITY",
+    "x": 22,
+    "y": 28,
+    "localId": "LOCALID_THE_IMPORTER",
+    "hideFlag": "FLAG_HIDE_VERMILION_THE_IMPORTER",
+    "badge": 2,
+    "badgeFlag": "FLAG_BADGE02_GET"
+   }
+  ],
+  "lists": [
+   {
+    "category": "Gems",
+    "label": "TheImporter_EventScript_Gems",
+    "menuValue": 0,
+    "guards": [],
+    "rows": 18
+   },
+   {
+    "category": "Battle items",
+    "label": "TheImporter_EventScript_BattleItems",
+    "menuValue": 1,
+    "guards": [],
+    "rows": 8
+   },
+   {
+    "category": "Berries",
+    "label": "TheImporter_EventScript_Berries",
+    "menuValue": 2,
+    "guards": [
+     {
+      "flag": "FLAG_BADGE03_GET",
+      "set": true
+     }
+    ],
+    "rows": 13
+   },
+   {
+    "category": "Exchange item",
+    "label": "TheImporter_EventScript_Set1Slot",
+    "menuValue": 4,
+    "guards": [
+     {
+      "flag": "FLAG_SET1_SECOND_SLOT_BOUGHT",
+      "set": false
+     },
+     {
+      "special": "ItemExchangeSet1_CountOwned",
+      "not": 0
+     }
+    ],
+    "rows": 1
+   }
+  ],
+  "stockCount": 40
+ },
  "cheapestPrize": 1,
  "dearestPrize": 10,
  "notes": [
   "Bottle caps are the hack's currency, not just Hyper Training fodder.",
   "The supply is finite: there are no marts that stock them.",
-  "The Early Importer sells each battle item once (single-use ones restock); buying hides its world pickup."
+  "The Importer keeps one shared stock at every stall: Gems, Seeds and Mirror Herb any number; Red Card, Room Service and Shed Shell one copy (buying Red Card or Room Service hides its world pickup); Berries open by badge; a second Item Exchange Set 1 item once you own a first.",
+  "The Game Corner prize room sells TMs and Mega Stones."
  ]
 }

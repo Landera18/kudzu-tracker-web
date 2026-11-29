@@ -30213,7 +30213,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 190,
+     "line": 216,
      "script": "PowerPlant_EventScript_Ariana",
      "file": "data/maps/PowerPlant_Frlg/scripts.inc"
     },
@@ -30224,7 +30224,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 263,
+     "line": 289,
      "script": "PowerPlant_EventScript_RocketsBattle",
      "file": "data/maps/PowerPlant_Frlg/scripts.inc"
     },
@@ -30235,7 +30235,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 279,
+     "line": 305,
      "script": "PowerPlant_EventScript_RocketsBattle",
      "file": "data/maps/PowerPlant_Frlg/scripts.inc"
     },
@@ -30246,7 +30246,7 @@
      ],
      "partner": null,
      "command": "trainerbattle_no_intro",
-     "line": 295,
+     "line": 321,
      "script": "PowerPlant_EventScript_RocketsBattle",
      "file": "data/maps/PowerPlant_Frlg/scripts.inc"
     }
@@ -63796,7 +63796,7 @@
    "allowEscaping": false,
    "allowRunning": true,
    "showMapName": false,
-   "floorNumber": null
+   "floorNumber": 0
   },
   {
    "folder": "TrainerHill_Roof",

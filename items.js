@@ -72,13 +72,35 @@ function itemIndex() {
     for (const c of r.possibleItems || []) add(c, Object.assign({}, base, { choice: true }));
     for (const s of r.stock || []) add(s.item, Object.assign({}, base, { price: s.price, flagId: null }));
   }
-  // Bottle-cap prizes are bought in the Celadon prize room.
-  const prizeRoom = 'CeladonCity_GameCorner_PrizeRoom_Frlg';
-  for (const p of (D.bottlecaps && D.bottlecaps.prizes) || []) {
-    add(p.item, Object.assign({
-      id: `prize:${p.item}`, kind: 'prize', flagId: null, flag: null, renewable: !p.oneCopy,
-      quantity: 1, note: p.note || null, gate: [], choice: false, caps: p.price,
-    }, placeOf(prizeRoom)));
+  // Bottle-cap prizes: the prize room's TMs and Mega Stones, and The Importer's
+  // stock at whichever of his stalls opens first. A badge (the stall's or the
+  // item's own) opens it in the split after that leader's.
+  const B = D.bottlecaps || {};
+  const stallBadge = {};
+  for (const s of (B.importer && B.importer.stalls) || []) stallBadge[s.map] = s.badge || 0;
+  const openSplit = (badge) => {
+    const s = badge && typeof badgeSplit === 'function' ? badgeSplit(badge) : null;
+    const splits = D.progression?.splits || [];
+    return s ? splits.find((x) => x.index === s.index + 1) || null : null;
+  };
+  for (const p of B.prizes || []) {
+    let best = null;
+    for (const folder of p.maps || ['CeladonCity_GameCorner_PrizeRoom_Frlg']) {
+      const place = placeOf(folder);
+      const gate = openSplit(Math.max(p.badge || 0, stallBadge[folder] || 0));
+      if (gate && gate.index > place.splitIndex) {
+        Object.assign(place, { splitIndex: gate.index, splitId: gate.id, splitLabel: gate.label });
+      }
+      if (!best || place.splitIndex < best.splitIndex) best = place;
+    }
+    const src = Object.assign({
+      id: `prize:${p.item || 'SET1_SLOT'}`, kind: 'prize', flagId: null, flag: null,
+      renewable: !p.oneCopy, quantity: 1, note: p.note || null, gate: [], choice: false,
+      caps: p.price, shop: p.shop,
+    }, best);
+    if (p.shop === 'importer') src.label = `The Importer, ${best.label}`;
+    if (p.item) add(p.item, src);
+    for (const c of p.possibleItems || []) add(c.item, Object.assign({}, src, { choice: true }));
   }
   for (const list of Object.values(sources)) {
     list.sort((a, b) => a.splitIndex - b.splitIndex || a.locationIndex - b.locationIndex

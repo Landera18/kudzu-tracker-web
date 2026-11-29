@@ -54612,10 +54612,6 @@
   "SPECIES_DUOSION": {
    "levelUp": [
     {
-     "level": 0,
-     "move": "MOVE_RECOVER"
-    },
-    {
      "level": 1,
      "move": "MOVE_CONFUSION"
     },
@@ -54638,6 +54634,10 @@
     {
      "level": 24,
      "move": "MOVE_REFLECT"
+    },
+    {
+     "level": 26,
+     "move": "MOVE_RECOVER"
     },
     {
      "level": 30,
@@ -57994,6 +57994,10 @@
     {
      "level": 13,
      "move": "MOVE_PSYBEAM"
+    },
+    {
+     "level": 18,
+     "move": "MOVE_REFLECT"
     },
     {
      "level": 24,
@@ -79236,10 +79240,6 @@
   "SPECIES_GRAVELER_ALOLA": {
    "levelUp": [
     {
-     "level": 0,
-     "move": "MOVE_SELF_DESTRUCT"
-    },
-    {
      "level": 1,
      "move": "MOVE_TACKLE"
     },
@@ -79274,6 +79274,10 @@
     {
      "level": 20,
      "move": "MOVE_BULLDOZE"
+    },
+    {
+     "level": 24,
+     "move": "MOVE_SELF_DESTRUCT"
     },
     {
      "level": 28,
@@ -95723,6 +95727,10 @@
      "move": "MOVE_ASSURANCE"
     },
     {
+     "level": 18,
+     "move": "MOVE_WILL_O_WISP"
+    },
+    {
      "level": 20,
      "move": "MOVE_SLUDGE"
     },
@@ -95733,10 +95741,6 @@
     {
      "level": 28,
      "move": "MOVE_SELF_DESTRUCT"
-    },
-    {
-     "level": 33,
-     "move": "MOVE_WILL_O_WISP"
     },
     {
      "level": 38,
@@ -134039,7 +134043,7 @@
      "move": "MOVE_WHIRLWIND"
     },
     {
-     "level": 22,
+     "level": 20,
      "move": "MOVE_FEATHER_DANCE"
     },
     {
@@ -134283,7 +134287,7 @@
      "move": "MOVE_WING_ATTACK"
     },
     {
-     "level": 22,
+     "level": 20,
      "move": "MOVE_FEATHER_DANCE"
     },
     {
@@ -152520,7 +152524,7 @@
      "move": "MOVE_TORMENT"
     },
     {
-     "level": 21,
+     "level": 20,
      "move": "MOVE_DIG"
     },
     {

@@ -313,7 +313,7 @@
                 if (pl.vol.futureSight) adj(-SC.FIRST_TURN_HAZARD_HIGH, "Future Sight already pending");
                 else adj(SC.BASE_STATUS, "Future Sight (+6, Null)");
                 break;
-            case "TELEPORT": adj(SC.WORST, "Teleport"); break;
+            case "TELEPORT": if (ctx.opts.aiLastMon) adj(SC.WORST, "last mon"); break; // status pivot; only useless with nobody to switch to
             case "FIRST_TURN_ONLY":
                 if (!ctx.opts.firstTurn) adj(SC.WORST, "not first turn");
                 if (hold(ai) === "CHOICE_BAND" || hold(ai) === "CHOICE_SCARF" || hold(ai) === "CHOICE_SPECS" || ai.ability === "Gorilla Tactics") adj(SC.AWFUL, "Fake Out with choice lock");
@@ -864,7 +864,7 @@
                 H.increaseSleepScore(ctx, rng, m, function (v, label) { adj(v, label + " (Yawn effect, counted again)"); });
                 break;
             case "ABSORB": case "DREAM_EATER": break; // Null: +6 in compareDamagingMoves at half HP or less
-            case "AQUA_RING": if (hold(ai) === "BIG_ROOT") adj(SC.DECENT, "Aqua Ring + Big Root"); break;
+            case "AQUA_RING": adj(ai.hpPct > 50 ? SC.BASE_STATUS : SC.WEAK, "Aqua Ring (above half HP: +6)"); if (hold(ai) === "BIG_ROOT") adj(SC.WEAK, "Big Root"); break;
             case "STRENGTH_SAP": {
                 var atkStat = Math.floor(pl.mon.rawStats.atk * H.STAT_STAGE_RATIO[stage(pl, "atk")][0] / H.STAT_STAGE_RATIO[stage(pl, "atk")][1]);
                 if (H.shouldRecover(ctx, rng, m, Math.floor(atkStat * 100 / ai.maxHp))) { adj(SC.GOOD_STATUS, "Strength Sap heals enough"); if (hold(ai) === "BIG_ROOT") adj(SC.WEAK, "Big Root"); }
@@ -909,8 +909,8 @@
                 break;
             case "ATTACK_DOWN": case "ATTACK_DOWN_2": statDownStatusMove(ctx, rng, "atk", adj, "lower Attack"); break;
             case "DEFENSE_DOWN": case "DEFENSE_DOWN_2": statDownStatusMove(ctx, rng, "def", adj, "lower Defense"); break;
-            case "SPEED_DOWN": case "SPEED_DOWN_2": statDownStatusMove(ctx, rng, "spe", adj, "lower Speed"); break;
-            case "SPECIAL_ATTACK_DOWN": case "SPECIAL_ATTACK_DOWN_2": statDownStatusMove(ctx, rng, "spa", adj, "lower Sp. Atk"); break;
+            case "SPEED_DOWN": case "SPEED_DOWN_2": case "TAR_SHOT": statDownStatusMove(ctx, rng, "spe", adj, "lower Speed"); break;
+            case "SPECIAL_ATTACK_DOWN": case "SPECIAL_ATTACK_DOWN_2": case "CAPTIVATE": statDownStatusMove(ctx, rng, "spa", adj, "lower Sp. Atk"); break;
             case "SPECIAL_DEFENSE_DOWN": case "SPECIAL_DEFENSE_DOWN_2": statDownStatusMove(ctx, rng, "spd", adj, "lower Sp. Def"); break;
             case "ACCURACY_DOWN": case "ACCURACY_DOWN_2": statDownStatusMove(ctx, rng, "acc", adj, "lower accuracy"); break;
             case "EVASION_DOWN": case "EVASION_DOWN_2": statDownStatusMove(ctx, rng, "eva", adj, "lower evasion"); break;
@@ -951,10 +951,10 @@
                 adj(H.tryToClearStats(ctx), "clears foe boosts");
                 break;
             case "CONVERSION":
-                if (movesOf(ai).length && !hasType(ai, H.moveType(movesOf(ai)[0]))) { adj(SC.WEAK, "Conversion"); if (ai.ability === "Adaptability") adj(SC.WEAK, "Adaptability"); }
+                if (movesOf(ai).length && !hasType(ai, H.moveType(movesOf(ai)[0]))) { adj(SC.BASE_STATUS, "Conversion"); if (ai.ability === "Adaptability") adj(SC.WEAK, "Adaptability"); }
                 break;
             case "SWALLOW":
-                if (ai.vol.stockpile) { var hp = [0, 25, 50, 100][Math.min(3, ai.vol.stockpile)]; if (H.shouldRecover(ctx, rng, m, hp)) adj(SC.DECENT, "Swallow heals"); }
+                if (ai.vol.stockpile) { var hp = [0, 25, 50, 100][Math.min(3, ai.vol.stockpile)]; adj(H.shouldRecover(ctx, rng, m, hp) ? SC.GOOD_STATUS : SC.DEFAULT_STATUS, "Swallow (scored like recovery)"); }
                 break;
             // Run & Bun recovery: +7 when it should heal, +5 otherwise
             case "RESTORE_HP": case "SOFTBOILED": case "ROOST":
@@ -1057,8 +1057,8 @@
             }
             case "SLEEP_TALK": case "SNORE": if (!H.isWakeupTurn(ai) && ai.status === "slp") adj(15, "usable while asleep (Null)"); break;
             case "LOCK_ON":
-                if (H.hasMoveEffect(ai, "OHKO")) adj(SC.GOOD, "Lock-On for OHKO");
-                else if (H.hasMoveWithLowAccuracy(ctx, 85, true)) adj(SC.GOOD, "Lock-On for inaccurate move");
+                if (H.hasMoveEffect(ai, "OHKO")) adj(SC.BASE_STATUS, "Lock-On for OHKO");
+                else if (H.hasMoveWithLowAccuracy(ctx, 85, true)) adj(SC.BASE_STATUS, "Lock-On for inaccurate move");
                 break;
             case "DESTINY_BOND":
                 // Run & Bun: faster and about to faint +7 (81%) / +6; slower +5 or +6 (50%)
@@ -1069,7 +1069,7 @@
                 break;
             case "WISH": case "HEAL_BELL": if (H.shouldUseWishAromatherapy(ctx, m)) adj(SC.BASE_STATUS, "team support"); break;
             case "PURIFY":
-                if (pl.status) { if (H.shouldCureTargetStatus(ctx)) adj(SC.GOOD, "Purify"); if (H.shouldRecover(ctx, rng, m, 50)) adj(SC.WEAK, "Purify heal"); }
+                if (pl.status) { if (H.shouldCureTargetStatus(ctx)) adj(SC.BASE_STATUS, "Purify"); if (H.shouldRecover(ctx, rng, m, 50)) adj(SC.WEAK, "Purify heal"); }
                 break;
             case "CURSE":
                 if (hasType(ai, "Ghost")) adj(SC.BASE_STATUS, "Ghost Curse");
@@ -1113,9 +1113,9 @@
                 break;
             case "FORESIGHT":
                 if (ai.ability === "Scrappy" || ai.ability === "Mind's Eye") break;
-                if (stage(pl, "eva") > 6 || (hasType(pl, "Ghost") && (H.hasMoveWithType(ai, "Normal") || H.hasMoveWithType(ai, "Fighting")))) adj(SC.DECENT, "Foresight");
+                if (stage(pl, "eva") > 6 || (hasType(pl, "Ghost") && (H.hasMoveWithType(ai, "Normal") || H.hasMoveWithType(ai, "Fighting")))) adj(SC.BASE_STATUS, "Foresight");
                 break;
-            case "MIRACLE_EYE": if (stage(pl, "eva") > 6 || (hasType(pl, "Dark") && H.hasMoveWithType(ai, "Psychic"))) adj(SC.DECENT, "Miracle Eye"); break;
+            case "MIRACLE_EYE": if (stage(pl, "eva") > 6 || (hasType(pl, "Dark") && H.hasMoveWithType(ai, "Psychic"))) adj(SC.BASE_STATUS, "Miracle Eye"); break;
             case "PERISH_SONG": if (H.isTrapped(ctx)) adj(SC.BASE_STATUS, "Perish Song on a trapped foe"); break;
             case "NIGHTMARE": adj(SC.BASE_STATUS, "Nightmare"); break; // CheckBadMove rules out a target that isn't asleep
             case "WEATHER": if (H.weatherScore(ctx, m) > 0) adj(SC.BASE_STATUS, "weather worth setting"); break;
@@ -1185,11 +1185,14 @@
                 break;
             case "SAFEGUARD": if (!H.terrainAffected(ai, field, "Misty")) adj(SC.DECENT, "Safeguard"); break;
             case "COURT_CHANGE":
-                if (pl.side.isReflect || pl.side.isLightScreen || pl.side.isAuroraVeil || pl.side.isTailwind) adj(SC.WEAK, "steal foe's screens");
-                if (anyHazards(ai.side) && !ctx.opts.aiLastMon) adj(SC.DECENT, "swap hazards over");
+                // Kudzu: +6 when the swap gains something, +1 for each further reason (was +1 / +2, never chosen)
+                var courtReasons = 0;
+                if (pl.side.isReflect || pl.side.isLightScreen || pl.side.isAuroraVeil || pl.side.isTailwind) courtReasons++;
+                if (anyHazards(ai.side) && !ctx.opts.aiLastMon) courtReasons++;
+                if (courtReasons) adj(SC.BASE_STATUS + courtReasons - 1, "Court Change gains something");
                 break;
             case "DEFOG":
-                if ((anyHazards(ai.side) && !ctx.opts.aiLastMon) || pl.side.isReflect || pl.side.isLightScreen || pl.side.isAuroraVeil) adj(SC.GOOD, "Defog clears something");
+                if ((anyHazards(ai.side) && !ctx.opts.aiLastMon) || pl.side.isReflect || pl.side.isLightScreen || pl.side.isAuroraVeil) adj(SC.BASE_STATUS, "Defog clears something");
                 else if (!anyHazards(pl.side) || ctx.opts.playerLastMon) adj(H.statDownScore(ctx, "eva"), "Defog evasion drop");
                 break;
             case "CHARGE":
@@ -1220,15 +1223,25 @@
             case "CORROSIVE_GAS":
                 if (pl.item && pl.ability !== "Sticky Hold") {
                     var h = hold(pl);
-                    if (h === "IRON_BALL") { if (H.hasMoveEffect(pl, "FLING")) adj(SC.DECENT, "Knock Off Iron Ball"); }
-                    else if (h !== "LAGGING_TAIL" && h !== "STICKY_BARB") adj(SC.DECENT, "removes foe's item");
+                    if (h === "IRON_BALL") { if (H.hasMoveEffect(pl, "FLING")) adj(SC.BASE_STATUS, "Knock Off Iron Ball"); }
+                    else if (h !== "LAGGING_TAIL" && h !== "STICKY_BARB") adj(SC.BASE_STATUS, "removes foe's item");
                 }
                 break;
-            case "INGRAIN": adj(SC.WEAK, "Ingrain"); if (hold(ai) === "BIG_ROOT") adj(SC.GOOD, "Ingrain + Big Root"); break;
-            case "MAGIC_COAT": if (predicted && flag(predicted, "magicCoatAffected")) adj(SC.GOOD, "bounce the foe's move"); break;
-            case "RECYCLE": if (ai.vol.usedItem) adj(SC.WEAK, "Recycle"); break;
+            case "INGRAIN": adj(ai.hpPct > 50 ? SC.BASE_STATUS : SC.WEAK, "Ingrain (above half HP: +6)"); if (hold(ai) === "BIG_ROOT") adj(SC.WEAK, "Big Root"); break;
+            case "HEALING_WISH": case "LUNAR_DANCE": if (!ctx.opts.aiLastMon) adj(H.explosionMementoHPScore(ctx, rng), "sacrifice: Explosion / Memento HP table"); break;
+            case "GRUDGE": if (H.aiIsFaster(ctx, m, null, true) && H.canTargetFaintAi(ctx)) adj(SC.BASE_STATUS, "Grudge: faster and about to faint"); break;
+            case "SPICY_EXTRACT": if (H.hasMoveWithCategory(ai, "Physical")) adj(SC.BASE_STATUS, "Spicy Extract: -2 Defense for our physical attacks"); break;
+            case "MAGIC_COAT": if (predicted && flag(predicted, "magicCoatAffected")) adj(SC.BASE_STATUS, "bounce the foe's move"); break;
+            case "RECYCLE":
+                // Kudzu: +6 for an item worth getting back (sRecycleEncouragedItems), +5 for any other
+                if (ai.vol.usedItem) {
+                    var recycleGood = ["Chesto Berry", "Lum Berry", "Starf Berry", "Sitrus Berry", "Micle Berry", "Custap Berry", "Mental Herb", "Focus Sash", "Salac Berry", "Liechi Berry", "Aguav Berry", "Figy Berry", "Iapapa Berry", "Mago Berry", "Wiki Berry", "Power Herb", "Berry Juice", "Weakness Policy", "Blunder Policy", "Kee Berry", "Maranga Berry", "Ganlon Berry", "Petaya Berry", "Apicot Berry", "Lansat Berry"];
+                    var recycleKnown = typeof ai.vol.usedItem === "string";
+                    adj(!recycleKnown || recycleGood.indexOf(ai.vol.usedItem) >= 0 ? SC.BASE_STATUS : SC.DEFAULT_STATUS, "Recycle");
+                }
+                break;
             case "IMPRISON":
-                if (predicted && H.hasMoveNamed(ai, predicted.name)) adj(SC.DECENT, "Imprison shared move");
+                if (predicted && H.hasMoveNamed(ai, predicted.name)) adj(SC.BASE_STATUS, "Imprison shared move");
                 else if (!ctx.opts.firstTurn) adj(SC.WEAK, "Imprison");
                 break;
             case "REFRESH": if (H.statusIs(ai, ["psn", "tox", "brn", "par"]) && H.shouldCureOwnStatus(ai)) adj(SC.BASE_STATUS, "Refresh"); break;
@@ -1238,7 +1251,7 @@
                 else if (ai.status === "par") H.increaseParalyzeScore(ctx, rng, m, adj);
                 else if (ai.status === "slp") H.increaseSleepScore(ctx, rng, m, adj);
                 break;
-            case "SNATCH": if (predicted && flag(predicted, "snatchAffected")) adj(SC.GOOD, "Snatch"); break;
+            case "SNATCH": if (predicted && flag(predicted, "snatchAffected")) adj(SC.BASE_STATUS, "Snatch"); break;
             case "MUD_SPORT": if (!H.hasMoveWithType(ai, "Electric") && H.hasMoveWithType(pl, "Electric")) adj(SC.BASE_STATUS, "Mud Sport"); break;
             case "WATER_SPORT": if (!H.hasMoveWithType(ai, "Fire") && H.hasMoveWithType(pl, "Fire")) adj(SC.BASE_STATUS, "Water Sport"); break;
             case "TICKLE": {
@@ -1247,6 +1260,14 @@
                 statDownStatusMove(ctx, rng, "atk", function (v) { tickleAtk += v; }, "");
                 statDownStatusMove(ctx, rng, "def", function (v) { tickleDef += v; }, "");
                 adj(Math.max(tickleAtk, tickleDef), "lower Attack and Defense");
+                break;
+            }
+            case "VENOM_DRENCH": case "NOBLE_ROAR": {
+                // Kudzu: scored like Tickle (had no score at all)
+                var roarAtk = 0, roarSpa = 0;
+                statDownStatusMove(ctx, rng, "atk", function (v) { roarAtk += v; }, "");
+                statDownStatusMove(ctx, rng, "spa", function (v) { roarSpa += v; }, "");
+                adj(Math.max(roarAtk, roarSpa), "lower Attack and Sp. Atk");
                 break;
             }
             case "COSMIC_POWER":
@@ -1296,19 +1317,19 @@
                 adj(H.offensiveSetupScore(ctx, rng, true, false), "offensive setup");
                 break;
             case "GUARD_SWAP":
-                if ((stage(pl, "def") > stage(ai, "def") && stage(pl, "spd") >= stage(ai, "spd")) || (stage(pl, "spd") > stage(ai, "spd") && stage(pl, "def") >= stage(ai, "def"))) adj(SC.DECENT, "Guard Swap");
+                if ((stage(pl, "def") > stage(ai, "def") && stage(pl, "spd") >= stage(ai, "spd")) || (stage(pl, "spd") > stage(ai, "spd") && stage(pl, "def") >= stage(ai, "def"))) adj(SC.BASE_STATUS, "Guard Swap");
                 break;
             case "POWER_SWAP":
-                if ((stage(pl, "atk") > stage(ai, "atk") && stage(pl, "spa") >= stage(ai, "spa")) || (stage(pl, "spa") > stage(ai, "spa") && stage(pl, "atk") >= stage(ai, "atk"))) adj(SC.DECENT, "Power Swap");
+                if ((stage(pl, "atk") > stage(ai, "atk") && stage(pl, "spa") >= stage(ai, "spa")) || (stage(pl, "spa") > stage(ai, "spa") && stage(pl, "atk") >= stage(ai, "atk"))) adj(SC.BASE_STATUS, "Power Swap");
                 break;
             case "POWER_TRICK": if (!ai.vol.powerTrick && ai.mon.rawStats.def > ai.mon.rawStats.atk && H.hasMoveWithCategory(ai, "Physical")) adj(SC.BASE_STATUS, "Power Trick"); break;
             case "HEART_SWAP": {
                 var higher = false, ok = true;
                 H.STAT_NAMES.forEach(function (s) { if (!ok) return; if ((pl.boosts[s] || 0) < (ai.boosts[s] || 0)) ok = false; if ((pl.boosts[s] || 0) > (ai.boosts[s] || 0)) higher = true; });
-                if (ok && higher) adj(SC.DECENT, "Heart Swap");
+                if (ok && higher) adj(SC.BASE_STATUS, "Heart Swap");
                 break;
             }
-            case "SPEED_SWAP": if (pl.speed > ai.speed) adj(SC.DECENT, "Speed Swap"); break;
+            case "SPEED_SWAP": if (pl.speed > ai.speed) adj(SC.BASE_STATUS, "Speed Swap"); break;
             case "GUARD_SPLIT": {
                 var nd = (ai.mon.rawStats.def + pl.mon.rawStats.def) * 50, nsd = (ai.mon.rawStats.spd + pl.mon.rawStats.spd) * 50;
                 if (nd > ai.mon.rawStats.def * 200 || nsd > ai.mon.rawStats.spd * 200 || nd < pl.mon.rawStats.def * 50 || nsd < pl.mon.rawStats.spd * 50) adj(SC.GOOD, "Guard Split");
@@ -1337,44 +1358,44 @@
                 if (field.trickRoom) break;
                 adj(ai.speed < pl.speed ? SC.PERFECT : SC.DEFAULT_STATUS, ai.speed < pl.speed ? "Trick Room while slower" : "Trick Room while faster");
                 break;
-            case "MAGIC_ROOM": adj(SC.WEAK, "Magic Room"); if (hold(ai) === "NONE" && hold(pl) !== "NONE") adj(SC.WEAK, "foe loses item"); break;
+            case "MAGIC_ROOM": if (hold(ai) === "NONE" && hold(pl) !== "NONE") adj(SC.BASE_STATUS, "Magic Room: only the foe loses an item"); else adj(SC.WEAK, "Magic Room"); break;
             case "WONDER_ROOM":
-                if ((H.hasMoveWithCategory(pl, "Physical") && ai.mon.rawStats.def < ai.mon.rawStats.spd) || (H.hasMoveWithCategory(pl, "Special") && ai.mon.rawStats.spd < ai.mon.rawStats.def)) adj(SC.DECENT, "Wonder Room");
+                if ((H.hasMoveWithCategory(pl, "Physical") && ai.mon.rawStats.def < ai.mon.rawStats.spd) || (H.hasMoveWithCategory(pl, "Special") && ai.mon.rawStats.spd < ai.mon.rawStats.def)) adj(SC.BASE_STATUS, "Wonder Room");
                 break;
             case "GRAVITY":
                 if (!(field.gravity || H.shouldClearFieldStatus(ctx, "Gravity"))) {
                     if (H.hasSleepMoveWithLowAccuracy(ctx)) H.increaseSleepScore(ctx, rng, m, adj);
                     if (H.hasMoveWithLowAccuracy(ctx, 90, true)) adj(SC.WEAK, "Gravity accuracy");
-                    if (H.shouldSetFieldStatus(ctx, "Gravity")) adj(SC.DECENT, "Gravity helps");
+                    if (H.shouldSetFieldStatus(ctx, "Gravity")) adj(SC.BASE_STATUS, "Gravity helps");
                 }
                 break;
-            case "ION_DELUGE": if (has(["Volt Absorb", "Motor Drive", "Lightning Rod"], ai.ability) && predicted && H.moveType(predicted) === "Normal") adj(SC.DECENT, "Ion Deluge"); break;
-            case "EMBARGO": if (hold(pl) !== "NONE") adj(SC.DECENT, "Embargo"); break;
-            case "POWDER": if (predicted && !isStatus(predicted) && H.moveType(predicted) === "Fire") adj(SC.DECENT, "Powder"); break;
-            case "TELEKINESIS": if (H.hasMoveWithLowAccuracy(ctx, 90, false) || !H.isGrounded(pl, field)) adj(SC.DECENT, "Telekinesis"); break;
+            case "ION_DELUGE": if (has(["Volt Absorb", "Motor Drive", "Lightning Rod"], ai.ability) && predicted && H.moveType(predicted) === "Normal") adj(SC.BASE_STATUS, "Ion Deluge"); break;
+            case "EMBARGO": if (hold(pl) !== "NONE") adj(SC.BASE_STATUS, "Embargo"); break;
+            case "POWDER": if (predicted && !isStatus(predicted) && H.moveType(predicted) === "Fire") adj(SC.BASE_STATUS, "Powder"); break;
+            case "TELEKINESIS": if (H.hasMoveWithLowAccuracy(ctx, 90, false) || !H.isGrounded(pl, field)) adj(SC.BASE_STATUS, "Telekinesis"); break;
             case "HEAL_BLOCK":
-                if (H.aiIsFaster(ctx, m, null, true) && predicted && H.isHealing(predicted)) adj(SC.DECENT, "cancel foe's heal");
-                else if (H.hasHealingEffect(pl) || hold(pl) === "LEFTOVERS" || (hold(pl) === "BLACK_SLUDGE" && hasType(pl, "Poison"))) adj(SC.DECENT, "Heal Block");
+                if (H.aiIsFaster(ctx, m, null, true) && predicted && H.isHealing(predicted)) adj(SC.BASE_STATUS, "cancel foe's heal");
+                else if (H.hasHealingEffect(pl) || hold(pl) === "LEFTOVERS" || (hold(pl) === "BLACK_SLUDGE" && hasType(pl, "Poison"))) adj(SC.BASE_STATUS, "Heal Block");
                 break;
             case "SOAK": if (H.hasMoveWithType(ai, "Electric") || H.hasMoveWithType(ai, "Grass")) adj(SC.BASE_STATUS, "Soak for coverage"); break;
             case "THIRD_TYPE": if (pl.ability === "Wonder Guard") adj(SC.BASE_STATUS, "Third type vs Wonder Guard"); break;
-            case "ELECTRIFY": if (predicted && has(["Volt Absorb", "Motor Drive", "Lightning Rod"], ai.ability)) adj(SC.DECENT, "Electrify"); break;
-            case "TOPSY_TURVY": if (H.countPositive(pl) > H.countNegative(pl)) adj(SC.DECENT, "Topsy-Turvy"); break;
-            case "FAIRY_LOCK": if (H.shouldTrap(ctx, false)) adj(SC.BEST, "Fairy Lock"); break;
+            case "ELECTRIFY": if (predicted && has(["Volt Absorb", "Motor Drive", "Lightning Rod"], ai.ability)) adj(SC.BASE_STATUS, "Electrify"); break;
+            case "TOPSY_TURVY": if (H.countPositive(pl) > H.countNegative(pl)) adj(SC.BASE_STATUS, "Topsy-Turvy"); break;
+            case "FAIRY_LOCK": if (H.shouldTrap(ctx, false)) adj(SC.BASE_STATUS, "Fairy Lock"); break;
             case "TAILWIND":
                 if (field.trickRoom) break;
                 // Run & Bun: +9 if the AI is slower than the foe, +5 otherwise
                 adj(ai.speed < pl.speed ? SC.HIGH_PRIORITY : SC.DEFAULT_STATUS, ai.speed < pl.speed ? "Tailwind while slower" : "Tailwind while faster");
                 if (!ai.side.isTailwind) { if (ai.ability === "Wind Rider") adj(H.statUp(ctx, rng, "atk", 1), "Wind Rider"); else if (ai.ability === "Wind Power" && !ai.vol.charged && H.hasDamagingMoveOfType(ai, "Electric")) adj(SC.DECENT, "Wind Power"); }
                 break;
-            case "LUCKY_CHANT": if (!ctx.opts.playerLastMon) adj(SC.GOOD, "Lucky Chant"); break;
+            case "LUCKY_CHANT": if (!ctx.opts.playerLastMon) adj(SC.BASE_STATUS, "Lucky Chant"); break;
             case "MAGNET_RISE":
                 if (H.isGrounded(ai, field) && H.hasDamagingMoveOfType(pl, "Ground") && effv !== 0) {
                     if (H.aiIsFaster(ctx, m, null, true)) { if (predicted && H.moveType(predicted) === "Ground") adj(SC.GOOD_STATUS, "dodge Ground move"); }
                     else adj(SC.BASE_STATUS, "Magnet Rise");
                 }
                 break;
-            case "CAMOUFLAGE": break;
+            case "CAMOUFLAGE": break; // ROM: +6 / +8 when the terrain type resists more of the foe's moves (like Reflect Type); the calc has no battle environment, so it is not modelled
             case "TOXIC_THREAD": H.increasePoisonScore(ctx, rng, m, adj); adj(H.statUp(ctx, rng, "spe", 1), "Speed +1"); break;
             case "REFLECT_DAMAGE": {
                 var faster = H.aiIsFaster(ctx, m, null, true);
@@ -1423,7 +1444,7 @@
                 adj(abilityScore > 0 ? SC.BASE_STATUS : abilityScore, abilityScore > 0 ? "ability change helps" : "ability change doesn't help");
                 break;
             }
-            case "JUNGLE_HEALING": if (H.shouldRecover(ctx, rng, m, 25) || (ai.status && H.shouldCureOwnStatus(ai))) adj(SC.GOOD, "Jungle Healing"); break;
+            case "JUNGLE_HEALING": if (H.shouldRecover(ctx, rng, m, 25) || (ai.status && H.shouldCureOwnStatus(ai))) adj(SC.BASE_STATUS, "Jungle Healing"); break;
             case "RAPID_SPIN": if ((anyHazards(ai.side) && !ctx.opts.aiLastMon) || ai.side.isSeeded || ai.vol.wrapped) adj(SC.GOOD, "Rapid Spin clears"); break;
             case "SMACK_DOWN": if (!H.isGrounded(pl, field) && H.hasDamagingMoveOfType(ai, "Ground") && !H.canTargetFaintAi(ctx)) adj(SC.DECENT, "ground the foe"); break;
             case "STEAL_ITEM": break; // trainers cannot steal in this ROM

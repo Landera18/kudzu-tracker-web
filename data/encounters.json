@@ -33604,9 +33604,9 @@
    "options": null,
    "level": 50,
    "levelExpr": "50",
-   "heldItem": "ITEM_LIFE_ORB",
+   "heldItem": null,
    "sources": [
-    "data/maps/LavenderTown_VolunteerPokemonHouse_Frlg/scripts.inc:38"
+    "data/maps/LavenderTown_VolunteerPokemonHouse_Frlg/scripts.inc:39"
    ],
    "mapConstant": "MAP_LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE",
    "mapName": "LavenderTown_VolunteerPokemonHouse_Frlg",
@@ -33908,8 +33908,8 @@
    "levelExpr": "34",
    "heldItem": null,
    "sources": [
-    "data/maps/PowerPlant_Frlg/scripts.inc:66",
-    "data/maps/PowerPlant_Frlg/scripts.inc:114"
+    "data/maps/PowerPlant_Frlg/scripts.inc:92",
+    "data/maps/PowerPlant_Frlg/scripts.inc:140"
    ],
    "mapConstant": "MAP_POWER_PLANT",
    "mapName": "PowerPlant_Frlg",
@@ -34006,7 +34006,7 @@
    "options": null,
    "level": 30,
    "levelExpr": "30",
-   "heldItem": "ITEM_LEFTOVERS",
+   "heldItem": null,
    "sources": [
     "data/maps/Route12_Frlg/scripts.inc:20"
    ],

@@ -245,7 +245,7 @@
     "mapFolder": "PowerPlant_Frlg",
     "mapConstant": "MAP_POWER_PLANT",
     "file": "data/maps/PowerPlant_Frlg/scripts.inc",
-    "line": 210,
+    "line": 236,
     "value": 56,
     "script": "PowerPlant_EventScript_Ariana",
     "flagsSetInScript": [
@@ -2681,7 +2681,7 @@
       {
        "map": "PowerPlant_Frlg",
        "value": 56,
-       "line": 210
+       "line": 236
       }
      ],
      "levelCapAfter": 56,
