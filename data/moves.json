@@ -14723,7 +14723,7 @@
   "healing": null,
   "argument": {
    "twoTurnAttack.stringId": {
-    "value": 655,
+    "value": 656,
     "constant": null
    }
   },
@@ -16665,8 +16665,8 @@
   "id": 162,
   "displayName": "Super Fang",
   "description": "Attacks with sharp fangs\nand cuts half the foe's HP.",
-  "type": "TYPE_NORMAL",
-  "typeId": 1,
+  "type": "TYPE_DARK",
+  "typeId": 18,
   "category": "PHYSICAL",
   "categoryConstant": "DAMAGE_CATEGORY_PHYSICAL",
   "categoryId": 0,
@@ -85310,7 +85310,7 @@
   "healing": null,
   "argument": {
    "twoTurnAttack.stringId": {
-    "value": 651,
+    "value": 652,
     "constant": "STRINGID_ELECTROSHOTCHARGING"
    },
    "twoTurnAttack.weather": {

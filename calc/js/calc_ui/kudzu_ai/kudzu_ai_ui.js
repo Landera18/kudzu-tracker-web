@@ -97,11 +97,11 @@
 
     // ShouldCalcCritDamage: the ROM's AI damage calc assumes a critical hit when one is guaranteed - always-crit
     // moves, Merciless on a poisoned foe, or a crit stage of 3+ under the Gen 6+ table (upstream #10700).
-    // Battle Armor / Shell Armor block it unless the attacker breaks the mold.
+    // The crit-blocking abilities (IsCritBlockingAbility in battle_util.c) stop it unless the attacker breaks the mold.
     function aiCalcsCrit(atkB, defB, d) {
         if (!d || d.pow === 0) return false;
         var breaksMold = ["Mold Breaker", "Teravolt", "Turboblaze"].indexOf(atkB.ability) !== -1;
-        if (["Battle Armor", "Shell Armor"].indexOf(defB.ability) !== -1 && !breaksMold) return false;
+        if (["Battle Armor", "Shell Armor", "Leaf Guard", "Magma Armor", "Water Veil"].indexOf(defB.ability) !== -1 && !breaksMold) return false;
         if ((d.f || []).indexOf("alwaysCriticalHit") !== -1) return true;
         if (atkB.ability === "Merciless" && (defB.status === "psn" || defB.status === "tox")) return true;
         var hold = atkB.itemEnabled ? atkB.hold : "NONE", name = atkB.name || "";

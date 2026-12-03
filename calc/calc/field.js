@@ -111,6 +111,9 @@ var Side = (function () {
         this.isPowerTrick = !!side.isPowerTrick;
         this.isFriendGuard = !!side.isFriendGuard;
         this.isAuroraVeil = !!side.isAuroraVeil;
+        this.isMagnetRise = !!side.isMagnetRise; // Magnet Rise on the whole side (Kudzu's Magnetic Field)
+        // Kudzu field effects that hurt this side every turn (end-of-turn text only).
+        this.kudzuChip = side.kudzuChip ? side.kudzuChip.slice() : [];
         this.isBattery = !!side.isBattery;
         this.isPowerSpot = !!side.isPowerSpot;
         this.isSwitching = side.isSwitching;

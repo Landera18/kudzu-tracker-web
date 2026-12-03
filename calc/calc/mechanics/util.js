@@ -50,7 +50,7 @@ var EV_ITEMS = [
 ];
 function isGrounded(pokemon, field) {
     return (field.isGravity || pokemon.hasItem('Iron Ball') ||
-        (!pokemon.hasType('Flying') &&
+        (!pokemon.hasType('Flying') && !pokemon.isMagnetRise &&
             !pokemon.hasAbility('Levitate', 'Eelevate', 'Ancient Chimes') &&
             !pokemon.hasItem('Air Balloon')));
 }
@@ -332,7 +332,8 @@ function checkItem(pokemon, magicRoomActive) {
 }
 exports.checkItem = checkItem;
 function canNeutralizingGasSuppress(pokemon) {
-    return !!(pokemon && pokemon.ability && !pokemon.hasAbility('Neutralizing Gas'));
+    // Mega Sol and Spicy Spray are cantBeSuppressed in Kudzu (pkmn-np src/data/abilities.h).
+    return !!(pokemon && pokemon.ability && !pokemon.hasAbility('Neutralizing Gas', 'Mega Sol', 'Spicy Spray'));
 }
 function checkNeutralizingGas(attacker, defender) {
     var attackerGasActive = attacker.hasAbility('Neutralizing Gas');

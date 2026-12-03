@@ -775,8 +775,8 @@
    "permanent": true,
    "turns": null,
    "layers": null,
-   "sourceNote": "Magnetic Field (Permanent) - Steel-types trapped on player side, Magnet Rise on opponent side",
-   "text": "Your Steel-type Pokémon can't switch out (Shed Shell and Run Away still get out), and the opponent's Pokémon float as if under a permanent Magnet Rise: Ground-type moves miss them, and terrain and grounded-only effects don't touch them - unless Gravity, Smack Down or Ingrain pulls them down. Lasts the whole battle and can't be removed.",
+   "sourceNote": "Magnetic Field (Permanent) - Steel-types and Electric-weak Pokemon on player side trapped and hurt each turn (1/8), Magnet Rise on opponent side",
+   "text": "Your Steel-type Pokémon, and any of yours weak to Electric, can't switch out (Shed Shell and Run Away still get out) and lose 1/8 of their max HP at the end of each turn. The opponent's Pokémon float as if under Magnet Rise: Ground-type moves miss them, and terrain and grounded-only effects don't touch them - unless Gravity, Smack Down or Ingrain pulls them down. Lasts the whole battle and can't be removed.",
    "trainers": [
     "TRAINER_JUGGLER_DALTON",
     "TRAINER_SCIENTIST_CONNOR",
@@ -914,8 +914,8 @@
      "text": "Weather set by an ability (Drizzle, Drought, Sand Stream, Snow Warning) lasts the whole battle rather than five turns."
     },
     {
-     "term": "Leaf Guard and Magma Armor",
-     "text": "Both also block critical hits, like Battle Armor and Shell Armor, on top of their usual effects. Mold Breaker gets through."
+     "term": "Leaf Guard, Magma Armor and Water Veil",
+     "text": "All three also block critical hits, like Battle Armor and Shell Armor, on top of their usual effects. Mold Breaker gets through."
     },
     {
      "term": "Confusion berries",

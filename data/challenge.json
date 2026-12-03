@@ -112,7 +112,7 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_BLUE_FLARE",
+     "MOVE_SEARING_SHOT",
      130,
      3
     ],
@@ -127,23 +127,33 @@
      6
     ],
     [
-     "MOVE_BURNING_JEALOUSY",
-     91,
-     3
+     "MOVE_OVERHEAT",
+     85,
+     1
     ],
     [
      "MOVE_HURRICANE",
-     42,
+     62,
      3
     ],
     [
      "MOVE_AIR_SLASH",
-     40,
+     60,
      3
     ],
     [
      "MOVE_SCORCHING_SANDS",
-     23,
+     43,
+     2
+    ],
+    [
+     "MOVE_FOCUS_BLAST",
+     31,
+     0
+    ],
+    [
+     "MOVE_SEISMIC_TOSS",
+     26,
      0
     ]
    ]
@@ -162,14 +172,14 @@
      3
     ],
     [
+     "MOVE_ICE_BEAM",
+     62,
+     2
+    ],
+    [
      "MOVE_YAWN",
      62,
      6
-    ],
-    [
-     "MOVE_ICE_BEAM",
-     48,
-     0
     ],
     [
      "MOVE_DARK_PULSE",
@@ -180,11 +190,6 @@
      "MOVE_FOCUS_BLAST",
      43,
      0
-    ],
-    [
-     "MOVE_FLASH_CANNON",
-     40,
-     2
     ],
     [
      "MOVE_BLIZZARD",
@@ -199,6 +204,71 @@
     [
      "MOVE_SIGNAL_BEAM",
      31,
+     0
+    ],
+    [
+     "MOVE_FLASH_CANNON",
+     31,
+     0
+    ]
+   ]
+  },
+  "SPECIES_BUTTERFREE": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_BUG_BUZZ",
+     130,
+     3
+    ],
+    [
+     "MOVE_POLLEN_PUFF",
+     125,
+     3
+    ],
+    [
+     "MOVE_HURRICANE",
+     113,
+     3
+    ],
+    [
+     "MOVE_AIR_SLASH",
+     109,
+     3
+    ],
+    [
+     "MOVE_SLEEP_POWDER",
+     91,
+     6
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     81,
+     2
+    ],
+    [
+     "MOVE_STUN_SPORE",
+     68,
+     6
+    ],
+    [
+     "MOVE_PSYCHIC",
+     65,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     50,
+     0
+    ],
+    [
+     "MOVE_SHADOW_BALL",
+     41,
+     0
+    ],
+    [
+     "MOVE_ELECTROWEB",
+     29,
      0
     ]
    ]
@@ -223,8 +293,13 @@
     ],
     [
      "MOVE_U_TURN",
-     69,
-     3
+     53,
+     1
+    ],
+    [
+     "MOVE_TOXIC_SPIKES",
+     52,
+     6
     ],
     [
      "MOVE_KNOCK_OFF",
@@ -362,6 +437,21 @@
      6
     ],
     [
+     "MOVE_ENCORE",
+     62,
+     6
+    ],
+    [
+     "MOVE_IRON_TAIL",
+     55,
+     2
+    ],
+    [
+     "MOVE_FOCUS_BLAST",
+     53,
+     2
+    ],
+    [
      "MOVE_SEISMIC_TOSS",
      51,
      0
@@ -372,19 +462,9 @@
      2
     ],
     [
-     "MOVE_FOCUS_BLAST",
-     41,
-     0
-    ],
-    [
      "MOVE_PLAY_ROUGH",
      37,
      0
-    ],
-    [
-     "MOVE_GRASS_KNOT",
-     32,
-     2
     ],
     [
      "MOVE_DAZZLING_GLEAM",
@@ -417,14 +497,29 @@
      6
     ],
     [
+     "MOVE_KNOCK_OFF",
+     47,
+     2
+    ],
+    [
      "MOVE_LEECH_LIFE",
      43,
+     2
+    ],
+    [
+     "MOVE_ROCK_SLIDE",
+     39,
      2
     ],
     [
      "MOVE_POISON_JAB",
      38,
      0
+    ],
+    [
+     "MOVE_X_SCISSOR",
+     36,
+     2
     ],
     [
      "MOVE_STONE_EDGE",
@@ -434,16 +529,6 @@
     [
      "MOVE_SEISMIC_TOSS",
      33,
-     0
-    ],
-    [
-     "MOVE_ROCK_SLIDE",
-     30,
-     0
-    ],
-    [
-     "MOVE_X_SCISSOR",
-     28,
      0
     ]
    ]
@@ -652,6 +737,11 @@
      3
     ],
     [
+     "MOVE_FLAMETHROWER",
+     43,
+     2
+    ],
+    [
      "MOVE_TAUNT",
      42,
      4
@@ -659,11 +749,6 @@
     [
      "MOVE_SEISMIC_TOSS",
      37,
-     0
-    ],
-    [
-     "MOVE_FLAMETHROWER",
-     33,
      0
     ],
     [
@@ -713,8 +798,13 @@
     ],
     [
      "MOVE_ENERGY_BALL",
-     59,
-     1
+     77,
+     3
+    ],
+    [
+     "MOVE_SLUDGE",
+     58,
+     3
     ],
     [
      "MOVE_MOONBLAST",
@@ -722,14 +812,9 @@
      0
     ],
     [
-     "MOVE_VENOSHOCK",
-     29,
-     1
-    ],
-    [
      "MOVE_DAZZLING_GLEAM",
-     28,
-     0
+     36,
+     2
     ]
    ]
   },
@@ -752,12 +837,12 @@
      6
     ],
     [
-     "MOVE_SEED_BOMB",
-     103,
+     "MOVE_SKITTER_SMACK",
+     113,
      3
     ],
     [
-     "MOVE_X_SCISSOR",
+     "MOVE_SEED_BOMB",
      103,
      3
     ],
@@ -857,13 +942,13 @@
      1
     ],
     [
-     "MOVE_ENCORE",
-     75,
+     "MOVE_PARTING_SHOT",
+     81,
      6
     ],
     [
-     "MOVE_HYPNOSIS",
-     60,
+     "MOVE_ENCORE",
+     75,
      6
     ],
     [
@@ -1137,8 +1222,8 @@
      3
     ],
     [
-     "MOVE_SKY_UPPERCUT",
-     65,
+     "MOVE_CROSS_CHOP",
+     78,
      3
     ],
     [
@@ -1197,11 +1282,6 @@
      6
     ],
     [
-     "MOVE_ENERGY_BALL",
-     83,
-     3
-    ],
-    [
      "MOVE_TOXIC",
      81,
      6
@@ -1210,6 +1290,16 @@
      "MOVE_POISON_JAB",
      72,
      3
+    ],
+    [
+     "MOVE_STUN_SPORE",
+     68,
+     6
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     64,
+     1
     ],
     [
      "MOVE_KNOCK_OFF",
@@ -1227,9 +1317,9 @@
      3
     ],
     [
-     "MOVE_SLUDGE_WAVE",
-     110,
-     3
+     "MOVE_TOXIC",
+     96,
+     6
     ],
     [
      "MOVE_SURF",
@@ -1250,6 +1340,11 @@
      "MOVE_ACID_ARMOR",
      55,
      6
+    ],
+    [
+     "MOVE_POISON_JAB",
+     46,
+     1
     ],
     [
      "MOVE_ICE_BEAM",
@@ -1312,13 +1407,13 @@
      2
     ],
     [
-     "MOVE_HARD_PRESS",
-     35,
-     0
+     "MOVE_FIRE_PUNCH",
+     36,
+     2
     ],
     [
-     "MOVE_FIRE_PUNCH",
-     28,
+     "MOVE_HARD_PRESS",
+     35,
      0
     ]
    ]
@@ -1327,19 +1422,19 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_BLAZING_TORQUE",
-     130,
-     3
-    ],
-    [
      "MOVE_FLARE_BLITZ",
-     129,
+     130,
      3
     ],
     [
      "MOVE_WILL_O_WISP",
      94,
      6
+    ],
+    [
+     "MOVE_FIRE_LASH",
+     84,
+     3
     ],
     [
      "MOVE_MORNING_SUN",
@@ -1358,12 +1453,12 @@
     ],
     [
      "MOVE_PLAY_ROUGH",
-     47,
+     48,
      2
     ],
     [
      "MOVE_POISON_JAB",
-     44,
+     46,
      2
     ],
     [
@@ -1373,7 +1468,7 @@
     ],
     [
      "MOVE_DRILL_RUN",
-     30,
+     31,
      0
     ]
    ]
@@ -1387,24 +1482,24 @@
      6
     ],
     [
+     "MOVE_SCALD",
+     130,
+     3
+    ],
+    [
      "MOVE_PSYCHIC",
      112,
      3
     ],
     [
-     "MOVE_SURF",
-     107,
-     3
-    ],
-    [
-     "MOVE_SCALD",
-     100,
-     1
-    ],
-    [
      "MOVE_FLAMETHROWER",
      86,
      2
+    ],
+    [
+     "MOVE_SURF",
+     82,
+     1
     ],
     [
      "MOVE_THUNDER_WAVE",
@@ -1443,22 +1538,122 @@
     ]
    ]
   },
-  "SPECIES_DEWGONG": {
-   "maxStatus": 2,
+  "SPECIES_FARFETCHD": {
+   "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_TRIPLE_DIVE",
+     "MOVE_BRAVE_BIRD",
      130,
      3
     ],
     [
+     "MOVE_CLOSE_COMBAT",
+     116,
+     2
+    ],
+    [
+     "MOVE_DOUBLE_EDGE",
+     100,
+     1
+    ],
+    [
+     "MOVE_BODY_SLAM",
+     91,
+     1
+    ],
+    [
+     "MOVE_ROOST",
+     69,
+     6
+    ],
+    [
+     "MOVE_DUAL_WINGBEAT",
+     69,
+     3
+    ],
+    [
+     "MOVE_KNOCK_OFF",
+     56,
+     2
+    ],
+    [
+     "MOVE_LEAF_BLADE",
+     53,
+     2
+    ],
+    [
+     "MOVE_POISON_JAB",
+     52,
+     2
+    ],
+    [
+     "MOVE_U_TURN",
+     35,
+     0
+    ]
+   ]
+  },
+  "SPECIES_DODRIO": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_BRAVE_BIRD",
+     130,
+     3
+    ],
+    [
+     "MOVE_DOUBLE_EDGE",
+     100,
+     1
+    ],
+    [
+     "MOVE_TRIPLE_KICK",
+     99,
+     2
+    ],
+    [
+     "MOVE_BODY_SLAM",
+     91,
+     1
+    ],
+    [
+     "MOVE_DRILL_PECK",
+     69,
+     3
+    ],
+    [
+     "MOVE_TRIPLE_AXEL",
+     69,
+     2
+    ],
+    [
+     "MOVE_DRILL_RUN",
+     39,
+     0
+    ],
+    [
+     "MOVE_STOMPING_TANTRUM",
+     35,
+     0
+    ]
+   ]
+  },
+  "SPECIES_DEWGONG": {
+   "maxStatus": 2,
+   "candidates": [
+    [
      "MOVE_GLACIATE",
-     109,
+     130,
      3
     ],
     [
      "MOVE_ICE_BEAM",
-     100,
+     118,
+     3
+    ],
+    [
+     "MOVE_AQUA_TAIL",
+     101,
      3
     ],
     [
@@ -1467,38 +1662,38 @@
      6
     ],
     [
+     "MOVE_SURF",
+     78,
+     1
+    ],
+    [
      "MOVE_ENCORE",
      75,
      6
     ],
     [
-     "MOVE_SURF",
-     66,
-     1
-    ],
-    [
      "MOVE_MEGAHORN",
-     61,
+     73,
      2
     ],
     [
      "MOVE_KNOCK_OFF",
-     55,
+     65,
      2
     ],
     [
      "MOVE_DRILL_RUN",
-     42,
+     49,
      2
     ],
     [
      "MOVE_PLAY_ROUGH",
-     38,
+     45,
      0
     ],
     [
      "MOVE_SIGNAL_BEAM",
-     27,
+     32,
      0
     ]
    ]
@@ -1517,8 +1712,8 @@
      3
     ],
     [
-     "MOVE_ICE_SPINNER",
-     92,
+     "MOVE_ICE_BEAM",
+     87,
      3
     ],
     [
@@ -1532,9 +1727,19 @@
      6
     ],
     [
+     "MOVE_BODY_PRESS",
+     62,
+     2
+    ],
+    [
      "MOVE_POISON_JAB",
      54,
      0
+    ],
+    [
+     "MOVE_PIN_MISSILE",
+     46,
+     2
     ],
     [
      "MOVE_ROCK_BLAST",
@@ -1544,16 +1749,6 @@
     [
      "MOVE_DRILL_RUN",
      44,
-     0
-    ],
-    [
-     "MOVE_SMART_STRIKE",
-     30,
-     0
-    ],
-    [
-     "MOVE_DOUBLE_EDGE",
-     29,
      0
     ]
    ]
@@ -1692,49 +1887,49 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_WAVE_CRASH",
+     "MOVE_CRABHAMMER",
      130,
      3
     ],
     [
-     "MOVE_CRABHAMMER",
-     107,
-     3
-    ],
-    [
-     "MOVE_KNOCK_OFF",
-     56,
+     "MOVE_SUPERPOWER",
+     127,
      2
     ],
     [
+     "MOVE_LIQUIDATION",
+     101,
+     3
+    ],
+    [
      "MOVE_HAMMER_ARM",
-     56,
+     69,
+     2
+    ],
+    [
+     "MOVE_KNOCK_OFF",
+     68,
      2
     ],
     [
      "MOVE_ICE_HAMMER",
-     51,
+     62,
      2
     ],
     [
      "MOVE_ROCK_SLIDE",
-     47,
+     57,
      2
     ],
     [
      "MOVE_X_SCISSOR",
-     42,
+     52,
      2
     ],
     [
      "MOVE_STONE_EDGE",
-     40,
+     49,
      2
-    ],
-    [
-     "MOVE_BRICK_BREAK",
-     32,
-     0
     ]
    ]
   },
@@ -1852,6 +2047,11 @@
      3
     ],
     [
+     "MOVE_KNOCK_OFF",
+     47,
+     2
+    ],
+    [
      "MOVE_EARTHQUAKE",
      43,
      0
@@ -1962,6 +2162,11 @@
      2
     ],
     [
+     "MOVE_PAIN_SPLIT",
+     62,
+     6
+    ],
+    [
      "MOVE_FLAMETHROWER",
      47,
      0
@@ -2022,6 +2227,11 @@
      2
     ],
     [
+     "MOVE_DRAIN_PUNCH",
+     55,
+     2
+    ],
+    [
      "MOVE_FIRE_PUNCH",
      48,
      2
@@ -2029,11 +2239,6 @@
     [
      "MOVE_ROCK_SLIDE",
      40,
-     0
-    ],
-    [
-     "MOVE_SEISMIC_TOSS",
-     39,
      0
     ]
    ]
@@ -2533,13 +2738,13 @@
     ],
     [
      "MOVE_ICE_BEAM",
-     54,
-     0
+     70,
+     2
     ],
     [
      "MOVE_EARTH_POWER",
-     53,
-     0
+     69,
+     2
     ],
     [
      "MOVE_ANCIENT_POWER",
@@ -2587,11 +2792,6 @@
      1
     ],
     [
-     "MOVE_KNOCK_OFF",
-     56,
-     2
-    ],
-    [
      "MOVE_LEECH_LIFE",
      51,
      2
@@ -2609,6 +2809,11 @@
     [
      "MOVE_BRICK_BREAK",
      29,
+     0
+    ],
+    [
+     "MOVE_CROSS_POISON",
+     26,
      0
     ]
    ]
@@ -2667,14 +2872,14 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_BODY_SLAM",
-     118,
+     "MOVE_DOUBLE_EDGE",
+     130,
      3
     ],
     [
-     "MOVE_DOUBLE_EDGE",
-     100,
-     1
+     "MOVE_BODY_SLAM",
+     118,
+     3
     ],
     [
      "MOVE_HIGH_HORSEPOWER",
@@ -3022,13 +3227,13 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_BURN_UP",
+     "MOVE_ERUPTION",
      130,
      3
     ],
     [
-     "MOVE_ERUPTION",
-     110,
+     "MOVE_OVERHEAT",
+     118,
      3
     ],
     [
@@ -3038,17 +3243,32 @@
     ],
     [
      "MOVE_THUNDER",
-     40,
+     48,
      2
     ],
     [
      "MOVE_SCORCHING_SANDS",
-     39,
+     47,
      2
     ],
     [
      "MOVE_FOCUS_BLAST",
+     43,
+     2
+    ],
+    [
+     "MOVE_EXTRASENSORY",
+     35,
+     2
+    ],
+    [
+     "MOVE_SEISMIC_TOSS",
      28,
+     0
+    ],
+    [
+     "MOVE_SHADOW_BALL",
+     27,
      0
     ]
    ]
@@ -3072,14 +3292,14 @@
      3
     ],
     [
-     "MOVE_DRAGON_CLAW",
-     69,
-     3
-    ],
-    [
      "MOVE_KNOCK_OFF",
      56,
      2
+    ],
+    [
+     "MOVE_DRAGON_CLAW",
+     53,
+     1
     ],
     [
      "MOVE_EARTHQUAKE",
@@ -3107,14 +3327,39 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_BLOOD_MOON",
+     "MOVE_HYPER_VOICE",
      130,
+     3
+    ],
+    [
+     "MOVE_OBLIVION_WING",
+     125,
      3
     ],
     [
      "MOVE_ROOST",
      121,
      6
+    ],
+    [
+     "MOVE_HURRICANE",
+     118,
+     3
+    ],
+    [
+     "MOVE_HEAT_WAVE",
+     94,
+     2
+    ],
+    [
+     "MOVE_MOONBLAST",
+     91,
+     2
+    ],
+    [
+     "MOVE_NIGHT_SHADE",
+     72,
+     0
     ],
     [
      "MOVE_HYPNOSIS",
@@ -3127,34 +3372,19 @@
      6
     ],
     [
-     "MOVE_HYPER_VOICE",
-     53,
-     3
-    ],
-    [
-     "MOVE_OBLIVION_WING",
+     "MOVE_PSYCHIC",
      52,
-     3
-    ],
-    [
-     "MOVE_HURRICANE",
-     49,
-     3
-    ],
-    [
-     "MOVE_HEAT_WAVE",
-     39,
-     2
-    ],
-    [
-     "MOVE_MOONBLAST",
-     38,
-     2
-    ],
-    [
-     "MOVE_NIGHT_SHADE",
-     30,
      0
+    ],
+    [
+     "MOVE_SHADOW_BALL",
+     48,
+     0
+    ],
+    [
+     "MOVE_SWIFT",
+     44,
+     1
     ]
    ]
   },
@@ -3162,24 +3392,14 @@
    "maxStatus": 2,
    "candidates": [
     [
-     "MOVE_BUG_BUZZ",
-     130,
-     3
-    ],
-    [
-     "MOVE_NATURES_MADNESS",
-     130,
-     2
-    ],
-    [
-     "MOVE_AIR_SLASH",
-     109,
-     3
-    ],
-    [
      "MOVE_ROOST",
      105,
      6
+    ],
+    [
+     "MOVE_SEISMIC_TOSS",
+     100,
+     0
     ],
     [
      "MOVE_ENCORE",
@@ -3187,14 +3407,14 @@
      6
     ],
     [
-     "MOVE_FOCUS_BLAST",
+     "MOVE_BUG_BUZZ",
      62,
-     0
+     3
     ],
     [
-     "MOVE_SILVER_WIND",
-     56,
-     3
+     "MOVE_NATURES_MADNESS",
+     62,
+     2
     ],
     [
      "MOVE_TAILWIND",
@@ -3202,13 +3422,13 @@
      6
     ],
     [
-     "MOVE_GIGA_DRAIN",
-     50,
-     0
+     "MOVE_AIR_SLASH",
+     52,
+     3
     ],
     [
-     "MOVE_PSYBEAM",
-     27,
+     "MOVE_FOCUS_BLAST",
+     30,
      0
     ]
    ]
@@ -3247,14 +3467,14 @@
      2
     ],
     [
-     "MOVE_U_TURN",
-     46,
-     2
-    ],
-    [
      "MOVE_THROAT_CHOP",
      38,
      2
+    ],
+    [
+     "MOVE_U_TURN",
+     35,
+     0
     ],
     [
      "MOVE_PSYCHIC_FANGS",
@@ -3278,8 +3498,8 @@
     ],
     [
      "MOVE_THUNDER",
-     126,
-     3
+     97,
+     1
     ],
     [
      "MOVE_THUNDER_WAVE",
@@ -3337,11 +3557,6 @@
      3
     ],
     [
-     "MOVE_EXTRASENSORY",
-     107,
-     3
-    ],
-    [
      "MOVE_HEAT_WAVE",
      91,
      2
@@ -3357,6 +3572,11 @@
      6
     ],
     [
+     "MOVE_PSYSHOCK",
+     76,
+     1
+    ],
+    [
      "MOVE_NIGHT_SHADE",
      74,
      2
@@ -3367,9 +3587,9 @@
      2
     ],
     [
-     "MOVE_DAZZLING_GLEAM",
-     55,
-     2
+     "MOVE_AIR_CUTTER",
+     56,
+     3
     ],
     [
      "MOVE_GIGA_DRAIN",
@@ -3442,19 +3662,19 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_LEAF_STORM",
+     "MOVE_PETAL_DANCE",
      130,
+     3
+    ],
+    [
+     "MOVE_LEAF_STORM",
+     118,
      3
     ],
     [
      "MOVE_SLEEP_POWDER",
      91,
      6
-    ],
-    [
-     "MOVE_ENERGY_BALL",
-     83,
-     3
     ],
     [
      "MOVE_TOXIC",
@@ -3468,22 +3688,27 @@
     ],
     [
      "MOVE_MOONBLAST",
-     62,
+     57,
      2
     ],
     [
      "MOVE_SLUDGE_BOMB",
-     53,
+     48,
      0
     ],
     [
      "MOVE_POLLEN_PUFF",
-     49,
+     46,
      2
     ],
     [
      "MOVE_DAZZLING_GLEAM",
-     39,
+     36,
+     2
+    ],
+    [
+     "MOVE_SLUDGE",
+     32,
      2
     ]
    ]
@@ -3678,52 +3903,17 @@
     ],
     [
      "MOVE_U_TURN",
-     43,
-     2
+     33,
+     0
     ],
     [
-     "MOVE_BOUNCE",
-     40,
-     3
+     "MOVE_AERIAL_ACE",
+     28,
+     1
     ],
     [
      "MOVE_DAZZLING_GLEAM",
      27,
-     0
-    ]
-   ]
-  },
-  "SPECIES_SUNFLORA": {
-   "maxStatus": 1,
-   "candidates": [
-    [
-     "MOVE_PETAL_DANCE",
-     130,
-     3
-    ],
-    [
-     "MOVE_LEAF_STORM",
-     118,
-     3
-    ],
-    [
-     "MOVE_LEECH_SEED",
-     75,
-     6
-    ],
-    [
-     "MOVE_SLUDGE_BOMB",
-     48,
-     0
-    ],
-    [
-     "MOVE_EARTH_POWER",
-     40,
-     0
-    ],
-    [
-     "MOVE_DAZZLING_GLEAM",
-     28,
      0
     ]
    ]
@@ -3757,13 +3947,13 @@
      6
     ],
     [
-     "MOVE_AQUA_TAIL",
-     73,
+     "MOVE_LIQUIDATION",
+     70,
      3
     ],
     [
-     "MOVE_LIQUIDATION",
-     54,
+     "MOVE_WATERFALL",
+     52,
      1
     ],
     [
@@ -3897,6 +4087,11 @@
    "maxStatus": 1,
    "candidates": [
     [
+     "MOVE_SCALD",
+     130,
+     3
+    ],
+    [
      "MOVE_SLACK_OFF",
      117,
      6
@@ -3907,19 +4102,14 @@
      3
     ],
     [
-     "MOVE_SURF",
-     107,
-     3
-    ],
-    [
-     "MOVE_SCALD",
-     100,
-     1
-    ],
-    [
      "MOVE_FLAMETHROWER",
      86,
      2
+    ],
+    [
+     "MOVE_SURF",
+     82,
+     1
     ],
     [
      "MOVE_ICE_BEAM",
@@ -4087,14 +4277,14 @@
      3
     ],
     [
+     "MOVE_EARTHQUAKE",
+     68,
+     2
+    ],
+    [
      "MOVE_THUNDER_WAVE",
      62,
      4
-    ],
-    [
-     "MOVE_EARTHQUAKE",
-     52,
-     0
     ],
     [
      "MOVE_ROCK_SLIDE",
@@ -4177,19 +4367,24 @@
      3
     ],
     [
-     "MOVE_IRON_HEAD",
+     "MOVE_SUPERPOWER",
      129,
-     3
+     2
     ],
     [
-     "MOVE_U_TURN",
-     124,
+     "MOVE_IRON_HEAD",
+     129,
      3
     ],
     [
      "MOVE_SKITTER_SMACK",
      113,
      3
+    ],
+    [
+     "MOVE_U_TURN",
+     95,
+     1
     ],
     [
      "MOVE_KNOCK_OFF",
@@ -4209,11 +4404,6 @@
     [
      "MOVE_PSYCHO_CUT",
      34,
-     0
-    ],
-    [
-     "MOVE_DOUBLE_EDGE",
-     33,
      0
     ]
    ]
@@ -4305,6 +4495,11 @@
      "MOVE_EARTH_POWER",
      52,
      2
+    ],
+    [
+     "MOVE_ANCIENT_POWER",
+     36,
+     3
     ],
     [
      "MOVE_SCORCHING_SANDS",
@@ -4497,6 +4692,11 @@
      3
     ],
     [
+     "MOVE_ROOST",
+     113,
+     6
+    ],
+    [
      "MOVE_IRON_HEAD",
      86,
      3
@@ -4510,11 +4710,6 @@
      "MOVE_DRILL_PECK",
      69,
      3
-    ],
-    [
-     "MOVE_U_TURN",
-     46,
-     2
     ],
     [
      "MOVE_DRILL_RUN",
@@ -4598,13 +4793,13 @@
     ],
     [
      "MOVE_ICE_BEAM",
-     37,
-     0
+     48,
+     2
     ],
     [
      "MOVE_HURRICANE",
-     32,
-     0
+     42,
+     2
     ],
     [
      "MOVE_IRON_HEAD",
@@ -4637,11 +4832,6 @@
      3
     ],
     [
-     "MOVE_HEAD_SMASH",
-     65,
-     2
-    ],
-    [
      "MOVE_KNOCK_OFF",
      47,
      2
@@ -4654,6 +4844,11 @@
     [
      "MOVE_IRON_HEAD",
      40,
+     2
+    ],
+    [
+     "MOVE_ICE_SPINNER",
+     39,
      2
     ],
     [
@@ -4907,28 +5102,23 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_KNOCK_OFF",
+     "MOVE_WICKED_TORQUE",
      130,
      3
     ],
     [
-     "MOVE_ROCK_SLIDE",
-     98,
-     3
-    ],
-    [
-     "MOVE_CRUNCH",
-     96,
-     3
-    ],
-    [
-     "MOVE_EARTHQUAKE",
-     95,
+     "MOVE_SUPERPOWER",
+     88,
      2
     ],
     [
-     "MOVE_STONE_EDGE",
+     "MOVE_KNOCK_OFF",
      84,
+     3
+    ],
+    [
+     "MOVE_ROCK_SLIDE",
+     64,
      3
     ],
     [
@@ -4937,23 +5127,28 @@
      4
     ],
     [
+     "MOVE_EARTHQUAKE",
+     61,
+     2
+    ],
+    [
+     "MOVE_STONE_EDGE",
+     56,
+     3
+    ],
+    [
      "MOVE_IRON_HEAD",
-     48,
+     31,
      0
     ],
     [
      "MOVE_HARD_PRESS",
-     48,
+     31,
      0
     ],
     [
      "MOVE_SEISMIC_TOSS",
-     46,
-     0
-    ],
-    [
-     "MOVE_ICE_PUNCH",
-     43,
+     30,
      0
     ]
    ]
@@ -5042,6 +5237,11 @@
      3
     ],
     [
+     "MOVE_LEECH_SEED",
+     75,
+     6
+    ],
+    [
      "MOVE_DRAGON_PULSE",
      72,
      3
@@ -5092,23 +5292,23 @@
      3
     ],
     [
+     "MOVE_EARTHQUAKE",
+     57,
+     2
+    ],
+    [
      "MOVE_BRAVE_BIRD",
      56,
      2
     ],
     [
-     "MOVE_EARTHQUAKE",
-     44,
-     0
+     "MOVE_ROCK_SLIDE",
+     36,
+     2
     ],
     [
      "MOVE_POISON_JAB",
      35,
-     0
-    ],
-    [
-     "MOVE_ROCK_SLIDE",
-     28,
      0
     ],
     [
@@ -5122,48 +5322,48 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_EARTHQUAKE",
+     "MOVE_WAVE_CRASH",
      130,
      3
     ],
     [
-     "MOVE_LIQUIDATION",
-     78,
-     1
+     "MOVE_EARTHQUAKE",
+     107,
+     3
     ],
     [
-     "MOVE_WATERFALL",
-     75,
-     1
+     "MOVE_LIQUIDATION",
+     83,
+     3
     ],
     [
      "MOVE_HAMMER_ARM",
-     62,
+     51,
      2
     ],
     [
      "MOVE_ROCK_SLIDE",
-     57,
+     47,
      2
     ],
     [
      "MOVE_STOMPING_TANTRUM",
-     56,
+     46,
      1
     ],
     [
      "MOVE_POISON_JAB",
-     55,
-     0
-    ],
-    [
-     "MOVE_HARD_PRESS",
      45,
      0
     ],
     [
      "MOVE_ICE_PUNCH",
-     41,
+     43,
+     2
+    ],
+    [
+     "MOVE_HARD_PRESS",
+     37,
      0
     ]
    ]
@@ -5172,24 +5372,14 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_SUCKER_PUNCH",
+     "MOVE_WICKED_TORQUE",
      130,
      3
     ],
     [
-     "MOVE_CRUNCH",
-     117,
-     3
-    ],
-    [
-     "MOVE_PLAY_ROUGH",
-     88,
-     2
-    ],
-    [
-     "MOVE_PSYCHIC_FANGS",
+     "MOVE_SUCKER_PUNCH",
      69,
-     2
+     3
     ],
     [
      "MOVE_YAWN",
@@ -5197,29 +5387,24 @@
      6
     ],
     [
-     "MOVE_ICE_FANG",
-     62,
-     2
-    ],
-    [
-     "MOVE_FIRE_FANG",
-     62,
-     2
-    ],
-    [
-     "MOVE_THUNDER_FANG",
-     51,
-     2
-    ],
-    [
-     "MOVE_POISON_FANG",
+     "MOVE_PLAY_ROUGH",
      47,
      2
     ],
     [
-     "MOVE_DOUBLE_EDGE",
-     35,
-     0
+     "MOVE_PSYCHIC_FANGS",
+     36,
+     2
+    ],
+    [
+     "MOVE_ICE_FANG",
+     32,
+     2
+    ],
+    [
+     "MOVE_FIRE_FANG",
+     32,
+     2
     ]
    ]
   },
@@ -5362,9 +5547,9 @@
      6
     ],
     [
-     "MOVE_U_TURN",
-     46,
-     2
+     "MOVE_TAILWIND",
+     42,
+     4
     ],
     [
      "MOVE_HEAT_WAVE",
@@ -5375,6 +5560,11 @@
      "MOVE_HURRICANE",
      37,
      1
+    ],
+    [
+     "MOVE_U_TURN",
+     35,
+     0
     ]
    ]
   },
@@ -5432,6 +5622,11 @@
      3
     ],
     [
+     "MOVE_PSYSHOCK",
+     82,
+     3
+    ],
+    [
      "MOVE_DAZZLING_GLEAM",
      82,
      3
@@ -5450,11 +5645,6 @@
      "MOVE_WISH",
      65,
      6
-    ],
-    [
-     "MOVE_PSYSHOCK",
-     63,
-     1
     ],
     [
      "MOVE_THUNDER_WAVE",
@@ -5567,8 +5757,8 @@
      6
     ],
     [
-     "MOVE_SKY_UPPERCUT",
-     65,
+     "MOVE_DRAIN_PUNCH",
+     61,
      3
     ],
     [
@@ -5637,13 +5827,13 @@
      2
     ],
     [
-     "MOVE_POISON_JAB",
-     45,
-     0
+     "MOVE_PLAY_ROUGH",
+     56,
+     2
     ],
     [
-     "MOVE_PLAY_ROUGH",
-     43,
+     "MOVE_POISON_JAB",
+     45,
      0
     ],
     [
@@ -5732,11 +5922,6 @@
      3
     ],
     [
-     "MOVE_HEADLONG_RUSH",
-     81,
-     2
-    ],
-    [
      "MOVE_DRAIN_PUNCH",
      61,
      3
@@ -5769,6 +5954,11 @@
     [
      "MOVE_IRON_HEAD",
      28,
+     0
+    ],
+    [
+     "MOVE_STONE_EDGE",
+     26,
      0
     ]
    ]
@@ -6002,14 +6192,14 @@
      3
     ],
     [
+     "MOVE_HIGH_JUMP_KICK",
+     129,
+     3
+    ],
+    [
      "MOVE_RECOVER",
      94,
      6
-    ],
-    [
-     "MOVE_JUMP_KICK",
-     88,
-     3
     ],
     [
      "MOVE_ZEN_HEADBUTT",
@@ -6142,13 +6332,18 @@
      3
     ],
     [
-     "MOVE_EARTHQUAKE",
-     43,
-     0
+     "MOVE_STEEL_ROLLER",
+     84,
+     2
     ],
     [
      "MOVE_ICE_BEAM",
-     41,
+     53,
+     2
+    ],
+    [
+     "MOVE_EARTHQUAKE",
+     43,
      0
     ],
     [
@@ -6182,11 +6377,6 @@
      3
     ],
     [
-     "MOVE_SANDSEAR_STORM",
-     110,
-     3
-    ],
-    [
      "MOVE_WILL_O_WISP",
      72,
      4
@@ -6200,6 +6390,11 @@
      "MOVE_YAWN",
      62,
      6
+    ],
+    [
+     "MOVE_SCORCHING_SANDS",
+     47,
+     1
     ],
     [
      "MOVE_FLASH_CANNON",
@@ -6322,11 +6517,6 @@
      3
     ],
     [
-     "MOVE_HEADLONG_RUSH",
-     130,
-     3
-    ],
-    [
      "MOVE_EARTHQUAKE",
      90,
      3
@@ -6340,6 +6530,11 @@
      "MOVE_SUPERPOWER",
      81,
      2
+    ],
+    [
+     "MOVE_BULLDOZE",
+     47,
+     3
     ],
     [
      "MOVE_U_TURN",
@@ -6425,6 +6620,11 @@
      "MOVE_DRACO_METEOR",
      130,
      3
+    ],
+    [
+     "MOVE_ROOST",
+     118,
+     6
     ],
     [
      "MOVE_ALLURING_VOICE",
@@ -6704,26 +6904,31 @@
    ]
   },
   "SPECIES_WHISCASH": {
-   "maxStatus": 1,
+   "maxStatus": 2,
    "candidates": [
     [
-     "MOVE_HEADLONG_RUSH",
+     "MOVE_WAVE_CRASH",
      130,
      3
     ],
     [
-     "MOVE_WAVE_CRASH",
-     110,
+     "MOVE_EARTHQUAKE",
+     107,
      3
     ],
     [
-     "MOVE_EARTHQUAKE",
-     90,
+     "MOVE_HIGH_HORSEPOWER",
+     96,
      3
+    ],
+    [
+     "MOVE_YAWN",
+     75,
+     6
     ],
     [
      "MOVE_SCALD",
-     62,
+     73,
      1
     ],
     [
@@ -6733,27 +6938,27 @@
     ],
     [
      "MOVE_ICE_BEAM",
-     37,
+     43,
      0
     ],
     [
      "MOVE_ZEN_HEADBUTT",
-     34,
+     40,
      2
     ],
     [
      "MOVE_ROCK_SLIDE",
-     30,
+     36,
      0
     ],
     [
      "MOVE_BLIZZARD",
-     28,
+     33,
      0
     ],
     [
      "MOVE_STONE_EDGE",
-     26,
+     31,
      0
     ]
    ]
@@ -6812,48 +7017,48 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_SANDSEAR_STORM",
-     130,
+     "MOVE_PSYCHIC",
+     109,
      3
     ],
     [
-     "MOVE_PSYCHIC",
-     82,
+     "MOVE_EARTH_POWER",
+     109,
      3
     ],
     [
      "MOVE_EARTHQUAKE",
-     74,
+     100,
      1
     ],
     [
      "MOVE_EXTRASENSORY",
-     66,
+     90,
      3
     ],
     [
      "MOVE_ICE_BEAM",
-     62,
+     84,
      2
     ],
     [
      "MOVE_POWER_GEM",
-     38,
+     52,
      2
     ],
     [
      "MOVE_BODY_PRESS",
-     38,
+     52,
      2
     ],
     [
      "MOVE_ROCK_SLIDE",
-     32,
+     44,
      0
     ],
     [
      "MOVE_SHADOW_BALL",
-     29,
+     39,
      0
     ]
    ]
@@ -6932,11 +7137,6 @@
      3
     ],
     [
-     "MOVE_ROCK_CLIMB",
-     104,
-     3
-    ],
-    [
      "MOVE_EARTHQUAKE",
      99,
      2
@@ -6945,6 +7145,11 @@
      "MOVE_X_SCISSOR",
      92,
      3
+    ],
+    [
+     "MOVE_ROCK_SLIDE",
+     78,
+     1
     ],
     [
      "MOVE_KNOCK_OFF",
@@ -6997,6 +7202,11 @@
      2
     ],
     [
+     "MOVE_DRAGON_PULSE",
+     39,
+     2
+    ],
+    [
      "MOVE_BLIZZARD",
      37,
      0
@@ -7005,16 +7215,11 @@
      "MOVE_DAZZLING_GLEAM",
      33,
      0
-    ],
-    [
-     "MOVE_DRAGON_PULSE",
-     30,
-     0
     ]
    ]
   },
   "SPECIES_CASTFORM_NORMAL": {
-   "maxStatus": 1,
+   "maxStatus": 2,
    "candidates": [
     [
      "MOVE_DOUBLE_EDGE",
@@ -7070,6 +7275,11 @@
      "MOVE_ENERGY_BALL",
      43,
      0
+    ],
+    [
+     "MOVE_TAILWIND",
+     42,
+     4
     ]
    ]
   },
@@ -7167,11 +7377,6 @@
      2
     ],
     [
-     "MOVE_NATURES_MADNESS",
-     55,
-     2
-    ],
-    [
      "MOVE_EARTHQUAKE",
      42,
      0
@@ -7179,6 +7384,11 @@
     [
      "MOVE_DRAGON_PULSE",
      36,
+     2
+    ],
+    [
+     "MOVE_U_TURN",
+     34,
      2
     ],
     [
@@ -7210,6 +7420,11 @@
      "MOVE_FLASH_CANNON",
      94,
      3
+    ],
+    [
+     "MOVE_WISH",
+     73,
+     6
     ],
     [
      "MOVE_THUNDER_WAVE",
@@ -7307,24 +7522,24 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_STEEL_ROLLER",
+     "MOVE_MOUNTAIN_GALE",
      130,
+     3
+    ],
+    [
+     "MOVE_STEEL_ROLLER",
+     108,
+     2
+    ],
+    [
+     "MOVE_EARTHQUAKE",
+     78,
      2
     ],
     [
      "MOVE_ICE_BEAM",
-     90,
+     75,
      1
-    ],
-    [
-     "MOVE_BLIZZARD",
-     90,
-     3
-    ],
-    [
-     "MOVE_EARTHQUAKE",
-     72,
-     0
     ],
     [
      "MOVE_SPIKES",
@@ -7333,27 +7548,27 @@
     ],
     [
      "MOVE_CRUNCH",
-     48,
+     40,
      2
     ],
     [
      "MOVE_IRON_HEAD",
-     48,
-     0
-    ],
-    [
-     "MOVE_DARK_PULSE",
      40,
      0
     ],
     [
+     "MOVE_DARK_PULSE",
+     33,
+     0
+    ],
+    [
      "MOVE_SHADOW_BALL",
-     37,
+     31,
      0
     ],
     [
      "MOVE_BULLDOZE",
-     37,
+     31,
      0
     ]
    ]
@@ -7372,14 +7587,14 @@
      3
     ],
     [
-     "MOVE_SURF",
-     101,
-     3
-    ],
-    [
      "MOVE_HYDRO_PUMP",
      92,
      3
+    ],
+    [
+     "MOVE_SURF",
+     78,
+     1
     ],
     [
      "MOVE_ENCORE",
@@ -7424,6 +7639,11 @@
     [
      "MOVE_SUCKER_PUNCH",
      46,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC_FANGS",
+     43,
      2
     ],
     [
@@ -7563,8 +7783,8 @@
     ],
     [
      "MOVE_DUAL_WINGBEAT",
-     57,
-     3
+     44,
+     1
     ],
     [
      "MOVE_CRUNCH",
@@ -7602,6 +7822,11 @@
      3
     ],
     [
+     "MOVE_METEOR_MASH",
+     58,
+     3
+    ],
+    [
      "MOVE_ZEN_HEADBUTT",
      53,
      3
@@ -7610,11 +7835,6 @@
      "MOVE_PSYCHIC_FANGS",
      52,
      3
-    ],
-    [
-     "MOVE_HARD_PRESS",
-     45,
-     1
     ],
     [
      "MOVE_EARTHQUAKE",
@@ -8022,12 +8242,17 @@
      6
     ],
     [
+     "MOVE_SUPERPOWER",
+     81,
+     2
+    ],
+    [
      "MOVE_LEECH_SEED",
      75,
      6
     ],
     [
-     "MOVE_HEAD_SMASH",
+     "MOVE_OUTRAGE",
      65,
      2
     ],
@@ -8037,8 +8262,8 @@
      1
     ],
     [
-     "MOVE_CRUNCH",
-     35,
+     "MOVE_ROCK_SLIDE",
+     39,
      2
     ],
     [
@@ -8049,11 +8274,6 @@
     [
      "MOVE_HARD_PRESS",
      31,
-     0
-    ],
-    [
-     "MOVE_ROCK_SLIDE",
-     30,
      0
     ]
    ]
@@ -8077,24 +8297,19 @@
      3
     ],
     [
-     "MOVE_SLACK_OFF",
-     90,
-     6
-    ],
-    [
      "MOVE_WILL_O_WISP",
      72,
      4
     ],
     [
+     "MOVE_EARTHQUAKE",
+     56,
+     2
+    ],
+    [
      "MOVE_FOCUS_BLAST",
      53,
      1
-    ],
-    [
-     "MOVE_EARTHQUAKE",
-     43,
-     0
     ],
     [
      "MOVE_POISON_JAB",
@@ -8127,11 +8342,6 @@
      3
     ],
     [
-     "MOVE_ROOST",
-     112,
-     6
-    ],
-    [
      "MOVE_STEEL_BEAM",
      94,
      3
@@ -8147,14 +8357,14 @@
      1
     ],
     [
+     "MOVE_ICE_BEAM",
+     77,
+     2
+    ],
+    [
      "MOVE_YAWN",
      62,
      6
-    ],
-    [
-     "MOVE_ICE_BEAM",
-     59,
-     0
     ],
     [
      "MOVE_BLIZZARD",
@@ -8167,13 +8377,13 @@
      0
     ],
     [
-     "MOVE_SIGNAL_BEAM",
-     38,
-     0
+     "MOVE_GRASS_KNOT",
+     42,
+     2
     ],
     [
-     "MOVE_GRASS_KNOT",
-     32,
+     "MOVE_SIGNAL_BEAM",
+     38,
      0
     ]
    ]
@@ -8208,8 +8418,8 @@
     ],
     [
      "MOVE_U_TURN",
-     35,
-     2
+     27,
+     0
     ]
    ]
   },
@@ -8357,8 +8567,8 @@
      6
     ],
     [
-     "MOVE_VENOSHOCK",
-     38,
+     "MOVE_SLUDGE",
+     58,
      3
     ],
     [
@@ -8412,6 +8622,11 @@
      2
     ],
     [
+     "MOVE_FIRE_PUNCH",
+     40,
+     2
+    ],
+    [
      "MOVE_IRON_HEAD",
      38,
      0
@@ -8419,11 +8634,6 @@
     [
      "MOVE_BRICK_BREAK",
      33,
-     0
-    ],
-    [
-     "MOVE_FIRE_PUNCH",
-     31,
      0
     ]
    ]
@@ -8462,9 +8672,9 @@
      2
     ],
     [
-     "MOVE_FLAMETHROWER",
-     56,
-     2
+     "MOVE_REST",
+     61,
+     6
     ],
     [
      "MOVE_TAUNT",
@@ -8482,30 +8692,20 @@
      0
     ],
     [
-     "MOVE_STOMPING_TANTRUM",
+     "MOVE_FLAMETHROWER",
      43,
      0
     ],
     [
-     "MOVE_COUNTER",
-     40,
-     4
+     "MOVE_STOMPING_TANTRUM",
+     43,
+     0
     ]
    ]
   },
   "SPECIES_VESPIQUEN": {
    "maxStatus": 1,
    "candidates": [
-    [
-     "MOVE_ROOST",
-     130,
-     6
-    ],
-    [
-     "MOVE_U_TURN",
-     130,
-     3
-    ],
     [
      "MOVE_HEAL_ORDER",
      130,
@@ -8517,9 +8717,9 @@
      3
     ],
     [
-     "MOVE_X_SCISSOR",
-     109,
-     3
+     "MOVE_U_TURN",
+     100,
+     1
     ],
     [
      "MOVE_TOXIC",
@@ -8529,6 +8729,11 @@
     [
      "MOVE_HURRICANE",
      96,
+     1
+    ],
+    [
+     "MOVE_X_SCISSOR",
+     84,
      1
     ],
     [
@@ -8547,12 +8752,17 @@
      2
     ],
     [
-     "MOVE_PSYCHIC_NOISE",
-     48,
-     2
+     "MOVE_DESTINY_BOND",
+     60,
+     6
     ],
     [
      "MOVE_CROSS_POISON",
+     37,
+     0
+    ],
+    [
+     "MOVE_PSYCHIC_NOISE",
      37,
      0
     ]
@@ -8562,13 +8772,13 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_TRIPLE_DIVE",
+     "MOVE_WAVE_CRASH",
      130,
      3
     ],
     [
-     "MOVE_WAVE_CRASH",
-     129,
+     "MOVE_LIQUIDATION",
+     83,
      3
     ],
     [
@@ -8583,7 +8793,7 @@
     ],
     [
      "MOVE_CRUNCH",
-     40,
+     42,
      2
     ],
     [
@@ -8593,47 +8803,7 @@
     ],
     [
      "MOVE_BRICK_BREAK",
-     31,
-     0
-    ]
-   ]
-  },
-  "SPECIES_CHERRIM_OVERCAST": {
-   "maxStatus": 1,
-   "candidates": [
-    [
-     "MOVE_PETAL_DANCE",
-     130,
-     3
-    ],
-    [
-     "MOVE_LEECH_SEED",
-     91,
-     6
-    ],
-    [
-     "MOVE_MORNING_SUN",
-     78,
-     6
-    ],
-    [
-     "MOVE_ENERGY_BALL",
-     59,
-     1
-    ],
-    [
-     "MOVE_DAZZLING_GLEAM",
-     28,
-     0
-    ],
-    [
-     "MOVE_DRAINING_KISS",
-     13,
-     0
-    ],
-    [
-     "MOVE_FLASH",
-     8,
+     32,
      0
     ]
    ]
@@ -8670,6 +8840,11 @@
      "MOVE_SURF",
      82,
      1
+    ],
+    [
+     "MOVE_YAWN",
+     62,
+     6
     ],
     [
      "MOVE_ICE_BEAM",
@@ -8723,8 +8898,8 @@
     ],
     [
      "MOVE_U_TURN",
-     51,
-     2
+     39,
+     0
     ],
     [
      "MOVE_FIRE_PUNCH",
@@ -8822,8 +8997,8 @@
      3
     ],
     [
-     "MOVE_RETURN",
-     110,
+     "MOVE_BODY_SLAM",
+     118,
      3
     ],
     [
@@ -8852,11 +9027,6 @@
      2
     ],
     [
-     "MOVE_U_TURN",
-     46,
-     2
-    ],
-    [
      "MOVE_PLAY_ROUGH",
      39,
      0
@@ -8864,6 +9034,11 @@
     [
      "MOVE_ICE_PUNCH",
      37,
+     0
+    ],
+    [
+     "MOVE_U_TURN",
+     35,
      0
     ]
    ]
@@ -8877,6 +9052,11 @@
      3
     ],
     [
+     "MOVE_SHADOW_BALL",
+     90,
+     3
+    ],
+    [
      "MOVE_WILL_O_WISP",
      72,
      4
@@ -8887,19 +9067,24 @@
      2
     ],
     [
-     "MOVE_SHADOW_BALL",
-     69,
-     1
-    ],
-    [
      "MOVE_MOONLIGHT",
      68,
      6
     ],
     [
+     "MOVE_ENERGY_BALL",
+     68,
+     2
+    ],
+    [
      "MOVE_THUNDER_WAVE",
      62,
      4
+    ],
+    [
+     "MOVE_PSYCHIC",
+     61,
+     2
     ],
     [
      "MOVE_POWER_GEM",
@@ -8914,16 +9099,6 @@
     [
      "MOVE_THUNDER",
      53,
-     0
-    ],
-    [
-     "MOVE_ENERGY_BALL",
-     52,
-     0
-    ],
-    [
-     "MOVE_PSYCHIC",
-     47,
      0
     ],
     [
@@ -9012,14 +9187,14 @@
      6
     ],
     [
-     "MOVE_U_TURN",
-     51,
-     2
-    ],
-    [
      "MOVE_SUCKER_PUNCH",
      46,
      2
+    ],
+    [
+     "MOVE_U_TURN",
+     39,
+     0
     ],
     [
      "MOVE_STOMPING_TANTRUM",
@@ -9047,8 +9222,8 @@
      3
     ],
     [
-     "MOVE_GUNK_SHOT",
-     122,
+     "MOVE_POISON_JAB",
+     88,
      3
     ],
     [
@@ -9132,11 +9307,6 @@
      3
     ],
     [
-     "MOVE_PARTING_SHOT",
-     68,
-     6
-    ],
-    [
      "MOVE_ROOST",
      66,
      6
@@ -9197,11 +9367,6 @@
      6
     ],
     [
-     "MOVE_PARTING_SHOT",
-     68,
-     6
-    ],
-    [
      "MOVE_PSYCHIC",
      52,
      0
@@ -9242,13 +9407,13 @@
      3
     ],
     [
-     "MOVE_HIGH_HORSEPOWER",
-     82,
+     "MOVE_DRAGON_RUSH",
+     65,
      3
     ],
     [
-     "MOVE_DRAGON_RUSH",
-     65,
+     "MOVE_STOMPING_TANTRUM",
+     51,
      3
     ],
     [
@@ -9352,6 +9517,11 @@
      6
     ],
     [
+     "MOVE_BODY_PRESS",
+     36,
+     2
+    ],
+    [
      "MOVE_CRUNCH",
      35,
      2
@@ -9379,11 +9549,6 @@
     [
      "MOVE_ROCK_SLIDE",
      30,
-     0
-    ],
-    [
-     "MOVE_BODY_PRESS",
-     28,
      0
     ]
    ]
@@ -9452,8 +9617,8 @@
      3
     ],
     [
-     "MOVE_NOXIOUS_TORQUE",
-     130,
+     "MOVE_GUNK_SHOT",
+     122,
      3
     ],
     [
@@ -9627,6 +9792,11 @@
      3
     ],
     [
+     "MOVE_KNOCK_OFF",
+     84,
+     3
+    ],
+    [
      "MOVE_ICICLE_CRASH",
      82,
      3
@@ -9635,11 +9805,6 @@
      "MOVE_LOW_SWEEP",
      42,
      2
-    ],
-    [
-     "MOVE_LASH_OUT",
-     39,
-     1
     ],
     [
      "MOVE_POISON_JAB",
@@ -9692,14 +9857,14 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_BODY_SLAM",
-     118,
+     "MOVE_DOUBLE_EDGE",
+     130,
      3
     ],
     [
-     "MOVE_DOUBLE_EDGE",
-     100,
-     1
+     "MOVE_BODY_SLAM",
+     118,
+     3
     ],
     [
      "MOVE_WISH",
@@ -9707,14 +9872,19 @@
      6
     ],
     [
+     "MOVE_EARTHQUAKE",
+     81,
+     2
+    ],
+    [
      "MOVE_POWER_WHIP",
      69,
      2
     ],
     [
-     "MOVE_EARTHQUAKE",
+     "MOVE_HAMMER_ARM",
      62,
-     0
+     2
     ],
     [
      "MOVE_KNOCK_OFF",
@@ -9735,11 +9905,6 @@
      "MOVE_ROCK_SLIDE",
      40,
      0
-    ],
-    [
-     "MOVE_BODY_PRESS",
-     39,
-     0
     ]
    ]
   },
@@ -9747,14 +9912,9 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_HIGH_HORSEPOWER",
-     117,
-     3
-    ],
-    [
      "MOVE_EARTHQUAKE",
-     100,
-     1
+     130,
+     3
     ],
     [
      "MOVE_GLARE",
@@ -9762,9 +9922,19 @@
      6
     ],
     [
+     "MOVE_ROCK_SLIDE",
+     92,
+     3
+    ],
+    [
      "MOVE_MEGAHORN",
      84,
      2
+    ],
+    [
+     "MOVE_DRILL_RUN",
+     83,
+     3
     ],
     [
      "MOVE_STONE_EDGE",
@@ -9775,11 +9945,6 @@
      "MOVE_POISON_JAB",
      72,
      2
-    ],
-    [
-     "MOVE_ROCK_SLIDE",
-     71,
-     1
     ],
     [
      "MOVE_HAMMER_ARM",
@@ -9912,11 +10077,6 @@
      3
     ],
     [
-     "MOVE_SLACK_OFF",
-     98,
-     6
-    ],
-    [
      "MOVE_WILL_O_WISP",
      94,
      6
@@ -9925,6 +10085,11 @@
      "MOVE_TOXIC",
      81,
      6
+    ],
+    [
+     "MOVE_THUNDERBOLT",
+     40,
+     2
     ],
     [
      "MOVE_SCORCHING_SANDS",
@@ -9940,11 +10105,6 @@
      "MOVE_FOCUS_BLAST",
      36,
      2
-    ],
-    [
-     "MOVE_THUNDERBOLT",
-     31,
-     0
     ]
    ]
   },
@@ -10098,8 +10258,8 @@
     ],
     [
      "MOVE_X_SCISSOR",
-     49,
-     0
+     64,
+     2
     ],
     [
      "MOVE_DOUBLE_EDGE",
@@ -10177,11 +10337,6 @@
      2
     ],
     [
-     "MOVE_DUAL_WINGBEAT",
-     83,
-     3
-    ],
-    [
      "MOVE_KNOCK_OFF",
      68,
      2
@@ -10197,14 +10352,19 @@
      2
     ],
     [
+     "MOVE_DUAL_WINGBEAT",
+     64,
+     1
+    ],
+    [
      "MOVE_SKY_UPPERCUT",
      58,
      2
     ],
     [
      "MOVE_U_TURN",
-     56,
-     2
+     43,
+     0
     ]
    ]
   },
@@ -10230,11 +10390,6 @@
      "MOVE_SUPERPOWER",
      81,
      2
-    ],
-    [
-     "MOVE_AURORA_VEIL",
-     58,
-     6
     ],
     [
      "MOVE_ICICLE_SPEAR",
@@ -10280,11 +10435,6 @@
      "MOVE_TRI_ATTACK",
      103,
      3
-    ],
-    [
-     "MOVE_RECOVER",
-     94,
-     6
     ],
     [
      "MOVE_DISCHARGE",
@@ -10532,14 +10682,14 @@
      4
     ],
     [
+     "MOVE_SPIKES",
+     62,
+     6
+    ],
+    [
      "MOVE_HEX",
      58,
      3
-    ],
-    [
-     "MOVE_AURORA_VEIL",
-     58,
-     6
     ],
     [
      "MOVE_THUNDERBOLT",
@@ -10577,19 +10727,24 @@
      1
     ],
     [
+     "MOVE_WILL_O_WISP",
+     94,
+     6
+    ],
+    [
      "MOVE_THUNDER_WAVE",
      81,
      6
     ],
     [
-     "MOVE_WILL_O_WISP",
-     72,
-     4
-    ],
-    [
      "MOVE_SHADOW_BALL",
      70,
      1
+    ],
+    [
+     "MOVE_PAIN_SPLIT",
+     62,
+     6
     ],
     [
      "MOVE_HEX",
@@ -10867,11 +11022,6 @@
      2
     ],
     [
-     "MOVE_KNOCK_OFF",
-     52,
-     2
-    ],
-    [
      "MOVE_AQUA_TAIL",
      40,
      2
@@ -10907,24 +11057,14 @@
      3
     ],
     [
-     "MOVE_HEAD_SMASH",
-     58,
-     2
-    ],
-    [
-     "MOVE_KNOCK_OFF",
-     47,
+     "MOVE_EARTHQUAKE",
+     56,
      2
     ],
     [
      "MOVE_FIRE_PUNCH",
      46,
      1
-    ],
-    [
-     "MOVE_EARTHQUAKE",
-     43,
-     0
     ],
     [
      "MOVE_SUCKER_PUNCH",
@@ -10935,6 +11075,16 @@
      "MOVE_POISON_JAB",
      34,
      0
+    ],
+    [
+     "MOVE_IRON_HEAD",
+     28,
+     0
+    ],
+    [
+     "MOVE_HARD_PRESS",
+     28,
+     0
     ]
    ]
   },
@@ -10942,14 +11092,24 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_SCALD",
-     130,
-     3
-    ],
-    [
      "MOVE_WAVE_CRASH",
      118,
      3
+    ],
+    [
+     "MOVE_SCALD",
+     100,
+     1
+    ],
+    [
+     "MOVE_SUPERPOWER",
+     96,
+     2
+    ],
+    [
+     "MOVE_ICE_BEAM",
+     77,
+     2
     ],
     [
      "MOVE_MEGAHORN",
@@ -10957,14 +11117,9 @@
      2
     ],
     [
-     "MOVE_ENCORE",
-     62,
-     6
-    ],
-    [
-     "MOVE_ICE_BEAM",
-     59,
-     0
+     "MOVE_AIR_SLASH",
+     57,
+     2
     ],
     [
      "MOVE_SACRED_SWORD",
@@ -10979,16 +11134,6 @@
     [
      "MOVE_BLIZZARD",
      45,
-     0
-    ],
-    [
-     "MOVE_AIR_SLASH",
-     44,
-     0
-    ],
-    [
-     "MOVE_GRASS_KNOT",
-     32,
      0
     ]
    ]
@@ -11032,13 +11177,13 @@
      2
     ],
     [
-     "MOVE_U_TURN",
-     51,
+     "MOVE_STOMPING_TANTRUM",
+     46,
      2
     ],
     [
-     "MOVE_STOMPING_TANTRUM",
-     46,
+     "MOVE_SEED_BOMB",
+     42,
      2
     ],
     [
@@ -11067,9 +11212,19 @@
      3
     ],
     [
-     "MOVE_SUCKER_PUNCH",
-     92,
+     "MOVE_FOUL_PLAY",
+     108,
      3
+    ],
+    [
+     "MOVE_THUNDER_WAVE",
+     96,
+     6
+    ],
+    [
+     "MOVE_GUNK_SHOT",
+     91,
+     2
     ],
     [
      "MOVE_PARTING_SHOT",
@@ -11082,19 +11237,14 @@
      6
     ],
     [
-     "MOVE_THUNDER_WAVE",
-     74,
-     4
-    ],
-    [
      "MOVE_PLAY_ROUGH",
      62,
      2
     ],
     [
      "MOVE_U_TURN",
-     51,
-     2
+     39,
+     0
     ],
     [
      "MOVE_SEED_BOMB",
@@ -11109,11 +11259,6 @@
     [
      "MOVE_PSYCHIC_FANGS",
      37,
-     0
-    ],
-    [
-     "MOVE_X_SCISSOR",
-     33,
      0
     ]
    ]
@@ -11147,23 +11292,18 @@
      2
     ],
     [
-     "MOVE_KNOCK_OFF",
-     52,
-     2
-    ],
-    [
-     "MOVE_FOCUS_BLAST",
-     52,
-     2
-    ],
-    [
      "MOVE_PLAY_ROUGH",
      52,
      2
     ],
     [
-     "MOVE_U_TURN",
-     47,
+     "MOVE_FOCUS_BLAST",
+     40,
+     0
+    ],
+    [
+     "MOVE_CRUNCH",
+     38,
      2
     ],
     [
@@ -11187,19 +11327,14 @@
      3
     ],
     [
+     "MOVE_WILL_O_WISP",
+     94,
+     6
+    ],
+    [
      "MOVE_SUPERPOWER",
      88,
      2
-    ],
-    [
-     "MOVE_WILL_O_WISP",
-     72,
-     4
-    ],
-    [
-     "MOVE_PARTING_SHOT",
-     68,
-     6
     ],
     [
      "MOVE_YAWN",
@@ -11207,7 +11342,7 @@
      6
     ],
     [
-     "MOVE_KNOCK_OFF",
+     "MOVE_PLAY_ROUGH",
      52,
      2
     ],
@@ -11242,13 +11377,18 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_SCALD",
+     "MOVE_SUPERPOWER",
      130,
-     3
+     2
     ],
     [
      "MOVE_SURF",
-     82,
+     107,
+     3
+    ],
+    [
+     "MOVE_SCALD",
+     100,
      1
     ],
     [
@@ -11257,7 +11397,7 @@
      2
     ],
     [
-     "MOVE_KNOCK_OFF",
+     "MOVE_PLAY_ROUGH",
      69,
      2
     ],
@@ -11279,11 +11419,6 @@
     [
      "MOVE_ROCK_SLIDE",
      44,
-     0
-    ],
-    [
-     "MOVE_LOW_SWEEP",
-     42,
      0
     ]
    ]
@@ -11314,6 +11449,11 @@
     [
      "MOVE_HIGH_HORSEPOWER",
      62,
+     2
+    ],
+    [
+     "MOVE_LOW_KICK",
+     44,
      2
     ],
     [
@@ -11369,6 +11509,11 @@
     [
      "MOVE_STOMPING_TANTRUM",
      39,
+     0
+    ],
+    [
+     "MOVE_HEAT_CRASH",
+     36,
      0
     ]
    ]
@@ -11457,6 +11602,11 @@
      2
     ],
     [
+     "MOVE_POISON_JAB",
+     44,
+     2
+    ],
+    [
      "MOVE_SMART_STRIKE",
      44,
      3
@@ -11470,11 +11620,6 @@
      "MOVE_ROCK_SLIDE",
      35,
      2
-    ],
-    [
-     "MOVE_POISON_JAB",
-     34,
-     0
     ]
    ]
   },
@@ -11492,6 +11637,16 @@
      3
     ],
     [
+     "MOVE_WISH",
+     101,
+     6
+    ],
+    [
+     "MOVE_THUNDER_WAVE",
+     96,
+     6
+    ],
+    [
      "MOVE_DAZZLING_GLEAM",
      82,
      3
@@ -11500,11 +11655,6 @@
      "MOVE_ENCORE",
      75,
      6
-    ],
-    [
-     "MOVE_THUNDER_WAVE",
-     74,
-     4
     ],
     [
      "MOVE_FLAMETHROWER",
@@ -11593,16 +11743,31 @@
    "candidates": [
     [
      "MOVE_EARTHQUAKE",
-     100,
-     1
+     130,
+     3
     ],
     [
      "MOVE_LIQUIDATION",
-     78,
-     1
+     101,
+     3
+    ],
+    [
+     "MOVE_TOXIC",
+     81,
+     6
+    ],
+    [
+     "MOVE_POISON_JAB",
+     72,
+     2
     ],
     [
      "MOVE_KNOCK_OFF",
+     68,
+     2
+    ],
+    [
+     "MOVE_POWER_WHIP",
      68,
      2
     ],
@@ -11620,16 +11785,6 @@
      "MOVE_STOMPING_TANTRUM",
      56,
      1
-    ],
-    [
-     "MOVE_POISON_JAB",
-     55,
-     0
-    ],
-    [
-     "MOVE_DRAIN_PUNCH",
-     55,
-     2
     ],
     [
      "MOVE_ROCK_SLIDE",
@@ -11782,14 +11937,14 @@
      6
     ],
     [
-     "MOVE_LOW_KICK",
-     56,
-     2
-    ],
-    [
      "MOVE_POISON_JAB",
      53,
      0
+    ],
+    [
+     "MOVE_PSYCHO_CUT",
+     39,
+     2
     ]
    ]
   },
@@ -11817,11 +11972,6 @@
      3
     ],
     [
-     "MOVE_LUNGE",
-     83,
-     3
-    ],
-    [
      "MOVE_TOXIC",
      81,
      6
@@ -11830,6 +11980,11 @@
      "MOVE_EARTHQUAKE",
      68,
      2
+    ],
+    [
+     "MOVE_U_TURN",
+     53,
+     1
     ],
     [
      "MOVE_ROCK_SLIDE",
@@ -12022,14 +12177,14 @@
      4
     ],
     [
+     "MOVE_EARTHQUAKE",
+     62,
+     2
+    ],
+    [
      "MOVE_YAWN",
      62,
      6
-    ],
-    [
-     "MOVE_EARTHQUAKE",
-     48,
-     0
     ],
     [
      "MOVE_HAMMER_ARM",
@@ -12037,8 +12192,13 @@
      2
     ],
     [
-     "MOVE_U_TURN",
-     39,
+     "MOVE_ZEN_HEADBUTT",
+     38,
+     2
+    ],
+    [
+     "MOVE_ROCK_SLIDE",
+     36,
      2
     ],
     [
@@ -12047,8 +12207,8 @@
      0
     ],
     [
-     "MOVE_ROCK_SLIDE",
-     28,
+     "MOVE_U_TURN",
+     30,
      0
     ]
    ]
@@ -12072,14 +12232,14 @@
      3
     ],
     [
+     "MOVE_SKITTER_SMACK",
+     118,
+     3
+    ],
+    [
      "MOVE_EARTHQUAKE",
      114,
      2
-    ],
-    [
-     "MOVE_X_SCISSOR",
-     108,
-     3
     ],
     [
      "MOVE_TOXIC",
@@ -12092,13 +12252,13 @@
      2
     ],
     [
-     "MOVE_POISON_JAB",
-     63,
-     0
+     "MOVE_BODY_PRESS",
+     66,
+     2
     ],
     [
-     "MOVE_BODY_PRESS",
-     51,
+     "MOVE_POISON_JAB",
+     63,
      0
     ],
     [
@@ -12197,11 +12357,6 @@
      0
     ],
     [
-     "MOVE_COSMIC_POWER",
-     52,
-     6
-    ],
-    [
      "MOVE_ENERGY_BALL",
      52,
      0
@@ -12292,14 +12447,19 @@
      3
     ],
     [
-     "MOVE_AQUA_TAIL",
-     86,
+     "MOVE_LIQUIDATION",
+     83,
      3
     ],
     [
      "MOVE_ROCK_SLIDE",
      75,
      3
+    ],
+    [
+     "MOVE_EARTHQUAKE",
+     66,
+     2
     ],
     [
      "MOVE_STONE_EDGE",
@@ -12312,23 +12472,18 @@
      2
     ],
     [
-     "MOVE_EARTHQUAKE",
-     51,
-     0
+     "MOVE_CRUNCH",
+     42,
+     2
     ],
     [
-     "MOVE_CRUNCH",
+     "MOVE_BODY_PRESS",
      42,
      2
     ],
     [
      "MOVE_IRON_HEAD",
      33,
-     0
-    ],
-    [
-     "MOVE_BULLDOZE",
-     26,
      0
     ]
    ]
@@ -12337,48 +12492,48 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_HEAD_SMASH",
+     "MOVE_ROCK_CLIMB",
      130,
      3
     ],
     [
-     "MOVE_ROCK_CLIMB",
-     79,
+     "MOVE_ROCK_SLIDE",
+     127,
      3
     ],
     [
      "MOVE_DUAL_WINGBEAT",
-     72,
+     116,
      3
     ],
     [
      "MOVE_EARTHQUAKE",
-     58,
+     95,
      0
     ],
     [
      "MOVE_KNOCK_OFF",
-     58,
-     2
-    ],
-    [
-     "MOVE_U_TURN",
-     47,
+     95,
      2
     ],
     [
      "MOVE_CRUNCH",
-     43,
+     70,
      2
     ],
     [
      "MOVE_WING_ATTACK",
-     40,
+     65,
      3
     ],
     [
+     "MOVE_U_TURN",
+     59,
+     0
+    ],
+    [
      "MOVE_BULLDOZE",
-     30,
+     49,
      0
     ]
    ]
@@ -12477,14 +12632,14 @@
      2
     ],
     [
-     "MOVE_U_TURN",
-     51,
-     2
-    ],
-    [
      "MOVE_ROCK_BLAST",
      42,
      2
+    ],
+    [
+     "MOVE_U_TURN",
+     39,
+     0
     ],
     [
      "MOVE_BULLET_SEED",
@@ -12678,8 +12833,8 @@
     ],
     [
      "MOVE_FLASH_CANNON",
-     40,
-     0
+     52,
+     2
     ],
     [
      "MOVE_SIGNAL_BEAM",
@@ -12689,71 +12844,6 @@
     [
      "MOVE_WATER_PULSE",
      22,
-     0
-    ]
-   ]
-  },
-  "SPECIES_SAWSBUCK_SPRING": {
-   "maxStatus": 1,
-   "candidates": [
-    [
-     "MOVE_DOUBLE_EDGE",
-     130,
-     3
-    ],
-    [
-     "MOVE_GRAV_APPLE",
-     99,
-     3
-    ],
-    [
-     "MOVE_BODY_SLAM",
-     91,
-     1
-    ],
-    [
-     "MOVE_LEECH_SEED",
-     75,
-     6
-    ],
-    [
-     "MOVE_HORN_LEECH",
-     73,
-     3
-    ],
-    [
-     "MOVE_MEGAHORN",
-     69,
-     2
-    ],
-    [
-     "MOVE_SYNTHESIS",
-     66,
-     6
-    ],
-    [
-     "MOVE_THUNDER_WAVE",
-     62,
-     4
-    ],
-    [
-     "MOVE_JUMP_KICK",
-     58,
-     2
-    ],
-    [
-     "MOVE_KNOCK_OFF",
-     56,
-     2
-    ],
-    [
-     "MOVE_ZEN_HEADBUTT",
-     44,
-     2
-    ],
-    [
-     "MOVE_PLAY_ROUGH",
-     43,
      0
     ]
    ]
@@ -12908,8 +12998,8 @@
     ],
     [
      "MOVE_VENOSHOCK",
-     34,
-     1
+     44,
+     3
     ],
     [
      "MOVE_DAZZLING_GLEAM",
@@ -12988,6 +13078,41 @@
     ]
    ]
   },
+  "SPECIES_ALOMOMOLA": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_WAVE_CRASH",
+     130,
+     3
+    ],
+    [
+     "MOVE_WISH",
+     83,
+     6
+    ],
+    [
+     "MOVE_LIQUIDATION",
+     83,
+     3
+    ],
+    [
+     "MOVE_KNOCK_OFF",
+     56,
+     2
+    ],
+    [
+     "MOVE_PLAY_ROUGH",
+     43,
+     0
+    ],
+    [
+     "MOVE_BODY_SLAM",
+     20,
+     0
+    ]
+   ]
+  },
   "SPECIES_GALVANTULA": {
    "maxStatus": 1,
    "candidates": [
@@ -13013,8 +13138,8 @@
     ],
     [
      "MOVE_SIGNAL_BEAM",
-     61,
-     1
+     79,
+     3
     ],
     [
      "MOVE_STICKY_WEB",
@@ -13127,9 +13252,9 @@
      2
     ],
     [
-     "MOVE_RETURN",
-     23,
-     0
+     "MOVE_SPARK",
+     47,
+     2
     ]
    ]
   },
@@ -13222,6 +13347,11 @@
      0
     ],
     [
+     "MOVE_SHADOW_BALL",
+     60,
+     2
+    ],
+    [
      "MOVE_SIGNAL_BEAM",
      57,
      2
@@ -13234,11 +13364,6 @@
     [
      "MOVE_FLASH_CANNON",
      49,
-     0
-    ],
-    [
-     "MOVE_SHADOW_BALL",
-     46,
      0
     ]
    ]
@@ -13272,24 +13397,24 @@
      6
     ],
     [
+     "MOVE_ENERGY_BALL",
+     52,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     47,
+     2
+    ],
+    [
      "MOVE_HEX",
      42,
      3
     ],
     [
-     "MOVE_ENERGY_BALL",
-     40,
-     0
-    ],
-    [
      "MOVE_DAZZLING_GLEAM",
      39,
      2
-    ],
-    [
-     "MOVE_PSYCHIC",
-     36,
-     0
     ]
    ]
   },
@@ -13313,18 +13438,18 @@
     ],
     [
      "MOVE_EARTHQUAKE",
-     52,
-     0
+     68,
+     2
+    ],
+    [
+     "MOVE_POISON_JAB",
+     49,
+     2
     ],
     [
      "MOVE_ROCK_CLIMB",
      44,
      2
-    ],
-    [
-     "MOVE_POISON_JAB",
-     38,
-     0
     ],
     [
      "MOVE_IRON_HEAD",
@@ -13442,6 +13567,11 @@
      3
     ],
     [
+     "MOVE_SLUDGE_BOMB",
+     96,
+     2
+    ],
+    [
      "MOVE_SIGNAL_BEAM",
      92,
      3
@@ -13452,14 +13582,14 @@
      6
     ],
     [
+     "MOVE_FOCUS_BLAST",
+     81,
+     2
+    ],
+    [
      "MOVE_RECOVER",
      74,
      6
-    ],
-    [
-     "MOVE_SLUDGE_BOMB",
-     74,
-     0
     ],
     [
      "MOVE_GIGA_DRAIN",
@@ -13470,11 +13600,6 @@
      "MOVE_SPIKES",
      62,
      6
-    ],
-    [
-     "MOVE_FOCUS_BLAST",
-     62,
-     0
     ],
     [
      "MOVE_ENERGY_BALL",
@@ -13547,48 +13672,48 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_TRIPLE_KICK",
+     "MOVE_AXE_KICK",
      130,
      3
     ],
     [
-     "MOVE_AXE_KICK",
-     125,
-     3
-    ],
-    [
      "MOVE_TRIPLE_AXEL",
-     75,
+     78,
      2
     ],
     [
+     "MOVE_DRAIN_PUNCH",
+     74,
+     3
+    ],
+    [
      "MOVE_KNOCK_OFF",
-     55,
+     57,
      2
     ],
     [
      "MOVE_U_TURN",
-     46,
+     47,
      2
     ],
     [
      "MOVE_POISON_JAB",
-     44,
+     46,
      0
     ],
     [
      "MOVE_ROCK_SLIDE",
-     35,
+     37,
      0
     ],
     [
      "MOVE_DUAL_CHOP",
-     34,
+     35,
      2
     ],
     [
      "MOVE_STONE_EDGE",
-     31,
+     32,
      0
     ]
    ]
@@ -13792,13 +13917,13 @@
      2
     ],
     [
-     "MOVE_IRON_HEAD",
-     35,
-     0
+     "MOVE_ROCK_SLIDE",
+     39,
+     2
     ],
     [
-     "MOVE_ROCK_SLIDE",
-     30,
+     "MOVE_IRON_HEAD",
+     35,
      0
     ]
    ]
@@ -13827,6 +13952,11 @@
      6
     ],
     [
+     "MOVE_FOUL_PLAY",
+     96,
+     3
+    ],
+    [
      "MOVE_PARTING_SHOT",
      81,
      6
@@ -13840,11 +13970,6 @@
      "MOVE_BONE_RUSH",
      46,
      2
-    ],
-    [
-     "MOVE_LASH_OUT",
-     46,
-     1
     ],
     [
      "MOVE_U_TURN",
@@ -14037,6 +14162,11 @@
      1
     ],
     [
+     "MOVE_GIGA_DRAIN",
+     42,
+     2
+    ],
+    [
      "MOVE_PSYCHIC",
      36,
      0
@@ -14045,11 +14175,6 @@
      "MOVE_HURRICANE",
      36,
      2
-    ],
-    [
-     "MOVE_GIGA_DRAIN",
-     32,
-     0
     ],
     [
      "MOVE_AIR_SLASH",
@@ -14427,7 +14552,7 @@
      3
     ],
     [
-     "MOVE_PAIN_SPLIT",
+     "MOVE_SPIKES",
      62,
      6
     ],
@@ -14467,13 +14592,13 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_BURN_UP",
+     "MOVE_OVERHEAT",
      130,
      3
     ],
     [
-     "MOVE_OVERHEAT",
-     100,
+     "MOVE_FLAMETHROWER",
+     94,
      3
     ],
     [
@@ -14482,23 +14607,38 @@
      6
     ],
     [
-     "MOVE_LUSTER_PURGE",
-     84,
+     "MOVE_PSYCHIC",
+     83,
      3
     ],
     [
-     "MOVE_PSYCHIC",
-     65,
+     "MOVE_PSYSHOCK",
+     64,
      3
+    ],
+    [
+     "MOVE_GRASS_KNOT",
+     39,
+     2
+    ],
+    [
+     "MOVE_SHADOW_BALL",
+     38,
+     2
     ],
     [
      "MOVE_FOCUS_BLAST",
-     28,
+     36,
      0
     ],
     [
      "MOVE_SCORCHING_SANDS",
-     28,
+     36,
+     0
+    ],
+    [
+     "MOVE_NIGHT_SHADE",
+     27,
      0
     ]
    ]
@@ -14507,14 +14647,14 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_NIGHT_DAZE",
-     112,
-     3
-    ],
-    [
      "MOVE_SCALD",
      100,
      1
+    ],
+    [
+     "MOVE_DARK_PULSE",
+     99,
+     3
     ],
     [
      "MOVE_SURF",
@@ -14527,19 +14667,24 @@
      2
     ],
     [
-     "MOVE_DARK_PULSE",
-     76,
-     1
+     "MOVE_ICE_BEAM",
+     77,
+     2
     ],
     [
-     "MOVE_ICE_BEAM",
-     59,
-     0
+     "MOVE_SPIKES",
+     62,
+     6
     ],
     [
      "MOVE_EXTRASENSORY",
      51,
      2
+    ],
+    [
+     "MOVE_NIGHT_SLASH",
+     51,
+     3
     ],
     [
      "MOVE_BLIZZARD",
@@ -14628,8 +14773,8 @@
     ],
     [
      "MOVE_OVERHEAT",
-     83,
-     3
+     64,
+     1
     ],
     [
      "MOVE_DUAL_WINGBEAT",
@@ -14643,8 +14788,8 @@
     ],
     [
      "MOVE_U_TURN",
-     39,
-     2
+     30,
+     0
     ]
    ]
   },
@@ -14654,6 +14799,11 @@
     [
      "MOVE_BUG_BUZZ",
      130,
+     3
+    ],
+    [
+     "MOVE_POLLEN_PUFF",
+     125,
      3
     ],
     [
@@ -14667,24 +14817,19 @@
      3
     ],
     [
-     "MOVE_SIGNAL_BEAM",
-     92,
-     3
-    ],
-    [
      "MOVE_SLEEP_POWDER",
      91,
      6
     ],
     [
+     "MOVE_ENERGY_BALL",
+     81,
+     2
+    ],
+    [
      "MOVE_STUN_SPORE",
      68,
      6
-    ],
-    [
-     "MOVE_ENERGY_BALL",
-     62,
-     0
     ],
     [
      "MOVE_PSYCHIC",
@@ -14712,13 +14857,13 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_BURN_UP",
+     "MOVE_BURNING_JEALOUSY",
      130,
      3
     ],
     [
-     "MOVE_BURNING_JEALOUSY",
-     122,
+     "MOVE_OVERHEAT",
+     107,
      3
     ],
     [
@@ -14728,23 +14873,28 @@
     ],
     [
      "MOVE_HYPER_VOICE",
-     62,
+     66,
      3
     ],
     [
      "MOVE_HYPER_BEAM",
-     43,
+     46,
      3
     ],
     [
      "MOVE_SCORCHING_SANDS",
-     39,
+     42,
      2
     ],
     [
      "MOVE_EARTH_POWER",
-     34,
+     36,
      0
+    ],
+    [
+     "MOVE_DARK_PULSE",
+     34,
+     2
     ]
    ]
   },
@@ -14812,14 +14962,14 @@
      6
     ],
     [
+     "MOVE_STEEL_ROLLER",
+     100,
+     2
+    ],
+    [
      "MOVE_LEAF_BLADE",
      86,
      3
-    ],
-    [
-     "MOVE_SYNTHESIS",
-     79,
-     6
     ],
     [
      "MOVE_LEECH_SEED",
@@ -14862,14 +15012,19 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_PSYCHO_BOOST",
+     "MOVE_PSYCHIC",
      130,
      3
     ],
     [
-     "MOVE_PSYCHIC",
-     73,
+     "MOVE_PSYSHOCK",
+     99,
      3
+    ],
+    [
+     "MOVE_THUNDERBOLT",
+     63,
+     0
     ],
     [
      "MOVE_THUNDER_WAVE",
@@ -14877,24 +15032,29 @@
      4
     ],
     [
-     "MOVE_THUNDERBOLT",
-     35,
-     0
-    ],
-    [
      "MOVE_ENERGY_BALL",
-     34,
+     62,
      0
     ],
     [
      "MOVE_DARK_PULSE",
-     27,
+     49,
      0
     ],
     [
      "MOVE_SHADOW_BALL",
-     25,
+     46,
      0
+    ],
+    [
+     "MOVE_SIGNAL_BEAM",
+     44,
+     0
+    ],
+    [
+     "MOVE_DISARMING_VOICE",
+     31,
+     2
     ]
    ]
   },
@@ -14902,53 +15062,48 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_IRON_HEAD",
+     "MOVE_CLOSE_COMBAT",
      130,
+     2
+    ],
+    [
+     "MOVE_POLTERGEIST",
+     129,
+     3
+    ],
+    [
+     "MOVE_IRON_HEAD",
+     117,
      3
     ],
     [
      "MOVE_HEAD_SMASH",
-     117,
+     105,
      2
     ],
     [
      "MOVE_SHADOW_BALL",
-     86,
-     1
+     101,
+     3
     ],
     [
      "MOVE_FLASH_CANNON",
-     83,
-     1
+     98,
+     3
     ],
     [
      "MOVE_SACRED_SWORD",
-     81,
+     73,
      2
     ],
     [
-     "MOVE_SHADOW_CLAW",
-     61,
-     1
-    ],
-    [
-     "MOVE_IRON_DEFENSE",
-     55,
-     6
-    ],
-    [
      "MOVE_ROCK_SLIDE",
-     54,
+     49,
      0
     ],
     [
      "MOVE_AIR_SLASH",
-     54,
-     0
-    ],
-    [
-     "MOVE_BRICK_BREAK",
-     43,
+     49,
      0
     ]
    ]
@@ -14967,8 +15122,8 @@
      2
     ],
     [
-     "MOVE_FOUL_PLAY",
-     82,
+     "MOVE_KNOCK_OFF",
+     84,
      3
     ],
     [
@@ -15007,48 +15162,43 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_CROSS_CHOP",
+     "MOVE_SUPERPOWER",
      130,
      3
     ],
     [
+     "MOVE_CROSS_CHOP",
+     78,
+     3
+    ],
+    [
      "MOVE_ROCK_SLIDE",
-     107,
+     64,
      3
     ],
     [
      "MOVE_STONE_EDGE",
-     94,
+     56,
      3
     ],
     [
-     "MOVE_BRICK_BREAK",
-     66,
-     1
-    ],
-    [
      "MOVE_EARTHQUAKE",
-     65,
+     39,
      0
     ],
     [
      "MOVE_POISON_JAB",
-     64,
+     38,
      0
     ],
     [
      "MOVE_LIQUIDATION",
-     60,
-     2
-    ],
-    [
-     "MOVE_X_SCISSOR",
-     55,
+     35,
      2
     ],
     [
      "MOVE_WATERFALL",
-     43,
+     26,
      0
     ]
    ]
@@ -15167,8 +15317,8 @@
      3
     ],
     [
-     "MOVE_ROCK_CLIMB",
-     79,
+     "MOVE_ROCK_SLIDE",
+     78,
      3
     ],
     [
@@ -15418,18 +15568,18 @@
     ],
     [
      "MOVE_SLUDGE_BOMB",
-     53,
-     0
+     69,
+     2
+    ],
+    [
+     "MOVE_FIRE_BLAST",
+     58,
+     2
     ],
     [
      "MOVE_FLAMETHROWER",
      49,
      0
-    ],
-    [
-     "MOVE_MUDDY_WATER",
-     48,
-     2
     ],
     [
      "MOVE_SCALD",
@@ -15438,11 +15588,6 @@
     ],
     [
      "MOVE_ICE_BEAM",
-     45,
-     0
-    ],
-    [
-     "MOVE_FIRE_BLAST",
      45,
      0
     ],
@@ -15482,6 +15627,11 @@
      3
     ],
     [
+     "MOVE_THUNDER_WAVE",
+     96,
+     6
+    ],
+    [
      "MOVE_FOUL_PLAY",
      78,
      2
@@ -15490,11 +15640,6 @@
      "MOVE_SPIKES",
      75,
      6
-    ],
-    [
-     "MOVE_THUNDER_WAVE",
-     74,
-     4
     ],
     [
      "MOVE_PSYCHIC",
@@ -15857,6 +16002,11 @@
      3
     ],
     [
+     "MOVE_ROOST",
+     104,
+     6
+    ],
+    [
      "MOVE_BRAVE_BIRD",
      99,
      2
@@ -15872,9 +16022,14 @@
      6
     ],
     [
-     "MOVE_U_TURN",
-     56,
+     "MOVE_DUAL_WINGBEAT",
+     52,
      2
+    ],
+    [
+     "MOVE_U_TURN",
+     43,
+     0
     ],
     [
      "MOVE_LOW_SWEEP",
@@ -15882,14 +16037,9 @@
      0
     ],
     [
-     "MOVE_DUAL_WINGBEAT",
-     40,
-     0
-    ],
-    [
      "MOVE_PSYCHO_CUT",
-     27,
-     0
+     35,
+     2
     ]
    ]
   },
@@ -15908,8 +16058,13 @@
     ],
     [
      "MOVE_WILL_O_WISP",
-     72,
-     4
+     94,
+     6
+    ],
+    [
+     "MOVE_BLAZE_KICK",
+     77,
+     3
     ],
     [
      "MOVE_PARTING_SHOT",
@@ -15932,18 +16087,13 @@
      0
     ],
     [
-     "MOVE_FIRE_PUNCH",
-     46,
-     1
+     "MOVE_DRAIN_PUNCH",
+     38,
+     2
     ],
     [
      "MOVE_IRON_HEAD",
      31,
-     0
-    ],
-    [
-     "MOVE_U_TURN",
-     27,
      0
     ],
     [
@@ -15982,29 +16132,29 @@
      6
     ],
     [
+     "MOVE_PSYCHIC",
+     55,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     55,
+     2
+    ],
+    [
      "MOVE_ICE_BEAM",
      52,
      0
     ],
     [
-     "MOVE_PSYCHIC",
-     42,
-     0
-    ],
-    [
-     "MOVE_ENERGY_BALL",
-     42,
-     0
-    ],
-    [
      "MOVE_BLIZZARD",
-     40,
-     0
+     52,
+     2
     ],
     [
      "MOVE_SHADOW_BALL",
-     38,
-     0
+     49,
+     2
     ]
    ]
   },
@@ -16048,8 +16198,8 @@
     ],
     [
      "MOVE_FLASH_CANNON",
-     35,
-     0
+     46,
+     2
     ],
     [
      "MOVE_AIR_SLASH",
@@ -16077,9 +16227,14 @@
      3
     ],
     [
-     "MOVE_BRICK_BREAK",
-     51,
+     "MOVE_DRAIN_PUNCH",
+     61,
      3
+    ],
+    [
+     "MOVE_CRABHAMMER",
+     46,
+     2
     ],
     [
      "MOVE_EARTHQUAKE",
@@ -16098,11 +16253,6 @@
     ],
     [
      "MOVE_ROCK_SLIDE",
-     27,
-     0
-    ],
-    [
-     "MOVE_LIQUIDATION",
      27,
      0
     ]
@@ -16177,13 +16327,13 @@
      6
     ],
     [
-     "MOVE_ENERGY_BALL",
-     51,
-     0
+     "MOVE_PSYCHIC",
+     55,
+     2
     ],
     [
-     "MOVE_PSYCHIC",
-     42,
+     "MOVE_ENERGY_BALL",
+     51,
      0
     ],
     [
@@ -16202,55 +16352,60 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_ROCK_CLIMB",
+     "MOVE_CLOSE_COMBAT",
      130,
+     2
+    ],
+    [
+     "MOVE_ROCK_CLIMB",
+     95,
      3
     ],
     [
      "MOVE_ROCK_SLIDE",
-     127,
+     94,
      3
     ],
     [
      "MOVE_PLAY_ROUGH",
-     95,
+     69,
+     2
+    ],
+    [
+     "MOVE_DRILL_RUN",
+     57,
      2
     ],
     [
      "MOVE_SUCKER_PUNCH",
-     77,
+     56,
      2
     ],
     [
      "MOVE_PSYCHIC_FANGS",
-     73,
+     53,
      2
     ],
     [
      "MOVE_CRUNCH",
-     70,
+     51,
      2
     ],
     [
      "MOVE_IRON_HEAD",
-     62,
-     0
-    ],
-    [
-     "MOVE_DRILL_RUN",
-     61,
-     0
-    ],
-    [
-     "MOVE_BRICK_BREAK",
-     53,
+     45,
      0
     ]
    ]
   },
   "SPECIES_TOXAPEX": {
-   "maxStatus": 1,
+   "maxStatus": 2,
    "candidates": [
+    [
+     "MOVE_RECOVER",
+     130,
+     6
+    ],
     [
      "MOVE_GUNK_SHOT",
      130,
@@ -16270,6 +16425,11 @@
      "MOVE_LIQUIDATION",
      74,
      3
+    ],
+    [
+     "MOVE_TOXIC_SPIKES",
+     62,
+     6
     ],
     [
      "MOVE_SCALD",
@@ -16502,11 +16662,6 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_OVERHEAT",
-     130,
-     3
-    ],
-    [
      "MOVE_SLUDGE_BOMB",
      124,
      3
@@ -16515,6 +16670,11 @@
      "MOVE_HEAT_WAVE",
      104,
      3
+    ],
+    [
+     "MOVE_OVERHEAT",
+     100,
+     1
     ],
     [
      "MOVE_WILL_O_WISP",
@@ -16617,23 +16777,28 @@
      3
     ],
     [
+     "MOVE_SYNTHESIS",
+     81,
+     6
+    ],
+    [
      "MOVE_TRIPLE_AXEL",
      81,
      2
     ],
     [
      "MOVE_PLAY_ROUGH",
-     50,
-     0
+     65,
+     2
+    ],
+    [
+     "MOVE_LOW_SWEEP",
+     52,
+     2
     ],
     [
      "MOVE_U_TURN",
      45,
-     0
-    ],
-    [
-     "MOVE_LOW_SWEEP",
-     40,
      0
     ]
    ]
@@ -16687,19 +16852,39 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_PSYCHO_BOOST",
+     "MOVE_PSYCHIC",
      130,
      3
     ],
     [
-     "MOVE_PSYCHIC",
-     73,
+     "MOVE_HYPER_VOICE",
+     125,
      3
     ],
     [
-     "MOVE_HYPER_VOICE",
-     69,
+     "MOVE_PSYSHOCK",
+     99,
      3
+    ],
+    [
+     "MOVE_FOUL_PLAY",
+     78,
+     2
+    ],
+    [
+     "MOVE_FOCUS_BLAST",
+     68,
+     0
+    ],
+    [
+     "MOVE_THUNDERBOLT",
+     63,
+     0
+    ],
+    [
+     "MOVE_THUNDER",
+     63,
+     0
     ],
     [
      "MOVE_YAWN",
@@ -16707,33 +16892,13 @@
      6
     ],
     [
-     "MOVE_FOUL_PLAY",
-     43,
-     2
-    ],
-    [
-     "MOVE_FOCUS_BLAST",
-     38,
-     0
-    ],
-    [
-     "MOVE_THUNDERBOLT",
-     35,
-     0
-    ],
-    [
-     "MOVE_THUNDER",
-     35,
-     0
-    ],
-    [
      "MOVE_ENERGY_BALL",
-     34,
+     62,
      0
     ],
     [
      "MOVE_SHADOW_BALL",
-     25,
+     46,
      0
     ]
    ]
@@ -16757,17 +16922,17 @@
      0
     ],
     [
-     "MOVE_U_TURN",
-     39,
-     2
-    ],
-    [
      "MOVE_SUCKER_PUNCH",
      39,
      2
     ],
     [
      "MOVE_ROCK_SLIDE",
+     30,
+     0
+    ],
+    [
+     "MOVE_U_TURN",
      30,
      0
     ],
@@ -16782,14 +16947,19 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_LEECH_LIFE",
-     125,
-     3
+     "MOVE_CLOSE_COMBAT",
+     130,
+     2
     ],
     [
      "MOVE_IRON_HEAD",
-     100,
-     1
+     130,
+     3
+    ],
+    [
+     "MOVE_LEECH_LIFE",
+     125,
+     3
     ],
     [
      "MOVE_U_TURN",
@@ -16804,11 +16974,6 @@
     [
      "MOVE_LIQUIDATION",
      70,
-     2
-    ],
-    [
-     "MOVE_SUCKER_PUNCH",
-     62,
      2
     ],
     [
@@ -16847,14 +17012,14 @@
      3
     ],
     [
+     "MOVE_SLUDGE_BOMB",
+     68,
+     2
+    ],
+    [
      "MOVE_SHADOW_BALL",
      66,
      3
-    ],
-    [
-     "MOVE_SLUDGE_BOMB",
-     52,
-     0
     ],
     [
      "MOVE_ENERGY_BALL",
@@ -16947,11 +17112,6 @@
      2
     ],
     [
-     "MOVE_U_TURN",
-     43,
-     2
-    ],
-    [
      "MOVE_PLAY_ROUGH",
      36,
      0
@@ -16963,6 +17123,11 @@
     ],
     [
      "MOVE_ROCK_SLIDE",
+     33,
+     0
+    ],
+    [
+     "MOVE_U_TURN",
      33,
      0
     ]
@@ -17092,6 +17257,11 @@
      2
     ],
     [
+     "MOVE_THUNDER_WAVE",
+     81,
+     6
+    ],
+    [
      "MOVE_SHADOW_CLAW",
      75,
      3
@@ -17102,9 +17272,9 @@
      4
     ],
     [
-     "MOVE_THUNDER_WAVE",
-     62,
-     4
+     "MOVE_DRAIN_PUNCH",
+     72,
+     2
     ],
     [
      "MOVE_PAIN_SPLIT",
@@ -17167,6 +17337,11 @@
      3
     ],
     [
+     "MOVE_ROOST",
+     125,
+     6
+    ],
+    [
      "MOVE_DRAGON_ENERGY",
      95,
      3
@@ -17198,17 +17373,17 @@
     ],
     [
      "MOVE_FLAMETHROWER",
-     33,
-     0
+     43,
+     2
+    ],
+    [
+     "MOVE_ICE_BEAM",
+     39,
+     2
     ],
     [
      "MOVE_EARTH_POWER",
      32,
-     0
-    ],
-    [
-     "MOVE_ICE_BEAM",
-     30,
      0
     ],
     [
@@ -17462,9 +17637,19 @@
      3
     ],
     [
+     "MOVE_SUPERPOWER",
+     105,
+     2
+    ],
+    [
      "MOVE_DRUM_BEATING",
      99,
      3
+    ],
+    [
+     "MOVE_LEECH_SEED",
+     75,
+     6
     ],
     [
      "MOVE_HIGH_HORSEPOWER",
@@ -17482,18 +17667,13 @@
      2
     ],
     [
-     "MOVE_U_TURN",
-     51,
+     "MOVE_DRAIN_PUNCH",
+     49,
      2
     ],
     [
-     "MOVE_LOW_SWEEP",
-     34,
-     0
-    ],
-    [
-     "MOVE_BRICK_BREAK",
-     32,
+     "MOVE_U_TURN",
+     39,
      0
     ]
    ]
@@ -17522,13 +17702,18 @@
      2
     ],
     [
+     "MOVE_GUNK_SHOT",
+     52,
+     2
+    ],
+    [
      "MOVE_JUMP_KICK",
      39,
      2
     ],
     [
-     "MOVE_U_TURN",
-     32,
+     "MOVE_IRON_HEAD",
+     35,
      2
     ],
     [
@@ -17537,8 +17722,8 @@
      2
     ],
     [
-     "MOVE_IRON_HEAD",
-     27,
+     "MOVE_U_TURN",
+     25,
      0
     ]
    ]
@@ -17558,8 +17743,18 @@
     ],
     [
      "MOVE_ICE_BEAM",
-     59,
-     0
+     77,
+     2
+    ],
+    [
+     "MOVE_BLIZZARD",
+     58,
+     2
+    ],
+    [
+     "MOVE_AIR_SLASH",
+     57,
+     2
     ],
     [
      "MOVE_DARK_PULSE",
@@ -17567,19 +17762,14 @@
      2
     ],
     [
-     "MOVE_BLIZZARD",
-     45,
-     0
-    ],
-    [
-     "MOVE_AIR_SLASH",
-     44,
-     0
-    ],
-    [
      "MOVE_SHADOW_BALL",
-     39,
-     0
+     51,
+     2
+    ],
+    [
+     "MOVE_MUD_SHOT",
+     35,
+     2
     ]
    ]
   },
@@ -17667,6 +17857,11 @@
      6
     ],
     [
+     "MOVE_TAILWIND",
+     55,
+     6
+    ],
+    [
      "MOVE_HEAVY_SLAM",
      53,
      1
@@ -17697,9 +17892,14 @@
      3
     ],
     [
-     "MOVE_PSYSHOCK",
-     76,
-     1
+     "MOVE_EXTRASENSORY",
+     107,
+     3
+    ],
+    [
+     "MOVE_SIGNAL_BEAM",
+     92,
+     3
     ],
     [
      "MOVE_STICKY_WEB",
@@ -17725,11 +17925,6 @@
      "MOVE_HYPNOSIS",
      60,
      6
-    ],
-    [
-     "MOVE_STRUGGLE_BUG",
-     56,
-     3
     ],
     [
      "MOVE_SHADOW_BALL",
@@ -17782,24 +17977,24 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_DOUBLE_EDGE",
-     130,
-     3
-    ],
-    [
      "MOVE_HEADLONG_RUSH",
      116,
      2
     ],
     [
-     "MOVE_BODY_SLAM",
-     91,
+     "MOVE_DOUBLE_EDGE",
+     100,
      1
     ],
     [
      "MOVE_THUNDER_WAVE",
-     74,
-     4
+     96,
+     6
+    ],
+    [
+     "MOVE_BODY_SLAM",
+     91,
+     1
     ],
     [
      "MOVE_FOUL_PLAY",
@@ -17822,48 +18017,48 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_WAVE_CRASH",
+     "MOVE_HEAD_SMASH",
      130,
      3
     ],
     [
-     "MOVE_HEAD_SMASH",
-     125,
-     3
-    ],
-    [
      "MOVE_SUPERPOWER",
-     95,
+     99,
      2
     ],
     [
      "MOVE_LIQUIDATION",
-     83,
+     87,
      3
     ],
     [
      "MOVE_ROCK_CLIMB",
-     77,
+     79,
      3
     ],
     [
+     "MOVE_WATERFALL",
+     64,
+     1
+    ],
+    [
      "MOVE_EARTHQUAKE",
-     51,
+     53,
      0
     ],
     [
      "MOVE_POISON_JAB",
-     45,
+     47,
      0
     ],
     [
      "MOVE_PSYCHIC_FANGS",
-     43,
+     44,
      2
     ],
     [
      "MOVE_CRUNCH",
-     42,
+     43,
      2
     ]
    ]
@@ -17905,6 +18100,11 @@
      "MOVE_FIRE_FANG",
      34,
      2
+    ],
+    [
+     "MOVE_JAW_LOCK",
+     32,
+     2
     ]
    ]
   },
@@ -17922,8 +18122,8 @@
      6
     ],
     [
-     "MOVE_OVERHEAT",
-     100,
+     "MOVE_BLAZING_TORQUE",
+     110,
      3
     ],
     [
@@ -17982,24 +18182,24 @@
      6
     ],
     [
+     "MOVE_DRAGON_RUSH",
+     65,
+     3
+    ],
+    [
      "MOVE_STICKY_WEB",
      58,
      6
     ],
     [
-     "MOVE_DRAGON_CLAW",
-     57,
-     3
-    ],
-    [
-     "MOVE_U_TURN",
-     43,
-     2
-    ],
-    [
      "MOVE_SUCKER_PUNCH",
      39,
      2
+    ],
+    [
+     "MOVE_U_TURN",
+     33,
+     0
     ],
     [
      "MOVE_DUAL_WINGBEAT",
@@ -18132,11 +18332,6 @@
      1
     ],
     [
-     "MOVE_U_TURN",
-     56,
-     2
-    ],
-    [
      "MOVE_TAILWIND",
      55,
      6
@@ -18262,6 +18457,11 @@
      3
     ],
     [
+     "MOVE_WILL_O_WISP",
+     94,
+     6
+    ],
+    [
      "MOVE_LUNGE",
      84,
      3
@@ -18272,11 +18472,6 @@
      3
     ],
     [
-     "MOVE_WILL_O_WISP",
-     72,
-     4
-    ],
-    [
      "MOVE_LEECH_LIFE",
      70,
      3
@@ -18284,11 +18479,6 @@
     [
      "MOVE_POWER_WHIP",
      60,
-     2
-    ],
-    [
-     "MOVE_KNOCK_OFF",
-     43,
      2
     ]
    ]
@@ -18357,19 +18547,19 @@
      6
     ],
     [
+     "MOVE_PSYCHIC",
+     88,
+     2
+    ],
+    [
      "MOVE_GIGA_DRAIN",
      79,
      2
     ],
     [
-     "MOVE_PSYCHIC",
-     68,
-     0
-    ],
-    [
      "MOVE_HEX",
-     61,
-     1
+     79,
+     3
     ],
     [
      "MOVE_PSYSHOCK",
@@ -18382,29 +18572,29 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_MIST_BALL",
+     "MOVE_MOONBLAST",
      130,
      3
     ],
     [
-     "MOVE_MOONBLAST",
-     121,
-     3
-    ],
-    [
      "MOVE_PSYCHIC",
-     100,
+     108,
      3
     ],
     [
      "MOVE_DAZZLING_GLEAM",
-     77,
+     82,
      3
     ],
     [
      "MOVE_MYSTICAL_FIRE",
-     66,
+     72,
      2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     63,
+     1
     ],
     [
      "MOVE_THUNDER_WAVE",
@@ -18413,17 +18603,17 @@
     ],
     [
      "MOVE_GIGA_DRAIN",
-     39,
+     42,
      0
     ],
     [
      "MOVE_DARK_PULSE",
-     38,
+     41,
      0
     ],
     [
      "MOVE_SHADOW_BALL",
-     35,
+     38,
      0
     ]
    ]
@@ -18447,14 +18637,14 @@
      3
     ],
     [
+     "MOVE_THUNDER_WAVE",
+     81,
+     6
+    ],
+    [
      "MOVE_PLAY_ROUGH",
      77,
      3
-    ],
-    [
-     "MOVE_THUNDER_WAVE",
-     62,
-     4
     ],
     [
      "MOVE_POWER_WHIP",
@@ -18552,16 +18742,6 @@
      3
     ],
     [
-     "MOVE_THUNDER_WAVE",
-     81,
-     6
-    ],
-    [
-     "MOVE_KNOCK_OFF",
-     77,
-     2
-    ],
-    [
      "MOVE_PLAY_ROUGH",
      77,
      2
@@ -18577,8 +18757,18 @@
      2
     ],
     [
+     "MOVE_THUNDER_WAVE",
+     62,
+     4
+    ],
+    [
      "MOVE_CRUNCH",
      56,
+     2
+    ],
+    [
+     "MOVE_SEED_BOMB",
+     52,
      2
     ],
     [
@@ -18607,6 +18797,11 @@
      6
     ],
     [
+     "MOVE_WILL_O_WISP",
+     94,
+     6
+    ],
+    [
      "MOVE_SHADOW_BALL",
      90,
      3
@@ -18620,11 +18815,6 @@
      "MOVE_EARTH_POWER",
      82,
      2
-    ],
-    [
-     "MOVE_WILL_O_WISP",
-     72,
-     4
     ],
     [
      "MOVE_SCALD",
@@ -18697,8 +18887,23 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_PSYCHO_BOOST",
+     "MOVE_GLACIATE",
      130,
+     3
+    ],
+    [
+     "MOVE_ICE_BEAM",
+     118,
+     3
+    ],
+    [
+     "MOVE_FREEZING_GLARE",
+     118,
+     3
+    ],
+    [
+     "MOVE_PSYCHIC",
+     105,
      3
     ],
     [
@@ -18707,24 +18912,9 @@
      6
     ],
     [
-     "MOVE_GLACIATE",
-     90,
-     3
-    ],
-    [
-     "MOVE_ICE_BEAM",
-     81,
-     3
-    ],
-    [
      "MOVE_THUNDER_WAVE",
      81,
      6
-    ],
-    [
-     "MOVE_FREEZING_GLARE",
-     81,
-     3
     ],
     [
      "MOVE_ENCORE",
@@ -18733,27 +18923,27 @@
     ],
     [
      "MOVE_THUNDERBOLT",
-     40,
+     58,
      2
     ],
     [
      "MOVE_FOCUS_BLAST",
-     38,
+     55,
      0
     ],
     [
      "MOVE_SHADOW_BALL",
-     32,
+     48,
      2
     ],
     [
      "MOVE_THUNDER",
-     31,
+     46,
      0
     ],
     [
      "MOVE_ENERGY_BALL",
-     31,
+     45,
      0
     ]
    ]
@@ -18817,8 +19007,13 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_MOONBLAST",
+     "MOVE_ALLURING_VOICE",
      130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
      3
     ],
     [
@@ -18827,33 +19022,28 @@
      6
     ],
     [
-     "MOVE_DAZZLING_GLEAM",
-     82,
-     3
-    ],
-    [
      "MOVE_MYSTICAL_FIRE",
-     72,
-     2
-    ],
-    [
-     "MOVE_GIGA_DRAIN",
-     55,
+     66,
      2
     ],
     [
      "MOVE_ENERGY_BALL",
-     51,
-     0
+     62,
+     2
     ],
     [
      "MOVE_PSYCHIC",
-     42,
-     0
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
     ],
     [
      "MOVE_PSYSHOCK",
-     32,
+     30,
      0
     ]
    ]
@@ -19022,11 +19212,6 @@
      6
     ],
     [
-     "MOVE_HEAD_SMASH",
-     75,
-     2
-    ],
-    [
      "MOVE_AURORA_VEIL",
      70,
      6
@@ -19167,29 +19352,19 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_BOLT_BEAK",
-     125,
+     "MOVE_OUTRAGE",
+     130,
      3
     ],
     [
      "MOVE_DRAGON_RUSH",
-     124,
+     65,
      3
     ],
     [
-     "MOVE_EARTHQUAKE",
-     100,
-     0
-    ],
-    [
-     "MOVE_THUNDER_PUNCH",
-     87,
-     1
-    ],
-    [
-     "MOVE_DRAGON_CLAW",
-     85,
-     1
+     "MOVE_BOLT_BEAK",
+     65,
+     3
     ],
     [
      "MOVE_THUNDER_WAVE",
@@ -19197,23 +19372,33 @@
      4
     ],
     [
-     "MOVE_ROCK_SLIDE",
-     58,
+     "MOVE_HIGH_HORSEPOWER",
+     61,
+     2
+    ],
+    [
+     "MOVE_EARTHQUAKE",
+     52,
      0
     ],
     [
-     "MOVE_STOMPING_TANTRUM",
-     56,
-     0
+     "MOVE_THUNDER_PUNCH",
+     46,
+     1
     ],
     [
      "MOVE_STONE_EDGE",
-     51,
-     0
+     34,
+     2
     ],
     [
-     "MOVE_FLAMETHROWER",
-     35,
+     "MOVE_FIRE_FANG",
+     32,
+     2
+    ],
+    [
+     "MOVE_ROCK_SLIDE",
+     30,
      0
     ]
    ]
@@ -19232,28 +19417,28 @@
      3
     ],
     [
+     "MOVE_GLACIATE",
+     98,
+     3
+    ],
+    [
+     "MOVE_THUNDER_WAVE",
+     81,
+     6
+    ],
+    [
      "MOVE_THUNDER_PUNCH",
      72,
      1
     ],
     [
-     "MOVE_ICE_BEAM",
-     68,
-     1
-    ],
-    [
-     "MOVE_THUNDER_WAVE",
-     62,
-     4
+     "MOVE_STOMPING_TANTRUM",
+     61,
+     2
     ],
     [
      "MOVE_ROCK_SLIDE",
      48,
-     0
-    ],
-    [
-     "MOVE_STOMPING_TANTRUM",
-     47,
      0
     ],
     [
@@ -19333,23 +19518,18 @@
     ],
     [
      "MOVE_LIQUIDATION",
-     86,
-     1
+     112,
+     3
+    ],
+    [
+     "MOVE_GLACIATE",
+     94,
+     3
     ],
     [
      "MOVE_WATERFALL",
      82,
      1
-    ],
-    [
-     "MOVE_ICE_BEAM",
-     65,
-     1
-    ],
-    [
-     "MOVE_AURORA_VEIL",
-     58,
-     6
     ],
     [
      "MOVE_CRUNCH",
@@ -19392,9 +19572,9 @@
      6
     ],
     [
-     "MOVE_DRAGON_CLAW",
-     64,
-     1
+     "MOVE_DRAGON_RUSH",
+     94,
+     3
     ],
     [
      "MOVE_THUNDER_WAVE",
@@ -19402,14 +19582,19 @@
      4
     ],
     [
-     "MOVE_U_TURN",
-     56,
-     2
-    ],
-    [
      "MOVE_PSYCHIC_FANGS",
      52,
      2
+    ],
+    [
+     "MOVE_SHADOW_BALL",
+     43,
+     3
+    ],
+    [
+     "MOVE_U_TURN",
+     43,
+     0
     ],
     [
      "MOVE_FLAMETHROWER",
@@ -19420,11 +19605,6 @@
      "MOVE_PHANTOM_FORCE",
      38,
      3
-    ],
-    [
-     "MOVE_SHADOW_BALL",
-     33,
-     1
     ],
     [
      "MOVE_FIRE_BLAST",
@@ -19662,11 +19842,6 @@
      2
     ],
     [
-     "MOVE_U_TURN",
-     110,
-     3
-    ],
-    [
      "MOVE_ROCK_SLIDE",
      101,
      3
@@ -19680,6 +19855,11 @@
      "MOVE_X_SCISSOR",
      92,
      3
+    ],
+    [
+     "MOVE_U_TURN",
+     85,
+     1
     ],
     [
      "MOVE_BRICK_BREAK",
@@ -19738,8 +19918,8 @@
     ],
     [
      "MOVE_ICE_PUNCH",
-     31,
-     0
+     40,
+     2
     ],
     [
      "MOVE_HARD_PRESS",
@@ -19777,9 +19957,9 @@
      2
     ],
     [
-     "MOVE_PHANTOM_FORCE",
-     31,
-     3
+     "MOVE_THRASH",
+     34,
+     2
     ]
    ]
   },
@@ -19792,18 +19972,18 @@
      3
     ],
     [
-     "MOVE_NOXIOUS_TORQUE",
-     130,
-     3
-    ],
-    [
      "MOVE_GUNK_SHOT",
      122,
      3
     ],
     [
-     "MOVE_DRAIN_PUNCH",
-     61,
+     "MOVE_POISON_JAB",
+     88,
+     3
+    ],
+    [
+     "MOVE_SKY_UPPERCUT",
+     65,
      3
     ],
     [
@@ -19817,13 +19997,13 @@
      2
     ],
     [
-     "MOVE_U_TURN",
-     35,
-     2
-    ],
-    [
      "MOVE_ROCK_SLIDE",
      30,
+     0
+    ],
+    [
+     "MOVE_U_TURN",
+     27,
      0
     ]
    ]
@@ -19868,8 +20048,8 @@
     ],
     [
      "MOVE_LIQUIDATION",
-     34,
-     0
+     44,
+     2
     ]
    ]
   },
@@ -20012,6 +20192,11 @@
      0
     ],
     [
+     "MOVE_SPIKES",
+     62,
+     6
+    ],
+    [
      "MOVE_DRILL_RUN",
      55,
      2
@@ -20057,6 +20242,11 @@
      3
     ],
     [
+     "MOVE_ENCORE",
+     75,
+     6
+    ],
+    [
      "MOVE_AURORA_VEIL",
      70,
      6
@@ -20087,19 +20277,19 @@
    "maxStatus": 2,
    "candidates": [
     [
+     "MOVE_FOUL_PLAY",
+     130,
+     3
+    ],
+    [
      "MOVE_DARK_PULSE",
-     100,
-     1
+     108,
+     3
     ],
     [
      "MOVE_PARTING_SHOT",
      81,
      6
-    ],
-    [
-     "MOVE_POWER_GEM",
-     77,
-     2
     ],
     [
      "MOVE_ENCORE",
@@ -20112,38 +20302,28 @@
      4
     ],
     [
-     "MOVE_THUNDERBOLT",
-     71,
-     0
+     "MOVE_POWER_GEM",
+     62,
+     2
     ],
     [
      "MOVE_THUNDER",
-     71,
+     59,
      0
     ],
     [
-     "MOVE_SNARL",
+     "MOVE_THUNDERBOLT",
      58,
-     1
+     0
     ],
     [
      "MOVE_ICY_WIND",
-     40,
-     0
-    ],
-    [
-     "MOVE_PLAY_ROUGH",
-     38,
+     43,
      2
     ],
     [
      "MOVE_WATER_PULSE",
-     34,
-     0
-    ],
-    [
-     "MOVE_CHILLING_WATER",
-     30,
+     28,
      0
     ]
    ]
@@ -20162,6 +20342,11 @@
      3
     ],
     [
+     "MOVE_ROCK_CLIMB",
+     65,
+     3
+    ],
+    [
      "MOVE_THUNDER_WAVE",
      62,
      4
@@ -20170,11 +20355,6 @@
      "MOVE_EARTHQUAKE",
      61,
      2
-    ],
-    [
-     "MOVE_STONE_EDGE",
-     56,
-     3
     ],
     [
      "MOVE_ROCK_SLIDE",
@@ -20262,8 +20442,18 @@
    "maxStatus": 1,
    "candidates": [
     [
+     "MOVE_DRACO_METEOR",
+     130,
+     3
+    ],
+    [
      "MOVE_LEAF_STORM",
      130,
+     3
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     83,
      3
     ],
     [
@@ -20277,29 +20467,24 @@
      6
     ],
     [
-     "MOVE_ENERGY_BALL",
-     64,
-     1
+     "MOVE_DRAGON_PULSE",
+     72,
+     3
     ],
     [
-     "MOVE_DRAGON_PULSE",
-     55,
-     1
+     "MOVE_STUN_SPORE",
+     68,
+     6
+    ],
+    [
+     "MOVE_FLAMETHROWER",
+     64,
+     2
     ],
     [
      "MOVE_SLUDGE_BOMB",
      53,
      0
-    ],
-    [
-     "MOVE_FLAMETHROWER",
-     49,
-     0
-    ],
-    [
-     "MOVE_DRAGON_HAMMER",
-     40,
-     3
     ],
     [
      "MOVE_EXTRASENSORY",
@@ -20332,13 +20517,33 @@
      6
     ],
     [
+     "MOVE_POLTERGEIST",
+     81,
+     3
+    ],
+    [
      "MOVE_SHADOW_BONE",
      72,
      3
     ],
     [
+     "MOVE_EARTHQUAKE",
+     62,
+     2
+    ],
+    [
      "MOVE_BONEMERANG",
      62,
+     2
+    ],
+    [
+     "MOVE_FIRE_PUNCH",
+     60,
+     3
+    ],
+    [
+     "MOVE_HEAD_SMASH",
+     60,
      2
     ],
     [
@@ -20347,28 +20552,8 @@
      0
     ],
     [
-     "MOVE_EARTHQUAKE",
-     48,
-     0
-    ],
-    [
-     "MOVE_FIRE_PUNCH",
-     46,
-     1
-    ],
-    [
      "MOVE_IRON_HEAD",
      31,
-     0
-    ],
-    [
-     "MOVE_ROCK_SLIDE",
-     28,
-     0
-    ],
-    [
-     "MOVE_THUNDER_PUNCH",
-     26,
      0
     ]
    ]
@@ -20378,12 +20563,12 @@
    "candidates": [
     [
      "MOVE_PLAY_ROUGH",
-     100,
-     1
+     130,
+     3
     ],
     [
-     "MOVE_PSYCHO_BOOST",
-     96,
+     "MOVE_ZEN_HEADBUTT",
+     116,
      3
     ],
     [
@@ -20502,6 +20687,11 @@
      3
     ],
     [
+     "MOVE_WILL_O_WISP",
+     94,
+     6
+    ],
+    [
      "MOVE_PLAY_ROUGH",
      85,
      1
@@ -20510,11 +20700,6 @@
      "MOVE_TOXIC",
      81,
      6
-    ],
-    [
-     "MOVE_WILL_O_WISP",
-     72,
-     4
     ],
     [
      "MOVE_SLUDGE",
@@ -20530,6 +20715,11 @@
      "MOVE_OVERHEAT",
      65,
      0
+    ],
+    [
+     "MOVE_PAIN_SPLIT",
+     62,
+     6
     ],
     [
      "MOVE_THUNDER",
@@ -20677,11 +20867,6 @@
      2
     ],
     [
-     "MOVE_SURF",
-     52,
-     2
-    ],
-    [
      "MOVE_PSYSHOCK",
      51,
      1
@@ -20704,6 +20889,11 @@
     [
      "MOVE_FIRE_BLAST",
      43,
+     0
+    ],
+    [
+     "MOVE_SURF",
+     40,
      0
     ]
    ]
@@ -20747,11 +20937,6 @@
      6
     ],
     [
-     "MOVE_U_TURN",
-     51,
-     2
-    ],
-    [
      "MOVE_IRON_HEAD",
      46,
      0
@@ -20763,6 +20948,11 @@
     ],
     [
      "MOVE_BRICK_BREAK",
+     39,
+     0
+    ],
+    [
+     "MOVE_U_TURN",
      39,
      0
     ]
@@ -20827,13 +21017,18 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_FLARE_BLITZ",
+     "MOVE_RAGING_FURY",
      130,
      3
     ],
     [
+     "MOVE_FLARE_BLITZ",
+     129,
+     3
+    ],
+    [
      "MOVE_HEAD_SMASH",
-     107,
+     105,
      3
     ],
     [
@@ -20843,17 +21038,12 @@
     ],
     [
      "MOVE_ROCK_SLIDE",
-     65,
+     64,
      3
     ],
     [
-     "MOVE_HEAT_CRASH",
-     45,
-     1
-    ],
-    [
      "MOVE_PLAY_ROUGH",
-     37,
+     36,
      0
     ],
     [
@@ -20902,14 +21092,14 @@
      3
     ],
     [
+     "MOVE_TAUNT",
+     55,
+     6
+    ],
+    [
      "MOVE_THUNDER",
      42,
      1
-    ],
-    [
-     "MOVE_TAUNT",
-     42,
-     4
     ],
     [
      "MOVE_SWIFT",
@@ -20922,34 +21112,34 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_ERUPTION",
+     "MOVE_BURN_UP",
      130,
      3
     ],
     [
      "MOVE_OVERHEAT",
-     118,
+     100,
      3
     ],
     [
      "MOVE_WILL_O_WISP",
-     72,
-     4
+     94,
+     6
     ],
     [
      "MOVE_INFERNAL_PARADE",
-     68,
+     58,
      3
     ],
     [
      "MOVE_SHADOW_BALL",
-     48,
-     1
+     53,
+     3
     ],
     [
      "MOVE_FOCUS_BLAST",
-     33,
-     0
+     36,
+     2
     ]
    ]
   },
@@ -20957,53 +21147,48 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_AQUA_TAIL",
+     "MOVE_WAVE_CRASH",
      130,
      3
     ],
     [
-     "MOVE_SUCKER_PUNCH",
-     124,
+     "MOVE_KNOCK_OFF",
+     100,
      3
     ],
     [
      "MOVE_LIQUIDATION",
-     96,
-     1
+     83,
+     3
+    ],
+    [
+     "MOVE_SUCKER_PUNCH",
+     82,
+     3
     ],
     [
      "MOVE_MEGAHORN",
-     94,
+     62,
      2
     ],
     [
-     "MOVE_LASH_OUT",
-     69,
-     1
-    ],
-    [
-     "MOVE_POISON_JAB",
-     68,
-     0
-    ],
-    [
-     "MOVE_ENCORE",
-     62,
-     6
+     "MOVE_SACRED_SWORD",
+     58,
+     2
     ],
     [
      "MOVE_ICE_BEAM",
-     53,
+     46,
+     2
+    ],
+    [
+     "MOVE_POISON_JAB",
+     45,
      0
     ],
     [
      "MOVE_DRILL_RUN",
-     49,
-     0
-    ],
-    [
-     "MOVE_BRICK_BREAK",
-     47,
+     32,
      0
     ]
    ]
@@ -21012,8 +21197,13 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_AXE_KICK",
+     "MOVE_CLOSE_COMBAT",
      130,
+     3
+    ],
+    [
+     "MOVE_AXE_KICK",
+     108,
      3
     ],
     [
@@ -21022,19 +21212,19 @@
      6
     ],
     [
+     "MOVE_LEECH_SEED",
+     75,
+     6
+    ],
+    [
      "MOVE_LEAF_BLADE",
-     88,
+     73,
      3
     ],
     [
      "MOVE_PETAL_BLIZZARD",
-     88,
+     73,
      3
-    ],
-    [
-     "MOVE_LEECH_SEED",
-     75,
-     6
     ],
     [
      "MOVE_STUN_SPORE",
@@ -21042,14 +21232,14 @@
      6
     ],
     [
-     "MOVE_LOW_SWEEP",
-     51,
-     1
+     "MOVE_POISON_JAB",
+     49,
+     2
     ],
     [
-     "MOVE_POISON_JAB",
-     46,
-     0
+     "MOVE_ICE_SPINNER",
+     36,
+     2
     ]
    ]
   },
@@ -21077,6 +21267,11 @@
      2
     ],
     [
+     "MOVE_FOCUS_BLAST",
+     92,
+     2
+    ],
+    [
      "MOVE_SLUDGE_BOMB",
      86,
      0
@@ -21085,11 +21280,6 @@
      "MOVE_WILL_O_WISP",
      72,
      4
-    ],
-    [
-     "MOVE_FOCUS_BLAST",
-     71,
-     0
     ],
     [
      "MOVE_PSYCHIC",
@@ -21112,6 +21302,11 @@
    "maxStatus": 1,
    "candidates": [
     [
+     "MOVE_PSYCHIC",
+     130,
+     3
+    ],
+    [
      "MOVE_HURRICANE",
      113,
      3
@@ -21122,9 +21317,14 @@
      3
     ],
     [
-     "MOVE_PSYCHIC",
-     100,
-     1
+     "MOVE_ROOST",
+     103,
+     6
+    ],
+    [
+     "MOVE_HEAT_WAVE",
+     91,
+     2
     ],
     [
      "MOVE_PSYSHOCK",
@@ -21150,11 +21350,6 @@
      "MOVE_DAZZLING_GLEAM",
      42,
      0
-    ],
-    [
-     "MOVE_ICY_WIND",
-     32,
-     0
     ]
    ]
   },
@@ -21162,48 +21357,48 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_DRAGON_PULSE",
+     "MOVE_DRACO_METEOR",
      130,
      3
     ],
     [
-     "MOVE_IRON_TAIL",
-     118,
-     3
-    ],
-    [
-     "MOVE_DRAGON_BREATH",
-     100,
+     "MOVE_DRAGON_PULSE",
+     72,
      3
     ],
     [
      "MOVE_FLASH_CANNON",
-     92,
-     1
+     66,
+     3
+    ],
+    [
+     "MOVE_IRON_TAIL",
+     65,
+     3
     ],
     [
      "MOVE_SLUDGE_BOMB",
-     86,
+     48,
      0
     ],
     [
      "MOVE_FLAMETHROWER",
-     81,
+     45,
      0
     ],
     [
      "MOVE_ICE_BEAM",
-     81,
+     45,
      0
     ],
     [
      "MOVE_THUNDER",
-     74,
+     41,
      0
     ],
     [
      "MOVE_FIRE_BLAST",
-     74,
+     41,
      0
     ]
    ]
@@ -21222,6 +21417,11 @@
      6
     ],
     [
+     "MOVE_ICICLE_CRASH",
+     94,
+     3
+    ],
+    [
      "MOVE_ROCK_SLIDE",
      73,
      3
@@ -21237,9 +21437,9 @@
      0
     ],
     [
-     "MOVE_ICICLE_SPEAR",
-     45,
-     1
+     "MOVE_BODY_PRESS",
+     46,
+     2
     ],
     [
      "MOVE_CRUNCH",
@@ -21255,11 +21455,6 @@
      "MOVE_HARD_PRESS",
      36,
      0
-    ],
-    [
-     "MOVE_BODY_PRESS",
-     35,
-     0
     ]
    ]
   },
@@ -21267,19 +21462,19 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_TRIPLE_ARROWS",
+     "MOVE_CLOSE_COMBAT",
      130,
      3
     ],
     [
-     "MOVE_LEAF_BLADE",
-     86,
+     "MOVE_TRIPLE_ARROWS",
+     110,
      3
     ],
     [
-     "MOVE_BRAVE_BIRD",
-     79,
-     2
+     "MOVE_ROOST",
+     108,
+     6
     ],
     [
      "MOVE_SYNTHESIS",
@@ -21287,73 +21482,33 @@
      6
     ],
     [
-     "MOVE_LEAF_STORM",
-     72,
+     "MOVE_LEAF_BLADE",
+     73,
      3
     ],
     [
-     "MOVE_LOW_SWEEP",
-     49,
-     1
-    ],
-    [
-     "MOVE_U_TURN",
-     46,
+     "MOVE_BRAVE_BIRD",
+     68,
      2
     ],
     [
+     "MOVE_LEAF_STORM",
+     61,
+     3
+    ],
+    [
      "MOVE_SUCKER_PUNCH",
-     46,
+     39,
      2
     ],
     [
      "MOVE_DUAL_WINGBEAT",
-     32,
-     0
+     36,
+     2
     ],
     [
-     "MOVE_NIGHT_SHADE",
-     29,
-     0
-    ]
-   ]
-  },
-  "SPECIES_CHERRIM_SUNSHINE": {
-   "maxStatus": 1,
-   "candidates": [
-    [
-     "MOVE_PETAL_DANCE",
-     130,
-     3
-    ],
-    [
-     "MOVE_LEECH_SEED",
-     91,
-     6
-    ],
-    [
-     "MOVE_MORNING_SUN",
-     78,
-     6
-    ],
-    [
-     "MOVE_ENERGY_BALL",
-     59,
-     1
-    ],
-    [
-     "MOVE_DAZZLING_GLEAM",
-     28,
-     0
-    ],
-    [
-     "MOVE_DRAINING_KISS",
-     13,
-     0
-    ],
-    [
-     "MOVE_FLASH",
-     8,
+     "MOVE_U_TURN",
+     30,
      0
     ]
    ]
@@ -21390,6 +21545,11 @@
      "MOVE_SURF",
      82,
      1
+    ],
+    [
+     "MOVE_YAWN",
+     62,
+     6
     ],
     [
      "MOVE_ICE_BEAM",
@@ -21543,66 +21703,6 @@
     ]
    ]
   },
-  "SPECIES_VIVILLON_GARDEN": {
-   "maxStatus": 1,
-   "candidates": [
-    [
-     "MOVE_BUG_BUZZ",
-     130,
-     3
-    ],
-    [
-     "MOVE_HURRICANE",
-     113,
-     3
-    ],
-    [
-     "MOVE_AIR_SLASH",
-     109,
-     3
-    ],
-    [
-     "MOVE_SIGNAL_BEAM",
-     92,
-     3
-    ],
-    [
-     "MOVE_SLEEP_POWDER",
-     91,
-     6
-    ],
-    [
-     "MOVE_STUN_SPORE",
-     68,
-     6
-    ],
-    [
-     "MOVE_ENERGY_BALL",
-     62,
-     0
-    ],
-    [
-     "MOVE_PSYCHIC",
-     50,
-     0
-    ],
-    [
-     "MOVE_GIGA_DRAIN",
-     50,
-     0
-    ],
-    [
-     "MOVE_DAZZLING_GLEAM",
-     38,
-     0
-    ],
-    [
-     "MOVE_ELECTROWEB",
-     29,
-     0
-    ]
-   ]
-  },
   "SPECIES_VIVILLON_ARCHIPELAGO": {
    "maxStatus": 1,
    "candidates": [
@@ -21612,6 +21712,11 @@
      3
     ],
     [
+     "MOVE_POLLEN_PUFF",
+     125,
+     3
+    ],
+    [
      "MOVE_HURRICANE",
      113,
      3
@@ -21622,24 +21727,19 @@
      3
     ],
     [
-     "MOVE_SIGNAL_BEAM",
-     92,
-     3
-    ],
-    [
      "MOVE_SLEEP_POWDER",
      91,
      6
     ],
     [
+     "MOVE_ENERGY_BALL",
+     81,
+     2
+    ],
+    [
      "MOVE_STUN_SPORE",
      68,
      6
-    ],
-    [
-     "MOVE_ENERGY_BALL",
-     62,
-     0
     ],
     [
      "MOVE_PSYCHIC",
@@ -21672,6 +21772,11 @@
      3
     ],
     [
+     "MOVE_POLLEN_PUFF",
+     125,
+     3
+    ],
+    [
      "MOVE_HURRICANE",
      113,
      3
@@ -21682,24 +21787,19 @@
      3
     ],
     [
-     "MOVE_SIGNAL_BEAM",
-     92,
-     3
-    ],
-    [
      "MOVE_SLEEP_POWDER",
      91,
      6
     ],
     [
+     "MOVE_ENERGY_BALL",
+     81,
+     2
+    ],
+    [
      "MOVE_STUN_SPORE",
      68,
      6
-    ],
-    [
-     "MOVE_ENERGY_BALL",
-     62,
-     0
     ],
     [
      "MOVE_PSYCHIC",
@@ -21732,6 +21832,11 @@
      3
     ],
     [
+     "MOVE_POLLEN_PUFF",
+     125,
+     3
+    ],
+    [
      "MOVE_HURRICANE",
      113,
      3
@@ -21742,24 +21847,19 @@
      3
     ],
     [
-     "MOVE_SIGNAL_BEAM",
-     92,
-     3
-    ],
-    [
      "MOVE_SLEEP_POWDER",
      91,
      6
     ],
     [
+     "MOVE_ENERGY_BALL",
+     81,
+     2
+    ],
+    [
      "MOVE_STUN_SPORE",
      68,
      6
-    ],
-    [
-     "MOVE_ENERGY_BALL",
-     62,
-     0
     ],
     [
      "MOVE_PSYCHIC",
@@ -21887,14 +21987,19 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_PSYCHO_BOOST",
+     "MOVE_PSYCHIC",
      130,
      3
     ],
     [
-     "MOVE_PSYCHIC",
-     73,
+     "MOVE_EXTRASENSORY",
+     107,
      3
+    ],
+    [
+     "MOVE_THUNDERBOLT",
+     63,
+     0
     ],
     [
      "MOVE_THUNDER_WAVE",
@@ -21902,24 +22007,29 @@
      4
     ],
     [
-     "MOVE_THUNDERBOLT",
-     35,
-     0
-    ],
-    [
      "MOVE_ENERGY_BALL",
-     34,
+     62,
      0
     ],
     [
      "MOVE_SHADOW_BALL",
-     32,
+     60,
      2
     ],
     [
      "MOVE_DARK_PULSE",
-     27,
+     49,
      0
+    ],
+    [
+     "MOVE_SIGNAL_BEAM",
+     44,
+     0
+    ],
+    [
+     "MOVE_MAGICAL_LEAF",
+     34,
+     2
     ]
    ]
   },
@@ -22032,48 +22142,48 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_ROCK_SLIDE",
+     "MOVE_CLOSE_COMBAT",
      130,
-     3
+     2
     ],
     [
-     "MOVE_STONE_EDGE",
-     113,
+     "MOVE_ROCK_SLIDE",
+     94,
      3
     ],
     [
      "MOVE_HIGH_HORSEPOWER",
-     113,
+     82,
+     2
+    ],
+    [
+     "MOVE_STONE_EDGE",
+     81,
+     3
+    ],
+    [
+     "MOVE_SHADOW_BONE",
+     57,
      2
     ],
     [
      "MOVE_SUCKER_PUNCH",
-     78,
+     56,
      2
     ],
     [
      "MOVE_PLAY_ROUGH",
-     74,
+     53,
      0
     ],
     [
-     "MOVE_CRUNCH",
-     72,
-     2
-    ],
-    [
      "MOVE_IRON_HEAD",
-     63,
+     45,
      0
     ],
     [
      "MOVE_LOW_SWEEP",
-     59,
-     0
-    ],
-    [
-     "MOVE_PSYCHIC_FANGS",
-     57,
+     42,
      0
     ]
    ]
@@ -22082,48 +22192,48 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_MIGHTY_CLEAVE",
+     "MOVE_CLOSE_COMBAT",
      130,
+     2
+    ],
+    [
+     "MOVE_MIGHTY_CLEAVE",
+     120,
      3
     ],
     [
      "MOVE_ROCK_CLIMB",
-     104,
+     95,
      3
     ],
     [
      "MOVE_HIGH_HORSEPOWER",
-     88,
-     2
-    ],
-    [
-     "MOVE_SHADOW_BONE",
-     62,
+     82,
      2
     ],
     [
      "MOVE_SUCKER_PUNCH",
-     61,
+     56,
      2
     ],
     [
      "MOVE_PLAY_ROUGH",
-     58,
+     53,
      0
     ],
     [
      "MOVE_PSYCHIC_FANGS",
-     58,
+     53,
      2
     ],
     [
      "MOVE_IRON_HEAD",
-     50,
+     45,
      0
     ],
     [
      "MOVE_DRILL_RUN",
-     48,
+     44,
      0
     ]
    ]
@@ -22169,6 +22279,366 @@
     [
      "MOVE_PSYCHIC_NOISE",
      25,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STRAWBERRY_RUBY_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STRAWBERRY_MATCHA_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STRAWBERRY_MINT_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STRAWBERRY_LEMON_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STRAWBERRY_SALTED_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STRAWBERRY_RUBY_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STRAWBERRY_CARAMEL_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STRAWBERRY_RAINBOW_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
      0
     ]
    ]
@@ -22223,6 +22693,2436 @@
     ]
    ]
   },
+  "SPECIES_ALCREMIE_BERRY_VANILLA_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_BERRY_RUBY_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_BERRY_MATCHA_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_BERRY_MINT_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_BERRY_LEMON_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_BERRY_SALTED_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_BERRY_RUBY_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_BERRY_CARAMEL_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_BERRY_RAINBOW_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_LOVE_VANILLA_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_LOVE_RUBY_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_LOVE_MATCHA_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_LOVE_MINT_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_LOVE_LEMON_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_LOVE_SALTED_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_LOVE_RUBY_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_LOVE_CARAMEL_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_LOVE_RAINBOW_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STAR_VANILLA_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STAR_RUBY_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STAR_MATCHA_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STAR_MINT_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STAR_LEMON_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STAR_SALTED_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STAR_RUBY_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STAR_CARAMEL_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_STAR_RAINBOW_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_CLOVER_VANILLA_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_CLOVER_RUBY_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_CLOVER_MATCHA_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_CLOVER_MINT_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_CLOVER_LEMON_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_CLOVER_SALTED_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_CLOVER_RUBY_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_CLOVER_CARAMEL_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_CLOVER_RAINBOW_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_FLOWER_VANILLA_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_FLOWER_RUBY_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_FLOWER_MATCHA_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_FLOWER_MINT_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_FLOWER_LEMON_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_FLOWER_SALTED_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_FLOWER_RUBY_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_FLOWER_CARAMEL_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_FLOWER_RAINBOW_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_RIBBON_VANILLA_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_RIBBON_RUBY_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_RIBBON_MATCHA_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_RIBBON_MINT_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_RIBBON_LEMON_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_RIBBON_SALTED_CREAM": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_RIBBON_RUBY_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_RIBBON_CARAMEL_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
+  "SPECIES_ALCREMIE_RIBBON_RAINBOW_SWIRL": {
+   "maxStatus": 1,
+   "candidates": [
+    [
+     "MOVE_ALLURING_VOICE",
+     130,
+     3
+    ],
+    [
+     "MOVE_MOONBLAST",
+     122,
+     3
+    ],
+    [
+     "MOVE_RECOVER",
+     107,
+     6
+    ],
+    [
+     "MOVE_MYSTICAL_FIRE",
+     66,
+     2
+    ],
+    [
+     "MOVE_ENERGY_BALL",
+     62,
+     2
+    ],
+    [
+     "MOVE_PSYCHIC",
+     51,
+     2
+    ],
+    [
+     "MOVE_GIGA_DRAIN",
+     51,
+     2
+    ],
+    [
+     "MOVE_PSYSHOCK",
+     30,
+     0
+    ]
+   ]
+  },
   "SPECIES_MEOWSCARADA": {
    "maxStatus": 1,
    "candidates": [
@@ -22257,9 +25157,14 @@
      1
     ],
     [
+     "MOVE_TOXIC_SPIKES",
+     52,
+     6
+    ],
+    [
      "MOVE_U_TURN",
-     58,
-     2
+     45,
+     0
     ],
     [
      "MOVE_LOW_SWEEP",
@@ -22280,6 +25185,11 @@
      "MOVE_OVERHEAT",
      130,
      3
+    ],
+    [
+     "MOVE_SLACK_OFF",
+     114,
+     6
     ],
     [
      "MOVE_HEAT_WAVE",
@@ -22320,11 +25230,6 @@
      "MOVE_SCORCHING_SANDS",
      39,
      0
-    ],
-    [
-     "MOVE_EERIE_SPELL",
-     35,
-     2
     ]
    ]
   },
@@ -22337,14 +25242,19 @@
      3
     ],
     [
-     "MOVE_TRIPLE_DIVE",
-     112,
-     3
-    ],
-    [
      "MOVE_WAVE_CRASH",
      110,
      3
+    ],
+    [
+     "MOVE_LIQUIDATION",
+     70,
+     3
+    ],
+    [
+     "MOVE_BRAVE_BIRD",
+     68,
+     2
     ],
     [
      "MOVE_TRIPLE_AXEL",
@@ -22355,6 +25265,11 @@
      "MOVE_LOW_KICK",
      57,
      3
+    ],
+    [
+     "MOVE_ICE_SPINNER",
+     36,
+     2
     ],
     [
      "MOVE_U_TURN",
@@ -22392,6 +25307,11 @@
      2
     ],
     [
+     "MOVE_ZEN_HEADBUTT",
+     44,
+     2
+    ],
+    [
      "MOVE_IRON_HEAD",
      41,
      0
@@ -22409,11 +25329,6 @@
     [
      "MOVE_BULLET_SEED",
      29,
-     0
-    ],
-    [
-     "MOVE_LASH_OUT",
-     26,
      0
     ]
    ]
@@ -22447,6 +25362,11 @@
      2
     ],
     [
+     "MOVE_ZEN_HEADBUTT",
+     44,
+     2
+    ],
+    [
      "MOVE_IRON_HEAD",
      41,
      0
@@ -22464,11 +25384,6 @@
     [
      "MOVE_BULLET_SEED",
      29,
-     0
-    ],
-    [
-     "MOVE_LASH_OUT",
-     26,
      0
     ]
    ]
@@ -22538,8 +25453,8 @@
     ],
     [
      "MOVE_THUNDER_WAVE",
-     81,
-     6
+     62,
+     4
     ],
     [
      "MOVE_WILD_CHARGE",
@@ -22552,13 +25467,13 @@
      2
     ],
     [
-     "MOVE_PLAY_ROUGH",
-     33,
-     0
+     "MOVE_ICE_PUNCH",
+     36,
+     2
     ],
     [
-     "MOVE_ICE_PUNCH",
-     28,
+     "MOVE_PLAY_ROUGH",
+     33,
      0
     ],
     [
@@ -22572,14 +25487,14 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_PLAY_ROUGH",
+     "MOVE_MAGICAL_TORQUE",
      130,
      3
     ],
     [
-     "MOVE_KNOCK_OFF",
-     81,
-     2
+     "MOVE_PLAY_ROUGH",
+     77,
+     3
     ],
     [
      "MOVE_WISH",
@@ -22587,39 +25502,34 @@
      6
     ],
     [
+     "MOVE_KNOCK_OFF",
+     47,
+     2
+    ],
+    [
      "MOVE_BODY_PRESS",
-     68,
+     39,
      2
     ],
     [
      "MOVE_CRUNCH",
-     60,
+     35,
      2
     ],
     [
-     "MOVE_COVET",
-     56,
-     3
-    ],
-    [
      "MOVE_PSYCHIC_FANGS",
-     56,
+     32,
      2
     ],
     [
      "MOVE_STOMPING_TANTRUM",
-     50,
+     29,
      0
     ],
     [
      "MOVE_SEED_BOMB",
-     47,
+     28,
      0
-    ],
-    [
-     "MOVE_THUNDER_FANG",
-     46,
-     2
     ]
    ]
   },
@@ -22658,8 +25568,8 @@
     ],
     [
      "MOVE_DAZZLING_GLEAM",
-     28,
-     0
+     36,
+     2
     ],
     [
      "MOVE_SWIFT",
@@ -22752,14 +25662,19 @@
      3
     ],
     [
-     "MOVE_AURA_SPHERE",
-     36,
+     "MOVE_ENERGY_BALL",
+     47,
      2
     ],
     [
-     "MOVE_ENERGY_BALL",
+     "MOVE_DARK_PULSE",
+     38,
+     2
+    ],
+    [
+     "MOVE_AURA_SPHERE",
      36,
-     0
+     2
     ],
     [
      "MOVE_FOCUS_BLAST",
@@ -22769,11 +25684,6 @@
     [
      "MOVE_SCORCHING_SANDS",
      32,
-     0
-    ],
-    [
-     "MOVE_DARK_PULSE",
-     29,
      0
     ]
    ]
@@ -22795,6 +25705,11 @@
      "MOVE_BITTER_BLADE",
      90,
      3
+    ],
+    [
+     "MOVE_CLOSE_COMBAT",
+     82,
+     2
     ],
     [
      "MOVE_POLTERGEIST",
@@ -22902,9 +25817,9 @@
      6
     ],
     [
-     "MOVE_UPROAR",
-     8,
-     2
+     "MOVE_U_TURN",
+     6,
+     0
     ]
    ]
   },
@@ -22912,24 +25827,14 @@
    "maxStatus": 1,
    "candidates": [
     [
-     "MOVE_SUPERPOWER",
+     "MOVE_WICKED_TORQUE",
      130,
-     2
-    ],
-    [
-     "MOVE_DARKEST_LARIAT",
-     87,
      3
     ],
     [
-     "MOVE_OUTRAGE",
-     86,
+     "MOVE_SUPERPOWER",
+     98,
      2
-    ],
-    [
-     "MOVE_CRUNCH",
-     83,
-     3
     ],
     [
      "MOVE_PARTING_SHOT",
@@ -22937,28 +25842,38 @@
      6
     ],
     [
-     "MOVE_PLAY_ROUGH",
+     "MOVE_CRUNCH",
      62,
+     3
+    ],
+    [
+     "MOVE_PLAY_ROUGH",
+     47,
      2
     ],
     [
      "MOVE_PSYCHIC_FANGS",
-     48,
+     36,
      2
     ],
     [
      "MOVE_WILD_CHARGE",
-     46,
+     35,
      2
     ],
     [
      "MOVE_ICE_FANG",
-     44,
+     32,
+     2
+    ],
+    [
+     "MOVE_FIRE_FANG",
+     32,
      2
     ],
     [
      "MOVE_SEED_BOMB",
-     37,
+     28,
      0
     ]
    ]
@@ -22987,23 +25902,18 @@
      1
     ],
     [
-     "MOVE_PARTING_SHOT",
-     68,
-     6
-    ],
-    [
      "MOVE_KNOCK_OFF",
      51,
      2
     ],
     [
-     "MOVE_U_TURN",
-     40,
-     2
-    ],
-    [
      "MOVE_LOW_SWEEP",
      34,
+     0
+    ],
+    [
+     "MOVE_U_TURN",
+     31,
      0
     ],
     [
@@ -23037,6 +25947,11 @@
      6
     ],
     [
+     "MOVE_SEED_BOMB",
+     79,
+     3
+    ],
+    [
      "MOVE_STRENGTH_SAP",
      79,
      6
@@ -23050,11 +25965,6 @@
      "MOVE_SHADOW_FORCE",
      64,
      3
-    ],
-    [
-     "MOVE_SEED_BOMB",
-     61,
-     1
     ],
     [
      "MOVE_RETURN",
@@ -23187,23 +26097,23 @@
      3
     ],
     [
+     "MOVE_EARTH_POWER",
+     69,
+     2
+    ],
+    [
      "MOVE_SLUDGE_BOMB",
      57,
      0
     ],
     [
-     "MOVE_EARTH_POWER",
-     53,
-     0
+     "MOVE_POWER_GEM",
+     52,
+     2
     ],
     [
      "MOVE_ENERGY_BALL",
      48,
-     0
-    ],
-    [
-     "MOVE_POWER_GEM",
-     40,
      0
     ],
     [
@@ -23467,9 +26377,29 @@
      6
     ],
     [
+     "MOVE_COMBAT_TORQUE",
+     81,
+     2
+    ],
+    [
+     "MOVE_MAGICAL_TORQUE",
+     81,
+     2
+    ],
+    [
      "MOVE_IRON_HEAD",
      73,
      3
+    ],
+    [
+     "MOVE_BLAZING_TORQUE",
+     73,
+     2
+    ],
+    [
+     "MOVE_WICKED_TORQUE",
+     73,
+     2
     ],
     [
      "MOVE_HIGH_HORSEPOWER",
@@ -23507,11 +26437,6 @@
      3
     ],
     [
-     "MOVE_U_TURN",
-     51,
-     2
-    ],
-    [
      "MOVE_OVERHEAT",
      47,
      0
@@ -23519,6 +26444,11 @@
     [
      "MOVE_IRON_HEAD",
      41,
+     0
+    ],
+    [
+     "MOVE_U_TURN",
+     39,
      0
     ],
     [
@@ -23567,14 +26497,14 @@
      2
     ],
     [
+     "MOVE_DAZZLING_GLEAM",
+     42,
+     2
+    ],
+    [
      "MOVE_ANCIENT_POWER",
      38,
      3
-    ],
-    [
-     "MOVE_DAZZLING_GLEAM",
-     32,
-     0
     ],
     [
      "MOVE_FLASH_CANNON",
@@ -23798,18 +26728,18 @@
     ],
     [
      "MOVE_SCALD",
-     98,
-     3
-    ],
-    [
-     "MOVE_SURF",
-     81,
-     3
+     75,
+     1
     ],
     [
      "MOVE_DRAGON_PULSE",
      72,
      3
+    ],
+    [
+     "MOVE_SURF",
+     62,
+     1
     ],
     [
      "MOVE_THUNDERBOLT",
@@ -23848,18 +26778,18 @@
     ],
     [
      "MOVE_SCALD",
-     98,
-     3
-    ],
-    [
-     "MOVE_SURF",
-     81,
-     3
+     75,
+     1
     ],
     [
      "MOVE_DRAGON_PULSE",
      72,
      3
+    ],
+    [
+     "MOVE_SURF",
+     62,
+     1
     ],
     [
      "MOVE_THUNDERBOLT",
@@ -23898,18 +26828,18 @@
     ],
     [
      "MOVE_SCALD",
-     98,
-     3
-    ],
-    [
-     "MOVE_SURF",
-     81,
-     3
+     75,
+     1
     ],
     [
      "MOVE_DRAGON_PULSE",
      72,
      3
+    ],
+    [
+     "MOVE_SURF",
+     62,
+     1
     ],
     [
      "MOVE_THUNDERBOLT",
@@ -23972,11 +26902,6 @@
      0
     ],
     [
-     "MOVE_U_TURN",
-     35,
-     2
-    ],
-    [
      "MOVE_ICE_PUNCH",
      31,
      0
@@ -23984,6 +26909,11 @@
     [
      "MOVE_ROCK_SLIDE",
      30,
+     0
+    ],
+    [
+     "MOVE_U_TURN",
+     27,
      0
     ]
    ]
@@ -24017,7 +26947,7 @@
      3
     ],
     [
-     "MOVE_ENCORE",
+     "MOVE_SPIKES",
      75,
      6
     ],
@@ -24122,6 +27052,11 @@
      3
     ],
     [
+     "MOVE_BODY_SLAM",
+     118,
+     3
+    ],
+    [
      "MOVE_ROOST",
      114,
      6
@@ -24132,14 +27067,9 @@
      6
     ],
     [
-     "MOVE_BODY_SLAM",
-     91,
-     1
-    ],
-    [
      "MOVE_EARTHQUAKE",
-     62,
-     0
+     81,
+     2
     ],
     [
      "MOVE_YAWN",
@@ -24187,6 +27117,11 @@
      3
     ],
     [
+     "MOVE_BODY_SLAM",
+     118,
+     3
+    ],
+    [
      "MOVE_ROOST",
      114,
      6
@@ -24197,14 +27132,9 @@
      6
     ],
     [
-     "MOVE_BODY_SLAM",
-     91,
-     1
-    ],
-    [
      "MOVE_EARTHQUAKE",
-     62,
-     0
+     81,
+     2
     ],
     [
      "MOVE_YAWN",
@@ -24273,8 +27203,8 @@
     ],
     [
      "MOVE_STONE_EDGE",
-     47,
-     0
+     61,
+     2
     ],
     [
      "MOVE_LOW_SWEEP",
@@ -24302,6 +27232,11 @@
    "maxStatus": 1,
    "candidates": [
     [
+     "MOVE_OUTRAGE",
+     130,
+     3
+    ],
+    [
      "MOVE_GLAIVE_RUSH",
      130,
      3
@@ -24312,24 +27247,19 @@
      3
     ],
     [
-     "MOVE_DRAGON_CLAW",
-     57,
-     3
-    ],
-    [
      "MOVE_EARTHQUAKE",
-     52,
-     0
+     68,
+     2
     ],
     [
      "MOVE_ICICLE_SPEAR",
-     39,
-     1
+     51,
+     3
     ],
     [
      "MOVE_IRON_HEAD",
-     35,
-     0
+     46,
+     2
     ],
     [
      "MOVE_BRICK_BREAK",
@@ -24362,33 +27292,38 @@
      6
     ],
     [
+     "MOVE_THUNDER_WAVE",
+     81,
+     6
+    ],
+    [
      "MOVE_SHADOW_BALL",
      81,
      3
     ],
     [
-     "MOVE_THUNDER_WAVE",
-     62,
-     4
+     "MOVE_FLASH_CANNON",
+     78,
+     3
     ],
     [
-     "MOVE_FLASH_CANNON",
-     60,
-     1
+     "MOVE_THUNDERBOLT",
+     61,
+     2
+    ],
+    [
+     "MOVE_FOCUS_BLAST",
+     56,
+     2
+    ],
+    [
+     "MOVE_HEX",
+     49,
+     3
     ],
     [
      "MOVE_THUNDER",
      48,
-     0
-    ],
-    [
-     "MOVE_THUNDERBOLT",
-     47,
-     0
-    ],
-    [
-     "MOVE_FOCUS_BLAST",
-     43,
      0
     ],
     [
@@ -24400,11 +27335,6 @@
      "MOVE_SURF",
      40,
      0
-    ],
-    [
-     "MOVE_HEX",
-     38,
-     1
     ]
    ]
   },
@@ -24782,14 +27712,14 @@
      3
     ],
     [
+     "MOVE_HYPER_VOICE",
+     53,
+     3
+    ],
+    [
      "MOVE_MOONBLAST",
      42,
      2
-    ],
-    [
-     "MOVE_HYPER_VOICE",
-     41,
-     1
     ],
     [
      "MOVE_FOCUS_BLAST",
@@ -24804,6 +27734,11 @@
     [
      "MOVE_DRACO_METEOR",
      130,
+     3
+    ],
+    [
+     "MOVE_DRAGON_PULSE",
+     72,
      3
     ],
     [
@@ -24822,18 +27757,13 @@
      4
     ],
     [
-     "MOVE_DRAGON_PULSE",
-     55,
-     1
+     "MOVE_THUNDERBOLT",
+     52,
+     2
     ],
     [
      "MOVE_THUNDER",
      41,
-     0
-    ],
-    [
-     "MOVE_THUNDERBOLT",
-     40,
      0
     ],
     [
@@ -24887,14 +27817,14 @@
      6
     ],
     [
-     "MOVE_POLLEN_PUFF",
-     49,
+     "MOVE_EARTH_POWER",
+     57,
      2
     ],
     [
-     "MOVE_EARTH_POWER",
-     44,
-     0
+     "MOVE_POLLEN_PUFF",
+     49,
+     2
     ],
     [
      "MOVE_HYDRO_PUMP",
@@ -24957,7 +27887,7 @@
  "heldItems": [
   {
    "item": "ITEM_BERRY_JUICE",
-   "count": 32
+   "count": 1
   },
   {
    "item": "ITEM_EVERSTONE",
@@ -25069,7 +27999,7 @@
   },
   {
    "item": "ITEM_SOFT_SAND",
-   "count": 1
+   "count": 2
   },
   {
    "item": "ITEM_SHARP_BEAK",
@@ -25200,10 +28130,6 @@
    "count": 1
   },
   {
-   "item": "ITEM_METRONOME",
-   "count": 1
-  },
-  {
    "item": "ITEM_IRON_BALL",
    "count": 1
   },
@@ -25225,7 +28151,7 @@
   },
   {
    "item": "ITEM_SHED_SHELL",
-   "count": 2
+   "count": 1
   },
   {
    "item": "ITEM_BIG_ROOT",
@@ -25313,6 +28239,9 @@
   ],
   [
    "SPECIES_BLASTOISE"
+  ],
+  [
+   "SPECIES_BUTTERFREE"
   ],
   [
    "SPECIES_BEEDRILL"
@@ -25408,6 +28337,12 @@
   [
    "SPECIES_SLOWBRO_GALAR",
    "SPECIES_SLOWKING_GALAR"
+  ],
+  [
+   "SPECIES_FARFETCHD"
+  ],
+  [
+   "SPECIES_DODRIO"
   ],
   [
    "SPECIES_DEWGONG"
@@ -25535,9 +28470,6 @@
   ],
   [
    "SPECIES_JUMPLUFF"
-  ],
-  [
-   "SPECIES_SUNFLORA"
   ],
   [
    "SPECIES_QUAGSIRE"
@@ -25775,10 +28707,6 @@
    "SPECIES_FLOATZEL"
   ],
   [
-   "SPECIES_CHERRIM_OVERCAST",
-   "SPECIES_CHERRIM_SUNSHINE"
-  ],
-  [
    "SPECIES_GASTRODON_WEST",
    "SPECIES_GASTRODON_EAST"
   ],
@@ -25992,7 +28920,6 @@
    "SPECIES_VANILLUXE"
   ],
   [
-   "SPECIES_SAWSBUCK_SPRING",
    "SPECIES_SAWSBUCK_AUTUMN",
    "SPECIES_SAWSBUCK_WINTER"
   ],
@@ -26007,6 +28934,9 @@
   ],
   [
    "SPECIES_JELLICENT"
+  ],
+  [
+   "SPECIES_ALOMOMOLA"
   ],
   [
    "SPECIES_GALVANTULA"
@@ -26090,7 +29020,6 @@
   ],
   [
    "SPECIES_VIVILLON_ICY_SNOW",
-   "SPECIES_VIVILLON_GARDEN",
    "SPECIES_VIVILLON_ARCHIPELAGO",
    "SPECIES_VIVILLON_HIGH_PLAINS",
    "SPECIES_VIVILLON_JUNGLE"
@@ -26338,7 +29267,69 @@
    "SPECIES_RUNERIGUS"
   ],
   [
-   "SPECIES_ALCREMIE_STRAWBERRY_VANILLA_CREAM"
+   "SPECIES_ALCREMIE_STRAWBERRY_VANILLA_CREAM",
+   "SPECIES_ALCREMIE_STRAWBERRY_RUBY_CREAM",
+   "SPECIES_ALCREMIE_STRAWBERRY_MATCHA_CREAM",
+   "SPECIES_ALCREMIE_STRAWBERRY_MINT_CREAM",
+   "SPECIES_ALCREMIE_STRAWBERRY_LEMON_CREAM",
+   "SPECIES_ALCREMIE_STRAWBERRY_SALTED_CREAM",
+   "SPECIES_ALCREMIE_STRAWBERRY_RUBY_SWIRL",
+   "SPECIES_ALCREMIE_STRAWBERRY_CARAMEL_SWIRL",
+   "SPECIES_ALCREMIE_STRAWBERRY_RAINBOW_SWIRL",
+   "SPECIES_ALCREMIE_BERRY_VANILLA_CREAM",
+   "SPECIES_ALCREMIE_BERRY_RUBY_CREAM",
+   "SPECIES_ALCREMIE_BERRY_MATCHA_CREAM",
+   "SPECIES_ALCREMIE_BERRY_MINT_CREAM",
+   "SPECIES_ALCREMIE_BERRY_LEMON_CREAM",
+   "SPECIES_ALCREMIE_BERRY_SALTED_CREAM",
+   "SPECIES_ALCREMIE_BERRY_RUBY_SWIRL",
+   "SPECIES_ALCREMIE_BERRY_CARAMEL_SWIRL",
+   "SPECIES_ALCREMIE_BERRY_RAINBOW_SWIRL",
+   "SPECIES_ALCREMIE_LOVE_VANILLA_CREAM",
+   "SPECIES_ALCREMIE_LOVE_RUBY_CREAM",
+   "SPECIES_ALCREMIE_LOVE_MATCHA_CREAM",
+   "SPECIES_ALCREMIE_LOVE_MINT_CREAM",
+   "SPECIES_ALCREMIE_LOVE_LEMON_CREAM",
+   "SPECIES_ALCREMIE_LOVE_SALTED_CREAM",
+   "SPECIES_ALCREMIE_LOVE_RUBY_SWIRL",
+   "SPECIES_ALCREMIE_LOVE_CARAMEL_SWIRL",
+   "SPECIES_ALCREMIE_LOVE_RAINBOW_SWIRL",
+   "SPECIES_ALCREMIE_STAR_VANILLA_CREAM",
+   "SPECIES_ALCREMIE_STAR_RUBY_CREAM",
+   "SPECIES_ALCREMIE_STAR_MATCHA_CREAM",
+   "SPECIES_ALCREMIE_STAR_MINT_CREAM",
+   "SPECIES_ALCREMIE_STAR_LEMON_CREAM",
+   "SPECIES_ALCREMIE_STAR_SALTED_CREAM",
+   "SPECIES_ALCREMIE_STAR_RUBY_SWIRL",
+   "SPECIES_ALCREMIE_STAR_CARAMEL_SWIRL",
+   "SPECIES_ALCREMIE_STAR_RAINBOW_SWIRL",
+   "SPECIES_ALCREMIE_CLOVER_VANILLA_CREAM",
+   "SPECIES_ALCREMIE_CLOVER_RUBY_CREAM",
+   "SPECIES_ALCREMIE_CLOVER_MATCHA_CREAM",
+   "SPECIES_ALCREMIE_CLOVER_MINT_CREAM",
+   "SPECIES_ALCREMIE_CLOVER_LEMON_CREAM",
+   "SPECIES_ALCREMIE_CLOVER_SALTED_CREAM",
+   "SPECIES_ALCREMIE_CLOVER_RUBY_SWIRL",
+   "SPECIES_ALCREMIE_CLOVER_CARAMEL_SWIRL",
+   "SPECIES_ALCREMIE_CLOVER_RAINBOW_SWIRL",
+   "SPECIES_ALCREMIE_FLOWER_VANILLA_CREAM",
+   "SPECIES_ALCREMIE_FLOWER_RUBY_CREAM",
+   "SPECIES_ALCREMIE_FLOWER_MATCHA_CREAM",
+   "SPECIES_ALCREMIE_FLOWER_MINT_CREAM",
+   "SPECIES_ALCREMIE_FLOWER_LEMON_CREAM",
+   "SPECIES_ALCREMIE_FLOWER_SALTED_CREAM",
+   "SPECIES_ALCREMIE_FLOWER_RUBY_SWIRL",
+   "SPECIES_ALCREMIE_FLOWER_CARAMEL_SWIRL",
+   "SPECIES_ALCREMIE_FLOWER_RAINBOW_SWIRL",
+   "SPECIES_ALCREMIE_RIBBON_VANILLA_CREAM",
+   "SPECIES_ALCREMIE_RIBBON_RUBY_CREAM",
+   "SPECIES_ALCREMIE_RIBBON_MATCHA_CREAM",
+   "SPECIES_ALCREMIE_RIBBON_MINT_CREAM",
+   "SPECIES_ALCREMIE_RIBBON_LEMON_CREAM",
+   "SPECIES_ALCREMIE_RIBBON_SALTED_CREAM",
+   "SPECIES_ALCREMIE_RIBBON_RUBY_SWIRL",
+   "SPECIES_ALCREMIE_RIBBON_CARAMEL_SWIRL",
+   "SPECIES_ALCREMIE_RIBBON_RAINBOW_SWIRL"
   ],
   [
    "SPECIES_FALINKS"
@@ -26518,7 +29509,7 @@
  ],
  "adoptionPools": [
   {
-   "name": "Hive",
+   "name": "Boulder",
    "members": [
     [
      "SPECIES_DEDENNE"
@@ -26535,7 +29526,7 @@
    ]
   },
   {
-   "name": "Boulder",
+   "name": "Hive",
    "members": [
     [
      "SPECIES_TAUROS"
@@ -26555,16 +29546,13 @@
    "name": "Cascade",
    "members": [
     [
-     "SPECIES_FALINKS"
+     "SPECIES_CYCLIZAR"
     ],
     [
-     "SPECIES_MAWILE"
+     "SPECIES_TURTONATOR"
     ],
     [
-     "SPECIES_CHIMECHO"
-    ],
-    [
-     "SPECIES_AUDINO"
+     "SPECIES_CRYOGONAL"
     ]
    ]
   },
@@ -26572,16 +29560,13 @@
    "name": "Mineral",
    "members": [
     [
-     "SPECIES_ABSOL"
+     "SPECIES_LAPRAS"
     ],
     [
-     "SPECIES_SKARMORY"
+     "SPECIES_BOUFFALANT"
     ],
     [
-     "SPECIES_HAWLUCHA"
-    ],
-    [
-     "SPECIES_DRAMPA"
+     "SPECIES_SPIRITOMB"
     ]
    ]
   },

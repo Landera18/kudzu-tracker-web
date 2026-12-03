@@ -782,7 +782,7 @@
   "constant": "ABILITY_WATER_VEIL",
   "id": 41,
   "displayName": "Water Veil",
-  "description": "Prevents burns.",
+  "description": "Blocks critical hits.\nPrevents burns.",
   "aiRating": 4,
   "isCustom": false,
   "introducedGeneration": 3,

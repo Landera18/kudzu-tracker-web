@@ -1037,13 +1037,13 @@ function getCurrentBackupFileName() {
 }
 
 const backupFileCacheKeys = {
-    kudzu: "20261129221256",
+    kudzu: "20261203024320",
     ek: "cf296d42",
     ek2: "508955ac"
 };
 
 const trainerOrderFileCacheKeys = {
-    kudzu: "20261129221256",
+    kudzu: "20261203024320",
     ek2: "ff68841b"
 };
 
@@ -1671,7 +1671,7 @@ function initCalc() {
 
   var head= document.getElementsByTagName('head')[0];
   var script= document.createElement('script');
-  script.src= './js/shared_controls.js?e010e787';
+  script.src= './js/shared_controls.js?20261202b';
   head.appendChild(script);
 
   memoizedCalc = deepMemoize(calculateAllMoves);

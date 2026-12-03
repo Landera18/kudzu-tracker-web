@@ -1012,6 +1012,7 @@ $(".sl .dvs").keyup(function () {
 
 $(".ivs, .dvs").bind("keyup change", function () {
 	refreshInferredHiddenPower($(this).closest(".poke-info"));
+	refreshKudzuIvTypedMoves($(this).closest(".poke-info"));
 });
 
 $(".evs").bind("keyup change", function () {
@@ -1116,6 +1117,9 @@ function showAbilityExtras(abilityObj, resetMoveTypeToggle) {
 	if (TITLE.includes(" Null")) {
 		TOGGLE_ABILITIES.push("Illuminate")
 		TOGGLE_ABILITIES.push("Protean")
+	}
+	if (TITLE.includes("Kudzu")) {
+		TOGGLE_ABILITIES.push("Illuminate") // Kudzu: -1 Sp. Atk to each foe on switch-in
 	}
 
 	var abilityToggle = $(abilityObj).closest(".poke-info").find(".abilityToggle");
@@ -1324,6 +1328,103 @@ function getHiddenPowerDetailsFromIVs(pokeObj, moveName) {
 	return calc.Stats.getHiddenPower(GENERATION, ivs, true);
 }
 
+// Kudzu: Hidden Power, Secret Power and Tera Blast take their type from the IVs (the calc's
+// Kudzu profile does the real work); this only keeps the move row's type label honest.
+var KUDZU_IV_MOVE_TYPES = ['Fighting', 'Flying', 'Poison', 'Ground', 'Rock', 'Bug', 'Ghost', 'Steel',
+	'Fire', 'Water', 'Grass', 'Electric', 'Psychic', 'Ice', 'Dragon', 'Dark'];
+
+function isKudzuIvTypedMoveName(moveName) {
+	return typeof TITLE === "string" && TITLE.includes("Kudzu") &&
+		(String(moveName || "").indexOf("Hidden Power") === 0 || moveName === "Secret Power" || moveName === "Tera Blast");
+}
+
+function getKudzuIvMoveType(pokeObj) {
+	var order = ["hp", "at", "df", "sp", "sa", "sd"];
+	var bits = 0;
+	for (var i = 0; i < order.length; i++) {
+		var raw = pokeObj.find("." + order[i] + " .ivs").val();
+		var iv = raw === undefined || raw === "" || isNaN(raw) ? 31 : ~~raw;
+		bits |= (iv & 1) << i;
+	}
+	return KUDZU_IV_MOVE_TYPES[Math.floor(15 * bits / 63)];
+}
+
+function refreshKudzuIvTypedMoves(pokeObj) {
+	pokeObj.find("select.move-selector").each(function () {
+		if (isKudzuIvTypedMoveName($(this).val())) {
+			$(this).parent().children(".move-type").val(getKudzuIvMoveType(pokeObj));
+		}
+	});
+}
+
+// Kudzu trainer sets carry their trainer's `Starting Status:` field effects (field_effects,
+// STARTING_STATUS names). Loading one switches the matching toggles on and undoes whatever
+// the previous trainer switched on; player and custom sets leave the field alone. Trick Room
+// has no toggle here, and the custom chip effects are counted in the end-of-turn text instead.
+var kudzuAutoField = [];
+// Per side (0 = left, 1 = right): the trainer's per-turn chip effects, for the KO text.
+var kudzuAutoChip = [[], []];
+
+function applyKudzuTrainerField(pokeObj, setData) {
+	if (typeof TITLE !== "string" || !TITLE.includes("Kudzu")) return;
+	if (!setData || typeof setData.tr_id === "undefined") return;
+	for (var u = kudzuAutoField.length - 1; u >= 0; u--) {
+		$("#" + kudzuAutoField[u].id).prop("checked", kudzuAutoField[u].was);
+	}
+	kudzuAutoField = [];
+	var trainerSide = pokeObj.attr("id") === "p1" ? "L" : "R";
+	var playerSide = trainerSide === "L" ? "R" : "L";
+	kudzuAutoChip = [[], []];
+	function chip(sideLetter, name) {
+		kudzuAutoChip[sideLetter === "L" ? 0 : 1].push(name);
+	}
+	function remember(id) {
+		var el = $("#" + id);
+		if (el.length) kudzuAutoField.push({ id: id, was: el.prop("checked") });
+		return el;
+	}
+	function turnOn(id) {
+		var el = remember(id);
+		if (el.length) el.prop("checked", true);
+	}
+	function pickRadio(name, id) {
+		var current = $("input:radio[name='" + name + "']:checked");
+		if (current.length && current.attr("id")) kudzuAutoField.push({ id: current.attr("id"), was: true });
+		$("#" + id).prop("checked", true);
+	}
+	var effects = setData.field_effects || [];
+	for (var i = 0; i < effects.length; i++) {
+		var e = String(effects[i]).replace(/_TEMPORARY$/, "");
+		var side = /_OPPONENT/.test(e) ? trainerSide : playerSide;
+		var terrain = e.match(/^(ELECTRIC|GRASSY|MISTY|PSYCHIC)_TERRAIN$/);
+		if (terrain) {
+			$("input:checkbox[name='terrain']").each(function () { remember(this.id); $(this).prop("checked", false); });
+			$("#" + terrain[1].toLowerCase()).prop("checked", true);
+		} else if (e === "MAGNETIC_FIELD") {
+			turnOn("magnetRise" + trainerSide);
+			chip(playerSide, "Magnetic Field");
+		} else if (e === "TWISTED_VINES_PLAYER" || e === "RIPTIDE_PLAYER") {
+			chip(playerSide, e === "RIPTIDE_PLAYER" ? "Riptide" : "Twisted Vines");
+		} else if (/^(MAGMA_STORM|SEA_OF_FIRE)_/.test(e)) {
+			chip(side, /^MAGMA/.test(e) ? "Magma Storm" : "Sea of Fire");
+		} else if (e === "MAGIC_ROOM" || e === "WONDER_ROOM") {
+			turnOn(e === "MAGIC_ROOM" ? "magicroom" : "wonderroom");
+		} else if (/^AURORA_VEIL_/.test(e)) {
+			turnOn("auroraVeil" + side);
+		} else if (/^TAILWIND_/.test(e)) {
+			turnOn("tailwind" + side);
+		} else if (/^STEALTH_ROCK_/.test(e)) {
+			turnOn("sr" + side);
+		} else if (/^SHARP_STEEL_/.test(e)) {
+			turnOn("steelsurge" + side);
+		} else if (/^SPIKES_(PLAYER|OPPONENT)_L[123]$/.test(e)) {
+			var layers = +e.slice(-1);
+			var have = +($("input:radio[name='spikes" + side + "']:checked").val() || 0);
+			if (layers > have) pickRadio("spikes" + side, "spikes" + side + layers);
+		}
+	}
+}
+
 function refreshInferredHiddenPower(pokeObj) {
 	if (!shouldInferHiddenPowerFromIVs("Hidden Power")) {
 		return;
@@ -1498,6 +1599,9 @@ function showMoveExtras(moveObj, ppObj=null, fullSetName="", index=null) {
 	$(moveObj).attr('data-prev', moveName);
 	moveGroupObj.children(".move-type").val(inferredHiddenPower ? inferredHiddenPower.type : move.type);
 	moveGroupObj.children(".move-cat").val(move.category);
+	if (isKudzuIvTypedMoveName($(moveObj).val())) {
+		moveGroupObj.children(".move-type").val(getKudzuIvMoveType(pokeObj));
+	}
 
 	let isCrit = false
 	if (typeof backup_moves != "undefined" && (typeof backup_moves[moveName] != 'undefined' || typeof backup_moves[cleanString(moveName)] != 'undefined')) {
@@ -2940,6 +3044,15 @@ $(".set-selector").change(function () {
 
 		if (typeof setdex[pokemonName] != "undefined" && typeof setdex[pokemonName][setName] != "undefined") {
 			pokeObj.find(".status").val(getNormalizedSetStatus(setdex[pokemonName][setName]));
+			// A trainer mon whose party entry sets its HP (Kudzu `HP:` lines) starts there.
+			var presetHp = parseInt(setdex[pokemonName][setName].hp, 10);
+			var presetMaxHp = parseInt(pokeObj.find(".max-hp").text(), 10) || 0;
+			if (Number.isFinite(presetHp) && presetMaxHp > 0) {
+				presetHp = Math.max(1, Math.min(presetMaxHp, presetHp));
+				pokeObj.find(".current-hp").val(presetHp);
+				calcPercentHP(pokeObj, presetMaxHp, presetHp);
+			}
+			applyKudzuTrainerField(pokeObj, setdex[pokemonName][setName]);
 		} else {
 			pokeObj.find(".status").val("Healthy");
 		}
@@ -3630,6 +3743,7 @@ function createField() {
 	var isTailwind = [$("#tailwindL").prop("checked"), $("#tailwindR").prop("checked")];
 	var isFriendGuard = [$("#friendGuardL").prop("checked"), $("#friendGuardR").prop("checked")];
 	var isAuroraVeil = [$("#auroraVeilL").prop("checked"), $("#auroraVeilR").prop("checked")];
+	var isMagnetRise = [$("#magnetRiseL").prop("checked"), $("#magnetRiseR").prop("checked")];
 	var isBattery = [$("#batteryL").prop("checked"), $("#batteryR").prop("checked")];
 	var isPowerSpot = [$("#powerSpotL").prop("checked"), $("#powerSpotR").prop("checked")];
 	var isFlowerGift = [$("#flowerGiftL").prop("checked"), $("#flowerGiftR").prop("checked")];
@@ -3655,7 +3769,7 @@ function createField() {
 			isReflect: isReflect[i], isLightScreen: isLightScreen[i],
 			isProtected: isProtected[i], isSeeded: isSeeded[i], isForesight: isForesight[i], isFlowerGift: isFlowerGift[i],
 			isTailwind: isTailwind[i], isHelpingHand: isHelpingHand[i], isFriendGuard: isFriendGuard[i], isBadgeAtk: isBadgeAtk[i],isBadgeSpec: isBadgeSpec[i], isBadgeDef: isBadgeDef[i], isBadgeSpeed: isBadgeSpeed[i],
-			isAuroraVeil: isAuroraVeil[i], isBattery: isBattery[i], isPowerSpot: isPowerSpot[i], isSwitching: isSwitchingOut[i], is10Buff: is10Buff[i], is15Buff: is15Buff[i], is20Buff: is20Buff[i], is25Buff: is25Buff[i], is30Buff: is30Buff[i], is50Buff: is50Buff[i] ? 'out' : undefined
+			isAuroraVeil: isAuroraVeil[i], isMagnetRise: isMagnetRise[i], kudzuChip: kudzuAutoChip[i], isBattery: isBattery[i], isPowerSpot: isPowerSpot[i], isSwitching: isSwitchingOut[i], is10Buff: is10Buff[i], is15Buff: is15Buff[i], is20Buff: is20Buff[i], is25Buff: is25Buff[i], is30Buff: is30Buff[i], is50Buff: is50Buff[i] ? 'out' : undefined
 		});
 	};
 	// console.log(is10Buff)

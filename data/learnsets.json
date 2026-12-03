@@ -95026,6 +95026,10 @@
      "move": "MOVE_SCREECH"
     },
     {
+     "level": 33,
+     "move": "MOVE_RAPID_SPIN"
+    },
+    {
      "level": 36,
      "move": "MOVE_LOCK_ON"
     },
@@ -95074,6 +95078,7 @@
     "MOVE_SECRET_POWER",
     "MOVE_THUNDER_WAVE",
     "MOVE_ASSURANCE",
+    "MOVE_AVALANCHE",
     "MOVE_BIND",
     "MOVE_ENDURE",
     "MOVE_MIMIC",
@@ -95084,9 +95089,12 @@
     "MOVE_SHOCK_WAVE",
     "MOVE_SIGNAL_BEAM",
     "MOVE_SLEEP_TALK",
+    "MOVE_SMART_STRIKE",
     "MOVE_SNORE",
+    "MOVE_STOMPING_TANTRUM",
     "MOVE_SUBSTITUTE",
     "MOVE_SWAGGER",
+    "MOVE_TEMPER_FLARE",
     "MOVE_TERA_BLAST"
    ],
    "levelUpKey": "sKlangLevelUpLearnset",
@@ -95518,6 +95526,10 @@
      "move": "MOVE_SCREECH"
     },
     {
+     "level": 33,
+     "move": "MOVE_RAPID_SPIN"
+    },
+    {
      "level": 36,
      "move": "MOVE_LOCK_ON"
     },
@@ -95566,6 +95578,7 @@
     "MOVE_SECRET_POWER",
     "MOVE_THUNDER_WAVE",
     "MOVE_ASSURANCE",
+    "MOVE_AVALANCHE",
     "MOVE_BIND",
     "MOVE_ENDURE",
     "MOVE_MIMIC",
@@ -95576,9 +95589,12 @@
     "MOVE_SHOCK_WAVE",
     "MOVE_SIGNAL_BEAM",
     "MOVE_SLEEP_TALK",
+    "MOVE_SMART_STRIKE",
     "MOVE_SNORE",
+    "MOVE_STOMPING_TANTRUM",
     "MOVE_SUBSTITUTE",
     "MOVE_SWAGGER",
+    "MOVE_TEMPER_FLARE",
     "MOVE_TERA_BLAST"
    ],
    "levelUpKey": "sKlinkLevelUpLearnset",
@@ -95636,6 +95652,10 @@
      "move": "MOVE_SCREECH"
     },
     {
+     "level": 33,
+     "move": "MOVE_RAPID_SPIN"
+    },
+    {
      "level": 36,
      "move": "MOVE_LOCK_ON"
     },
@@ -95680,6 +95700,7 @@
     "MOVE_SECRET_POWER",
     "MOVE_THUNDER_WAVE",
     "MOVE_ASSURANCE",
+    "MOVE_AVALANCHE",
     "MOVE_BIND",
     "MOVE_ENDURE",
     "MOVE_MIMIC",
@@ -95690,9 +95711,12 @@
     "MOVE_SHOCK_WAVE",
     "MOVE_SIGNAL_BEAM",
     "MOVE_SLEEP_TALK",
+    "MOVE_SMART_STRIKE",
     "MOVE_SNORE",
+    "MOVE_STOMPING_TANTRUM",
     "MOVE_SUBSTITUTE",
     "MOVE_SWAGGER",
+    "MOVE_TEMPER_FLARE",
     "MOVE_TERA_BLAST",
     "MOVE_THUNDER"
    ],
@@ -203679,6 +203703,10 @@
     {
      "level": 1,
      "move": "MOVE_LEER"
+    },
+    {
+     "level": 1,
+     "move": "MOVE_FAKE_OUT"
     },
     {
      "level": 5,

@@ -13,8 +13,8 @@
     var H = root.KudzuAIEngineCore;
     var SC = H.SC, CFG = H.CFG, has = H.has, eff = H.eff, power = H.power, isStatus = H.isStatus, flag = H.flag, fx = H.fx,
         hold = H.hold, movesOf = H.movesOf, hasType = H.hasType, stage = H.stage, dmgOf = H.dmgOf;
-    // IsCritBlockingAbility in battle_util.c: Kudzu adds Leaf Guard and Magma Armor.
-    var CRIT_BLOCKERS = ["Battle Armor", "Shell Armor", "Leaf Guard", "Magma Armor"];
+    // IsCritBlockingAbility in battle_util.c: Kudzu adds Leaf Guard, Magma Armor and Water Veil.
+    var CRIT_BLOCKERS = ["Battle Armor", "Shell Armor", "Leaf Guard", "Magma Armor", "Water Veil"];
 
     // ------------------------------------------------------------------
     // AI_CheckBadMove (singles subset)

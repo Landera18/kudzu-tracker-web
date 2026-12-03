@@ -629,6 +629,32 @@ function getEndOfTurn(gen, attacker, defender, move, field) {
         damage -= Math.floor(defender.maxHP() / 6);
         texts.push('Volcalith damage');
     }
+    // Kudzu trainer field effects (pkmn-np battle_end_turn.c). None of these check Magic Guard.
+    var kudzuChip = (field.defenderSide && field.defenderSide.kudzuChip) || [];
+    for (var kc = 0; kc < kudzuChip.length; kc++) {
+        var chipName = kudzuChip[kc], chipDiv = 0;
+        if (chipName === 'Twisted Vines')
+            chipDiv = defender.hasType('Water', 'Ground', 'Rock') ? 6 : 8;
+        else if (chipName === 'Riptide')
+            chipDiv = defender.hasType('Fire', 'Ground', 'Rock') ? 6 : 8;
+        else if (chipName === 'Magma Storm')
+            chipDiv = 8;
+        else if (chipName === 'Sea of Fire')
+            chipDiv = defender.hasType('Fire') ? 0 : 8;
+        else if (chipName === 'Magnetic Field') {
+            // Steel-types and anything the type chart makes weak to Electric (both types together).
+            var electricMult = 1, elecChart = { Water: 2, Flying: 2, Electric: 0.5, Grass: 0.5, Dragon: 0.5, Ground: 0 };
+            for (var kt = 0; kt < defender.types.length; kt++) {
+                if (defender.types[kt] && defender.types.indexOf(defender.types[kt]) === kt && elecChart[defender.types[kt]] !== undefined)
+                    electricMult *= elecChart[defender.types[kt]];
+            }
+            chipDiv = (defender.hasType('Steel') || electricMult > 1) ? 8 : 0;
+        }
+        if (chipDiv) {
+            damage -= Math.max(1, Math.floor(defender.maxHP() / chipDiv));
+            texts.push(chipName + ' damage');
+        }
+    }
     return { damage: damage, texts: texts };
 }
 function computeKOChance(damage, hp, eot, hits, timesUsed, maxHP, toxicCounter) {

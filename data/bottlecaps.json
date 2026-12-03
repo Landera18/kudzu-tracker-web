@@ -1,7 +1,7 @@
 {
  "item": "ITEM_BOTTLE_CAP",
- "totalAvailable": 61,
- "sourceCount": 54,
+ "totalAvailable": 62,
+ "sourceCount": 55,
  "sources": [
   {
    "id": "FLAG_HIDDEN_ITEM_CERULEAN_CAVE_1F_ULTRA_BALL",
@@ -156,6 +156,19 @@
    "stableId": true,
    "autoCheckable": true,
    "x": 3,
+   "y": 2,
+   "note": null
+  },
+  {
+   "id": "FLAG_HIDDEN_ITEM_MT_MOON_B1F_TINY_MUSHROOM_2",
+   "kind": "hidden",
+   "quantity": 1,
+   "map": "MtMoon_B1F_Frlg",
+   "mapConstant": "MAP_MT_MOON_B1F",
+   "flag": "FLAG_HIDDEN_ITEM_MT_MOON_B1F_TINY_MUSHROOM_2",
+   "stableId": true,
+   "autoCheckable": true,
+   "x": 26,
    "y": 2,
    "note": null
   },
@@ -709,7 +722,7 @@
  "byKind": {
   "gift": 1,
   "ground": 17,
-  "hidden": 39,
+  "hidden": 40,
   "underfoot": 4
  },
  "services": [

@@ -1136,7 +1136,7 @@
    "isSpecialCaseType": false,
    "isHiddenPowerType": false,
    "isBattleType": true,
-   "moveCount": 190,
+   "moveCount": 189,
    "neutralAsAttacker": false,
    "neutralAsDefender": false,
    "fieldsOmitted": []

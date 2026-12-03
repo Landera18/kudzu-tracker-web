@@ -406,6 +406,7 @@ var RR = SV.concat([
     'Drill Beak',
     'Dusty Scales',
     'Eelevate',
+    'Embody Aspect', // Kudzu: Ogerpon's mask abilities (kudzu.js tells the forms apart)
     'Evaporate',
     'Fatal Precision',
     'Feline Prowess',

@@ -212701,7 +212701,7 @@
    {
     "method": "EVO_LEVEL",
     "methodId": 1,
-    "param": 35,
+    "param": 30,
     "paramConstant": null,
     "targetSpecies": "SPECIES_MABOSSTIFF",
     "targetSpeciesId": 1331,

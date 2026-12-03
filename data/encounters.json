@@ -34066,7 +34066,7 @@
      "speciesId": 702,
      "sites": [
       {
-       "script": "Route5_PokemonDayCare_EventScript_PoolHive_9",
+       "script": "Route5_PokemonDayCare_EventScript_PoolBoulder_9",
        "line": 339
       }
      ]
@@ -34076,7 +34076,7 @@
      "speciesId": 587,
      "sites": [
       {
-       "script": "Route5_PokemonDayCare_EventScript_PoolHive_10",
+       "script": "Route5_PokemonDayCare_EventScript_PoolBoulder_10",
        "line": 344
       }
      ]
@@ -34086,7 +34086,7 @@
      "speciesId": 777,
      "sites": [
       {
-       "script": "Route5_PokemonDayCare_EventScript_PoolHive_11",
+       "script": "Route5_PokemonDayCare_EventScript_PoolBoulder_11",
        "line": 349
       }
      ]
@@ -34096,7 +34096,7 @@
      "speciesId": 877,
      "sites": [
       {
-       "script": "Route5_PokemonDayCare_EventScript_PoolHive_12",
+       "script": "Route5_PokemonDayCare_EventScript_PoolBoulder_12",
        "line": 354
       }
      ]
@@ -34106,7 +34106,7 @@
      "speciesId": 128,
      "sites": [
       {
-       "script": "Route5_PokemonDayCare_EventScript_PoolBoulder_9",
+       "script": "Route5_PokemonDayCare_EventScript_PoolHive_9",
        "line": 403
       }
      ]
@@ -34116,7 +34116,7 @@
      "speciesId": 1402,
      "sites": [
       {
-       "script": "Route5_PokemonDayCare_EventScript_PoolBoulder_10",
+       "script": "Route5_PokemonDayCare_EventScript_PoolHive_10",
        "line": 408
       }
      ]
@@ -34126,7 +34126,7 @@
      "speciesId": 1403,
      "sites": [
       {
-       "script": "Route5_PokemonDayCare_EventScript_PoolBoulder_11",
+       "script": "Route5_PokemonDayCare_EventScript_PoolHive_11",
        "line": 413
       }
      ]
@@ -34136,88 +34136,68 @@
      "speciesId": 1404,
      "sites": [
       {
-       "script": "Route5_PokemonDayCare_EventScript_PoolBoulder_12",
+       "script": "Route5_PokemonDayCare_EventScript_PoolHive_12",
        "line": 418
       }
      ]
     },
     {
-     "species": "SPECIES_FALINKS",
-     "speciesId": 870,
+     "species": "SPECIES_CYCLIZAR",
+     "speciesId": 1356,
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolCascade_9",
-       "line": 467
+       "line": 465
       }
      ]
     },
     {
-     "species": "SPECIES_MAWILE",
-     "speciesId": 303,
+     "species": "SPECIES_TURTONATOR",
+     "speciesId": 776,
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolCascade_10",
-       "line": 472
+       "line": 470
       }
      ]
     },
     {
-     "species": "SPECIES_CHIMECHO",
-     "speciesId": 358,
+     "species": "SPECIES_CRYOGONAL",
+     "speciesId": 615,
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolCascade_11",
-       "line": 477
+       "line": 475
       }
      ]
     },
     {
-     "species": "SPECIES_AUDINO",
-     "speciesId": 531,
-     "sites": [
-      {
-       "script": "Route5_PokemonDayCare_EventScript_PoolCascade_12",
-       "line": 482
-      }
-     ]
-    },
-    {
-     "species": "SPECIES_ABSOL",
-     "speciesId": 359,
+     "species": "SPECIES_LAPRAS",
+     "speciesId": 131,
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolMineral_9",
-       "line": 531
+       "line": 522
       }
      ]
     },
     {
-     "species": "SPECIES_SKARMORY",
-     "speciesId": 227,
+     "species": "SPECIES_BOUFFALANT",
+     "speciesId": 626,
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolMineral_10",
-       "line": 536
+       "line": 527
       }
      ]
     },
     {
-     "species": "SPECIES_HAWLUCHA",
-     "speciesId": 701,
+     "species": "SPECIES_SPIRITOMB",
+     "speciesId": 442,
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolMineral_11",
-       "line": 541
-      }
-     ]
-    },
-    {
-     "species": "SPECIES_DRAMPA",
-     "speciesId": 780,
-     "sites": [
-      {
-       "script": "Route5_PokemonDayCare_EventScript_PoolMineral_12",
-       "line": 546
+       "line": 532
       }
      ]
     },
@@ -34227,7 +34207,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRainbow_9",
-       "line": 599
+       "line": 585
       }
      ]
     },
@@ -34237,7 +34217,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRainbow_10",
-       "line": 604
+       "line": 590
       }
      ]
     },
@@ -34247,7 +34227,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRainbow_11",
-       "line": 609
+       "line": 595
       }
      ]
     },
@@ -34257,7 +34237,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRainbow_12",
-       "line": 614
+       "line": 600
       }
      ]
     },
@@ -34267,7 +34247,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRainbow_13",
-       "line": 619
+       "line": 605
       }
      ]
     },
@@ -34277,7 +34257,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRainbow_14",
-       "line": 624
+       "line": 610
       }
      ]
     },
@@ -34287,7 +34267,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolSoul_9",
-       "line": 675
+       "line": 661
       }
      ]
     },
@@ -34297,7 +34277,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolSoul_10",
-       "line": 680
+       "line": 666
       }
      ]
     },
@@ -34307,7 +34287,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolSoul_11",
-       "line": 685
+       "line": 671
       }
      ]
     },
@@ -34317,7 +34297,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolSoul_12",
-       "line": 690
+       "line": 676
       }
      ]
     },
@@ -34327,7 +34307,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolSoul_13",
-       "line": 695
+       "line": 681
       }
      ]
     },
@@ -34337,7 +34317,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolVolcano_9",
-       "line": 746
+       "line": 732
       }
      ]
     },
@@ -34347,7 +34327,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolVolcano_10",
-       "line": 751
+       "line": 737
       }
      ]
     },
@@ -34357,7 +34337,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolVolcano_11",
-       "line": 756
+       "line": 742
       }
      ]
     },
@@ -34367,7 +34347,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolVolcano_12",
-       "line": 761
+       "line": 747
       }
      ]
     },
@@ -34377,7 +34357,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolVolcano_13",
-       "line": 766
+       "line": 752
       }
      ]
     },
@@ -34387,7 +34367,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRocket_9",
-       "line": 821
+       "line": 807
       }
      ]
     },
@@ -34397,7 +34377,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRocket_10",
-       "line": 826
+       "line": 812
       }
      ]
     },
@@ -34407,7 +34387,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRocket_11",
-       "line": 831
+       "line": 817
       }
      ]
     },
@@ -34417,7 +34397,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRocket_12",
-       "line": 836
+       "line": 822
       }
      ]
     },
@@ -34427,7 +34407,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRocket_13",
-       "line": 841
+       "line": 827
       }
      ]
     },
@@ -34437,7 +34417,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRocket_14",
-       "line": 846
+       "line": 832
       }
      ]
     },
@@ -34447,7 +34427,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRocket_15",
-       "line": 851
+       "line": 837
       }
      ]
     },
@@ -34457,7 +34437,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRelic_9",
-       "line": 902
+       "line": 888
       }
      ]
     },
@@ -34467,7 +34447,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRelic_10",
-       "line": 909
+       "line": 895
       }
      ]
     },
@@ -34477,7 +34457,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRelic_11",
-       "line": 914
+       "line": 900
       }
      ]
     },
@@ -34487,7 +34467,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRelic_12",
-       "line": 919
+       "line": 905
       }
      ]
     },
@@ -34497,7 +34477,7 @@
      "sites": [
       {
        "script": "Route5_PokemonDayCare_EventScript_PoolRelic_13",
-       "line": 926
+       "line": 912
       }
      ]
     }
@@ -34506,26 +34486,26 @@
    "levelExpr": "15",
    "heldItem": null,
    "sources": [
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1152",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1157",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1162",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1167",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1172",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1177",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1182",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1187",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1192",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1197",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1202",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1207",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1212",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1217",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1222",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1227",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1232",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1237",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1242",
-    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1247"
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1138",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1143",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1148",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1153",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1158",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1163",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1168",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1173",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1178",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1183",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1188",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1193",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1198",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1203",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1208",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1213",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1218",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1223",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1228",
+    "data/maps/Route5_PokemonDayCare_Frlg/scripts.inc:1233"
    ],
    "mapConstant": "MAP_ROUTE5_POKEMON_DAY_CARE",
    "mapName": "Route5_PokemonDayCare_Frlg",
